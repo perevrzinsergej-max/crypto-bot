@@ -1,0 +1,74 @@
+{
+ "posted": {
+  "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw": 1796948999.2466567,
+  "https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/": 1796948999.2466884,
+  "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/": 1796948999.2466931,
+  "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express": 1796948999.2466965,
+  "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike": 1796948999.2467053,
+  "https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/": 1796948999.2467325,
+  "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796948999.2467394,
+  "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/": 1796948999.246743
+ },
+ "day_items": [
+  {
+   "source": "Cointelegraph",
+   "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Digital Euro Nears Reality After Landmark EU Deal",
+   "summary": "\"I'm really happy to see this important step forward,\" ECB's President stated.",
+   "link": "https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP",
+   "summary": "Apple and Nvidia tokens drew funded buy offers on the native exchange, while SODAX can fill orders with liquidity from other networks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "link": "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
+   "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express"
+  },
+  {
+   "source": "Decrypt",
+   "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+   "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
+   "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Presidents, Princes, and CEO’s passports leaked online amid border control data vulnerability",
+   "summary": "A six-country border disclosure offers a look at how sensitive records can be exposed, a risk with documented parallels in crypto. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "link": "https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Clavicular claims he has hard evidence on Satoshi Nakamoto and needs 2 weeks to reveal it",
+   "summary": "The looksmaxxing streamer claims two familiar Satoshi candidates worked together before Bitcoin’s release. He says he has the evidence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "link": "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/"
+  }
+ ],
+ "day": "2026-12-11",
+ "last_digest": "",
+ "posted_titles": [
+  "ledger users warned of potential bitcoin taproot security flaw",
+  "digital euro nears reality after landmark eu deal",
+  "xrp ledger adds 47 tokenized stocks and funds that investors can trade without buying xrp",
+  "hong kongs quantum warning 7 blockchains already pqai asia express",
+  "a free ai tool let chinese hackers attack 290 targets worldwide says crowdstrike",
+  "presidents princes and ceos passports leaked online amid border control data vulnerability",
+  "heres what happened in crypto today",
+  "clavicular claims he has hard evidence on satoshi nakamoto and needs 2 weeks to reveal it"
+ ]
+}
