@@ -48,9 +48,9 @@ ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-opus-5-5")
 TZ = ZoneInfo(os.environ.get("TIMEZONE", "Europe/Moscow"))
 DIGEST_HOUR = int(os.environ.get("DIGEST_HOUR", "21"))
-NEWS_INTERVAL_MIN = int(os.environ.get("NEWS_INTERVAL_MIN", "30"))
+NEWS_INTERVAL_MIN = int(os.environ.get("NEWS_INTERVAL_MIN", "15"))
 MAX_NEWS_PER_POST = int(os.environ.get("MAX_NEWS_PER_POST", "6"))
-LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "3"))
+LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "2"))
 STATE_FILE = Path(os.environ.get("STATE_FILE", BASE_DIR / "data" / "state.json"))
 
 FEEDS: dict[str, str] = {
@@ -67,6 +67,8 @@ FEEDS: dict[str, str] = {
     "ForkLog": "https://forklog.com/feed",
     "Bits.media": "https://bits.media/rss2/",
     "РБК Крипто": "https://www.rbc.ru/crypto/rss/latest",
+    "Cointelegraph RU": "https://ru.cointelegraph.com/rss",
+    "Incrypted": "https://incrypted.com/feed/",
 }
 
 PRICE_COINS = {"bitcoin": "BTC", "ethereum": "ETH", "solana": "SOL", "ripple": "XRP", "binancecoin": "BNB"}
@@ -161,13 +163,19 @@ def collect_fresh(state: dict) -> list[dict]:
         all_items.extend(fetch_feed(name, url))
     log.info("Получено %d записей из %d лент", len(all_items), len(FEEDS))
 
-    fresh, seen_titles = [], list(state.get("posted_titles", []))
+    posted_titles = list(state.get("posted_titles", []))
+    fresh: list[dict] = []
     for it in sorted(all_items, key=lambda x: x["ts"], reverse=True):
         if it["ts"] < cutoff or it["id"] in state["posted"]:
             continue
-        if is_duplicate(it["title"], seen_titles):
+        if is_duplicate(it["title"], posted_titles):
+            continue  # это событие уже публиковали
+        twin = next((f for f in fresh if is_duplicate(it["title"], [_norm_title(f["title"])])), None)
+        if twin:
+            # из одинаковых новостей оставляем ту, где есть описание
+            if not twin["summary"] and it["summary"]:
+                fresh[fresh.index(twin)] = {**it, "ts": twin["ts"]}
             continue
-        seen_titles.append(_norm_title(it["title"]))
         fresh.append(it)
     log.info("Новых уникальных новостей: %d", len(fresh))
     return fresh
@@ -203,30 +211,24 @@ def format_prices(prices: dict) -> str:
 # ───────────────────────────── Claude ─────────────────────────────
 
 NEWS_PROMPT = """Ты — редактор русскоязычного Telegram-канала о криптовалютах.
-Ниже свежие новости из разных источников (JSON). Задача:
-1. Выбери до {n} самых важных и интересных для криптоинвестора новостей. Объедини новости об одном и том же событии в одну.
-   Отбрасывай рекламу, прогнозы-кликбейт, мелкие пресс-релизы.
-2. Для каждой напиши: эмодзи по теме, жирный заголовок на русском, 1–2 предложения сути простым языком
-   (только факты из источника, ничего не выдумывай), и ссылку на источник.
-3. Формат — Telegram HTML: только теги <b>, <i>, <a href="...">. Никакого Markdown.
-   Шаблон одной новости:
-   🔹 <b>Заголовок</b>
-   Суть в 1–2 предложениях. <a href="URL">Источник</a>
-4. Новости разделяй пустой строкой. Не пиши вступлений и заключений — только список новостей.
-Если ни одна новость не стоит публикации, ответь ровно словом SKIP.
+Перепиши новость ниже для поста: строго на русском языке, без ссылок, только факты из текста, ничего не выдумывай.
+Формат — Telegram HTML (только теги <b> и <i>), без Markdown, без вступлений:
+<эмодзи по теме> <b>Заголовок</b>
 
-Новости:
-{items}"""
+Суть в 2–3 предложениях простым языком.
+
+Новость (JSON):
+{item}"""
 
 DIGEST_PROMPT = """Ты — редактор русскоязычного Telegram-канала о криптовалютах. Сегодня {date}.
 Составь вечерний пост «Итоги дня» по всем новостям, собранным за сегодня (JSON ниже), и данным о ценах.
 
-Структура (Telegram HTML: только <b>, <i>, <a href="...">, без Markdown):
+Структура (Telegram HTML: только <b> и <i>, без Markdown и без ссылок):
 📊 <b>Итоги дня — {date}</b>
 
 <b>Рынок</b> — 2–3 предложения о динамике цен (данные ниже) и общем настроении.
 
-<b>Главное за день</b> — 4–7 ключевых событий, каждое: эмодзи, <b>суть</b>, 1–2 предложения, ссылка <a href="URL">подробнее</a>.
+<b>Главное за день</b> — 4–7 ключевых событий, каждое: эмодзи, <b>суть</b>, 1–2 предложения.
 
 Затем короткие тематические блоки, только если по ним есть новости: <b>Регулирование</b>, <b>Бизнес и институционалы</b>,
 <b>Технологии и проекты</b>, <b>Взломы и безопасность</b> — по 1–3 пункта одной строкой.
@@ -239,7 +241,9 @@ DIGEST_PROMPT = """Ты — редактор русскоязычного Telegr
 {prices}
 
 Новости за день:
-{items}"""
+{items}
+
+В посте не должно быть ссылок."""
 
 
 def ask_claude(prompt: str, effort: str, max_tokens: int = 16000) -> str | None:
@@ -282,25 +286,110 @@ def _items_json(items: list[dict], with_summary: bool = True) -> str:
 
 # ───────────────────────────── Оформление без ИИ ─────────────────────────────
 
-def plain_news_post(items: list[dict]) -> str:
-    lines = []
-    for it in items[:MAX_NEWS_PER_POST]:
-        lines.append(
-            f"🔹 <b>{html.escape(it['title'])}</b>\n"
-            f"<i>{html.escape(it['source'])}</i> · <a href=\"{html.escape(it['link'], quote=True)}\">читать</a>"
-        )
-    return "\n\n".join(lines)
+_CYR = re.compile(r"[а-яё]", re.I)
+_JUNK = re.compile(r"(The post .*? appeared first on .*$|Запись .*? впервые появилась .*$|"
+                   r"Сообщение .*? появились сначала на .*$|Читать далее.*$|Read more.*$|\[…\]|\[\.\.\.\])",
+                   re.I | re.S)
+
+
+def is_russian(text: str) -> bool:
+    return len(_CYR.findall(text)) >= 5
+
+
+def _google_translate(text: str) -> str | None:
+    r = requests.get(
+        "https://translate.googleapis.com/translate_a/single",
+        params={"client": "gtx", "sl": "auto", "tl": "ru", "dt": "t", "q": text},
+        headers=HTTP_HEADERS, timeout=10,
+    )
+    r.raise_for_status()
+    return "".join(part[0] for part in r.json()[0] if part and part[0]).strip() or None
+
+
+def _mymemory_translate(text: str) -> str | None:
+    r = requests.get(
+        "https://api.mymemory.translated.net/get",
+        params={"q": text[:480], "langpair": "en|ru"}, headers=HTTP_HEADERS, timeout=15,
+    )
+    r.raise_for_status()
+    return html.unescape(r.json()["responseData"]["translatedText"]).strip() or None
+
+
+def translate_ru(text: str) -> str | None:
+    """Перевод на русский бесплатными сервисами. Если не вышло — None (такую новость не публикуем)."""
+    if not text or is_russian(text):
+        return text
+    for fn in (_google_translate, _mymemory_translate):
+        try:
+            out = fn(text)
+            if out and is_russian(out):
+                return out
+        except Exception as ex:
+            log.warning("Перевод через %s не удался: %s", fn.__name__, ex)
+    return None
+
+
+def short_summary(text: str, limit: int = 380) -> str:
+    text = _JUNK.sub("", text or "").strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[: end + 1] if end > 80 else cut.rsplit(" ", 1)[0] + "…"
+
+
+_EMOJI = [
+    (r"взлом|хак|эксплойт|украл|мошенн|hack|exploit|scam", "🚨"),
+    (r"\bsec\b|регулир|закон|суд|налог|запрет|минфин|цб|regulat|lawsuit|court", "⚖️"),
+    (r"etf|blackrock|фонд|инвестор|институц", "🏦"),
+    (r"рост|вырос|максимум|ралли|подорож|surge|rall|record high", "📈"),
+    (r"паден|упал|обвал|снизил|ликвидац|drop|crash|plunge", "📉"),
+    (r"биткоин|bitcoin|btc", "₿"),
+    (r"эфир|ethereum|eth", "💠"),
+]
+
+
+def pick_emoji(text: str) -> str:
+    low = text.lower()
+    for pattern, emoji in _EMOJI:
+        if re.search(pattern, low):
+            return emoji
+    return "⚡️"
+
+
+def prepare_item(it: dict) -> dict | None:
+    """Делает русскую версию новости. None — если перевести не удалось."""
+    title = translate_ru(it["title"])
+    if not title:
+        return None
+    summary = short_summary(it["summary"])
+    if summary and summary.strip().lower() != it["title"].strip().lower():
+        summary = translate_ru(summary) or ""
+    else:
+        summary = ""
+    return {**it, "title_ru": title, "summary_ru": summary}
+
+
+def plain_news_post(it: dict) -> str:
+    post = f"{pick_emoji(it['title_ru'])} <b>{html.escape(it['title_ru'])}</b>"
+    if it["summary_ru"]:
+        post += f"\n\n{html.escape(it['summary_ru'])}"
+    return post
 
 
 def plain_digest(items: list[dict], prices_txt: str, date: str) -> str:
-    out = [f"📊 <b>Итоги дня — {date}</b>"]
+    # равномерно берём до 12 новостей со всего дня
+    n = 12
+    picked = items if len(items) <= n else [items[round(i * (len(items) - 1) / (n - 1))] for i in range(n)]
+    blocks = [f"📊 <b>Итоги дня — {date}</b>"]
     if prices_txt:
-        out.append(f"<b>Рынок</b>\n{prices_txt}")
-    out.append(f"<b>Главное за день</b> · новостей: {len(items)}")
-    for it in items[:15]:
-        out.append(f"▫️ <a href=\"{html.escape(it['link'], quote=True)}\">{html.escape(it['title'])}</a>"
-                   f" <i>({html.escape(it['source'])})</i>")
-    return "\n\n".join(out[:3]) + "\n" + "\n".join(out[3:])
+        blocks.append(f"<b>Рынок за сутки</b>\n{prices_txt}")
+    lines = ["<b>Главное за день</b>"]
+    for it in picked:
+        lines.append(f"{pick_emoji(it['title'])} {html.escape(it['title'])}")
+    blocks.append("\n".join(lines))
+    return "\n\n".join(blocks)
+
 
 # ───────────────────────────── Telegram ─────────────────────────────
 
@@ -340,15 +429,22 @@ def send_telegram(text: str) -> bool:
 
 # ───────────────────────────── Задачи ─────────────────────────────
 
-def build_news_post(fresh: list[dict]) -> str | None:
-    candidates = fresh[:40]
-    body = ask_claude(NEWS_PROMPT.format(n=MAX_NEWS_PER_POST, items=_items_json(candidates)), effort="low")
-    if body and body.strip().upper() == "SKIP":
-        return None
-    if not body:
-        body = plain_news_post(candidates)
-    now = datetime.now(TZ).strftime("%H:%M")
-    return f"📰 <b>Крипто-новости · {now}</b>\n\n{body}\n\n#новости"
+def choose_news(fresh: list[dict]) -> dict | None:
+    """Самая свежая новость: сначала из русскоязычных изданий, иначе — переведённая английская."""
+    russian = [i for i in fresh if is_russian(i["title"])]
+    english = [i for i in fresh if not is_russian(i["title"])]
+    for it in russian[:3] + english[:5]:
+        ready = prepare_item(it)
+        if ready:
+            return ready
+    return None
+
+
+def build_news_post(it: dict) -> str:
+    body = ask_claude(NEWS_PROMPT.format(item=_items_json([it])), effort="low")
+    if body:
+        body = re.sub(r"</?a[^>]*>", "", body)  # ссылки не нужны
+    return body or plain_news_post(it)
 
 
 def job_news(dry_run: bool = False) -> None:
@@ -359,20 +455,22 @@ def job_news(dry_run: bool = False) -> None:
         log.info("Новых новостей нет — пост пропущен")
         save_state(state)
         return
-    post = build_news_post(fresh)
-    if dry_run:
-        print(post or "(ИИ решил, что публиковать нечего)")
+    it = choose_news(fresh)
+    if not it:
+        log.info("Не нашлось новости на русском — пост пропущен")
         return
-    if post and not send_telegram(post):
+    post = build_news_post(it)
+    if dry_run:
+        print(post)
+        return
+    if not send_telegram(post):
         return  # не помечаем как опубликованное — попробуем в следующий раз
-    for it in fresh:
-        state["posted"][it["id"]] = time.time()
-        state["posted_titles"].append(_norm_title(it["title"]))
-    state["day_items"].extend(
-        {k: it[k] for k in ("source", "title", "summary", "link")} for it in fresh
-    )
+    state["posted"][it["id"]] = time.time()
+    state["posted_titles"].append(_norm_title(it["title"]))
+    state["day_items"].append({"source": it["source"], "title": it["title_ru"],
+                               "summary": it["summary_ru"], "link": it["link"]})
     save_state(state)
-    log.info("Опубликовано, в копилке дня %d новостей", len(state["day_items"]))
+    log.info("Опубликовано: %s", it["title_ru"])
 
 
 def job_digest(dry_run: bool = False) -> None:
