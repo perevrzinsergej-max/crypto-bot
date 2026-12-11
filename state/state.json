@@ -8,7 +8,8 @@
   "https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/": 1796948999.2467325,
   "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796948999.2467394,
   "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/": 1796948999.246743,
-  "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/": 1796949731.3460214
+  "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/": 1796949731.3460214,
+  "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/": 1796954757.6075778
  },
  "day_items": [
   {
@@ -64,6 +65,12 @@
    "title": "ИИ возвращается к девятилетним исследованиям в Оксфорде и открывает новую подсказку о химии лекарств от рака",
    "summary": "Команда Оксфорда использовала архивные измерения, чтобы пересмотреть структуру молекулы, родственной таксолу, а затем проверила выводы агента в отдельном эксперименте. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Chainflip может потребоваться своп на сумму 3,6 миллиарда долларов, чтобы собрать достаточно комиссий для покрытия взлома на сумму 12,6 миллиона долларов.",
+   "summary": "SwapKit направляет новые сделки через внешних поставщиков, в то время как собственный протокол Chainflip остается приостановленным. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/"
   }
  ],
  "day": "2026-12-11",
@@ -77,6 +84,7 @@
   "presidents princes and ceos passports leaked online amid border control data vulnerability",
   "heres what happened in crypto today",
   "clavicular claims he has hard evidence on satoshi nakamoto and needs 2 weeks to reveal it",
-  "ai revisits nineyearold oxford research and uncovers a new clue about cancer drug chemistry"
+  "ai revisits nineyearold oxford research and uncovers a new clue about cancer drug chemistry",
+  "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack"
  ]
 }
