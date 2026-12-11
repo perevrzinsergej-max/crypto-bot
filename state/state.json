@@ -12,7 +12,8 @@
   "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/": 1796954757.6075778,
   "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": 1796956102.20595,
   "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1796962055.677587,
-  "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger": 1796968413.2668204
+  "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger": 1796968413.2668204,
+  "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd": 1796974413.8091404
  },
  "day_items": [
   {
@@ -92,6 +93,12 @@
    "title": "Разработчик предупредил об угрозе для Taproot-адресов на старых Ledger",
    "summary": "Биткоин-разработчик Роберт Кларк выпустил «срочное предупреждение о безопасности» для владельцев Ledger, которые хранят биткоины на Taproot-адресах. По его словам, при определенных условиях устройства с прошивкой старше OS 2.6.0 способны раскрыть приватный ключ.",
    "link": "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Объем ликвидаций биткоин-лонгов за квартал достиг почти $10 млрд",
+   "summary": "К 10 декабря объем ликвидаций длинных позиций по биткоин-фьючерсам в четвертом квартале 2026 года достиг $9,97 млрд — второго по величине показателя с начала наблюдений в 2020 году. Об этом свидетельствуют данные The Block.",
+   "link": "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd"
   }
  ],
  "day": "2026-12-11",
@@ -109,6 +116,7 @@
   "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack",
   "tripleleveraged bitcoin etf sheds 165 on first day of trading",
   "anthropic warns it may be unable to stop ai from deploying itself",
-  "разработчик предупредил об угрозе для taprootадресов на старых ledger"
+  "разработчик предупредил об угрозе для taprootадресов на старых ledger",
+  "объем ликвидаций биткоинлонгов за квартал достиг почти 10 млрд"
  ]
 }
