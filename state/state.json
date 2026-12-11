@@ -14,7 +14,8 @@
   "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1796962055.677587,
   "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger": 1796968413.2668204,
   "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd": 1796974413.8091404,
-  "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844
+  "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844,
+  "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241
  },
  "day_items": [
   {
@@ -106,6 +107,12 @@
    "title": "Инвестиции SBI в XRP-казначейство Evernorth обесценились на $111 млн",
    "summary": "Японский финансовый холдинг SBI Holdings столкнулся с расчетным нереализованным убытком в размере около $111 млн от инвестиций в компанию Evernorth, специализирующуюся на накоплении XRP. Об этом говорится в документе для Комиссии по ценным бумагам и биржам США (SEC).",
    "link": "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Журналисты узнали о хакерских атаках на Киберкомандование США, ФБР и агентство ООН",
+   "summary": "Злоумышленники получили доступ к двум внутренним сетям Киберкомандования США, которое отвечает за защиту военной инфраструктуры в киберпространстве.",
+   "link": "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon"
   }
  ],
  "day": "2026-12-11",
@@ -125,6 +132,7 @@
   "anthropic warns it may be unable to stop ai from deploying itself",
   "разработчик предупредил об угрозе для taprootадресов на старых ledger",
   "объем ликвидаций биткоинлонгов за квартал достиг почти 10 млрд",
-  "инвестиции sbi в xrpказначейство evernorth обесценились на 111 млн"
+  "инвестиции sbi в xrpказначейство evernorth обесценились на 111 млн",
+  "журналисты узнали о хакерских атаках на киберкомандование сша фбр и агентство оон"
  ]
 }
