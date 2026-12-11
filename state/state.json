@@ -23,7 +23,8 @@
   "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto": 1797015875.2133238,
   "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/": 1797021348.180367,
   "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469,
-  "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/": 1797029869.7669861
+  "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/": 1797029869.7669861,
+  "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/": 1797033563.9532692
  },
  "day_items": [
   {
@@ -37,6 +38,12 @@
    "title": "NYSE и Nasdaq раскрывают стоимость включения Уолл-стрит в сеть",
    "summary": "Предлагаемая площадка NYSE будет немедленно обменивать стейблкоины на акции, в то время как Latitude Nasdaq будет проводить чистые сделки в течение дня и оставлять официальную запись своих токенов акций эмитентам или их трансфер-агентам. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Ethereum Whale просыпается после 10 лет, чтобы переместить огромные активы: подробности внутри",
+   "summary": "Первоначально эти монеты были куплены по выгодной цене 1,47 доллара за ETH.",
+   "link": "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/"
   }
  ],
  "day": "2026-12-12",
@@ -65,6 +72,7 @@
   "us regulators push 2027 crypto rules even after senate stalls clarity act",
   "банк россии не готов начислять проценты на цифровые рубли",
   "доход майнеров упал до четырехлетнего минимума",
-  "nyse and nasdaq reveal the cost of bringing wall street onchain"
+  "nyse and nasdaq reveal the cost of bringing wall street onchain",
+  "ethereum whale wakes up after 10 years to move massive holdings details inside"
  ]
 }
