@@ -22,7 +22,8 @@
   "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/": 1797011476.1517437,
   "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto": 1797015875.2133238,
   "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/": 1797021348.180367,
-  "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469
+  "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469,
+  "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/": 1797029869.7669861
  },
  "day_items": [
   {
@@ -30,6 +31,12 @@
    "title": "Доход майнеров упал до четырехлетнего минимума",
    "summary": "Хешпрайс майнеров биткоина, то есть доход в расчете на единицу вычислительной мощности, упал на 63% ниже минимумов криптозимы 2022 года. Показатель опустился до $21 в день на петахеш в секунду (ПХ/с), говорят данные аналитической платформы Glassnode.",
    "link": "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "NYSE и Nasdaq раскрывают стоимость включения Уолл-стрит в сеть",
+   "summary": "Предлагаемая площадка NYSE будет немедленно обменивать стейблкоины на акции, в то время как Latitude Nasdaq будет проводить чистые сделки в течение дня и оставлять официальную запись своих токенов акций эмитентам или их трансфер-агентам. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/"
   }
  ],
  "day": "2026-12-12",
@@ -57,6 +64,7 @@
   "доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума",
   "us regulators push 2027 crypto rules even after senate stalls clarity act",
   "банк россии не готов начислять проценты на цифровые рубли",
-  "доход майнеров упал до четырехлетнего минимума"
+  "доход майнеров упал до четырехлетнего минимума",
+  "nyse and nasdaq reveal the cost of bringing wall street onchain"
  ]
 }
