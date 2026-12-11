@@ -1,7 +1,7 @@
 name: crypto-bot
 on:
   schedule:
-    - cron: "*/30 * * * *"   # новости каждые 30 минут
+    - cron: "*/15 * * * *"   # одна новость каждые 15 минут
     - cron: "0 18 * * *"     # итоги дня: 18:00 UTC = 21:00 по Москве
   workflow_dispatch:
     inputs:
