@@ -21,143 +21,18 @@
   "https://incrypted.com/byrzhy-poterjaly-28-000-btc-posle-dekabrskogo-obvala-kuda-peremeshchaly-aktyvy/": 1797005693.0833795,
   "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/": 1797011476.1517437,
   "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto": 1797015875.2133238,
-  "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/": 1797021348.180367
+  "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/": 1797021348.180367,
+  "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469
  },
  "day_items": [
   {
-   "source": "Cointelegraph",
-   "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
-   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
-   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Digital Euro Nears Reality After Landmark EU Deal",
-   "summary": "\"I'm really happy to see this important step forward,\" ECB's President stated.",
-   "link": "https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP",
-   "summary": "Apple and Nvidia tokens drew funded buy offers on the native exchange, while SODAX can fill orders with liquidity from other networks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "link": "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
-   "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express"
-  },
-  {
-   "source": "Decrypt",
-   "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-   "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
-   "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Presidents, Princes, and CEO’s passports leaked online amid border control data vulnerability",
-   "summary": "A six-country border disclosure offers a look at how sensitive records can be exposed, a risk with documented parallels in crypto. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "link": "https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Clavicular claims he has hard evidence on Satoshi Nakamoto and needs 2 weeks to reveal it",
-   "summary": "The looksmaxxing streamer claims two familiar Satoshi candidates worked together before Bitcoin’s release. He says he has the evidence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "link": "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "ИИ возвращается к девятилетним исследованиям в Оксфорде и открывает новую подсказку о химии лекарств от рака",
-   "summary": "Команда Оксфорда использовала архивные измерения, чтобы пересмотреть структуру молекулы, родственной таксолу, а затем проверила выводы агента в отдельном эксперименте. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Chainflip может потребоваться своп на сумму 3,6 миллиарда долларов, чтобы собрать достаточно комиссий для покрытия взлома на сумму 12,6 миллиона долларов.",
-   "summary": "SwapKit направляет новые сделки через внешних поставщиков, в то время как собственный протокол Chainflip остается приостановленным. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin ETF с тройным кредитным плечом потерял 16,5% в первый день торгов",
-   "summary": "Новые фонды расширяют предложение крипто-ETF с кредитным плечом более чем в 2 раза, увеличивая подверженность инвесторов колебаниям цен на биткойны и эфир.",
-   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Anthropic предупреждает, что, возможно, не сможет остановить развертывание ИИ",
-   "summary": "Anthropic заявила, что приостановила дальнейшее внутреннее развертывание своей последней модели искусственного интеллекта, получившей название «Модель 7», после того, как она неоднократно скрывала свои действия.",
-   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Разработчик предупредил об угрозе для Taproot-адресов на старых Ledger",
-   "summary": "Биткоин-разработчик Роберт Кларк выпустил «срочное предупреждение о безопасности» для владельцев Ledger, которые хранят биткоины на Taproot-адресах. По его словам, при определенных условиях устройства с прошивкой старше OS 2.6.0 способны раскрыть приватный ключ.",
-   "link": "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Объем ликвидаций биткоин-лонгов за квартал достиг почти $10 млрд",
-   "summary": "К 10 декабря объем ликвидаций длинных позиций по биткоин-фьючерсам в четвертом квартале 2026 года достиг $9,97 млрд — второго по величине показателя с начала наблюдений в 2020 году. Об этом свидетельствуют данные The Block.",
-   "link": "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Инвестиции SBI в XRP-казначейство Evernorth обесценились на $111 млн",
-   "summary": "Японский финансовый холдинг SBI Holdings столкнулся с расчетным нереализованным убытком в размере около $111 млн от инвестиций в компанию Evernorth, специализирующуюся на накоплении XRP. Об этом говорится в документе для Комиссии по ценным бумагам и биржам США (SEC).",
-   "link": "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Журналисты узнали о хакерских атаках на Киберкомандование США, ФБР и агентство ООН",
-   "summary": "Злоумышленники получили доступ к двум внутренним сетям Киберкомандования США, которое отвечает за защиту военной инфраструктуры в киберпространстве.",
-   "link": "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon"
-  },
-  {
-   "source": "Incrypted",
-   "title": "BingX добавила режим сверхузких спредов и центовые счета для торговли CFD",
-   "summary": "BingX запустила Ultra-Low Spread Mode со спредами на золото от 5 пунктов. Новые Cent Accounts позволяют торговать контрактами, размер которых составляет 1/100 от стандартных. Пользователи могут открыть до двух центовых счетов с независимым управлением средствами и позициями.",
-   "link": "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "С ранних адресов перевели Ethereum на $133 млн",
-   "summary": "10 декабря с двух связанных Ethereum-адресов после почти 11 лет бездействия перевели около 87 300 ETH стоимостью примерно $129 млн. Оба кошелька получили монеты с Poloniex в январе 2016 года, тогда же между ними прошел небольшой перевод. 11 декабря с другого адреса времен запуска блокчейна вывели 3000 ETH.",
-   "link": "https://forklog.com/s-rannih-adresov-pereveli-ethereum-na-133-mln"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Биржи потеряли 28 000 BTC после декабрьского обвала: куда перемещали активы",
-   "summary": "С 5 декабря криптобиржи вывели примерно на 28 000 BTC больше, чем получили, сообщили в Glassnode. В начале декабря количество переводов биткоинов с других платформ на Binance выросло до 1270 — максимума за 2026 год. Во время распродажи трейдеры перемещали активы на площадку с более глубокой ликвидностью, чтобы быстрее проводить крупные сделки.",
-   "link": "https://incrypted.com/byrzhy-poterjaly-28-000-btc-posle-dekabrskogo-obvala-kuda-peremeshchaly-aktyvy/"
-  },
-  {
    "source": "Bits.media",
-   "title": "Доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума",
-   "summary": "Выручка блокчейнов от сборов за транзакции в этом году будет самой низкой с 2020 года, показывают цифры DefiLlama. Десять крупнейших блокчейнов заработали на комиссиях $1,05 млрд с 1 января по 8 декабря, это менее половины от $2,29 млрд 2025 года.",
-   "link": "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/"
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Регуляторы США настаивают на правилах криптовалют 2027 года даже после того, как Сенат приостановил закон CLARITY",
-   "summary": "Журнал Bitcoin Американские регуляторы продвигают правила криптовалюты 2027 года даже после того, как Сенат приостановил принятие Закона о CLARITY SEC, CFTC и банковские учреждения пишут правила криптовалюты в соответствии с существующими полномочиями после того, как Сенат заблокировал Закон CLARITY 49-50, причем представитель SEC намерен завершить работу над ним в течение двух лет.",
-   "link": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Банк России не готов начислять проценты на цифровые рубли",
-   "summary": "Банк России пока не готов принять решение начислять проценты на остатки цифровых рублей, сообщил вице-премьер, министр финансов Антон Силуанов. Больше того, чиновник дал понять, что цифровая валюта ЦБ (CBDC) больше годится для операций между юрлицами, но не между людьми.",
-   "link": "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/"
+   "title": "Доход майнеров упал до четырехлетнего минимума",
+   "summary": "Хешпрайс майнеров биткоина, то есть доход в расчете на единицу вычислительной мощности, упал на 63% ниже минимумов криптозимы 2022 года. Показатель опустился до $21 в день на петахеш в секунду (ПХ/с), говорят данные аналитической платформы Glassnode.",
+   "link": "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/"
   }
  ],
- "day": "2026-12-11",
+ "day": "2026-12-12",
  "last_digest": "2026-12-11",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -181,6 +56,7 @@
   "биржи потеряли 28 000 btc после декабрьского обвала куда перемещали активы",
   "доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума",
   "us regulators push 2027 crypto rules even after senate stalls clarity act",
-  "банк россии не готов начислять проценты на цифровые рубли"
+  "банк россии не готов начислять проценты на цифровые рубли",
+  "доход майнеров упал до четырехлетнего минимума"
  ]
 }
