@@ -16,7 +16,8 @@
   "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd": 1796974413.8091404,
   "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844,
   "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241,
-  "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/": 1796993729.677143
+  "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/": 1796993729.677143,
+  "https://forklog.com/s-rannih-adresov-pereveli-ethereum-na-133-mln": 1797000236.604347
  },
  "day_items": [
   {
@@ -120,6 +121,12 @@
    "title": "BingX добавила режим сверхузких спредов и центовые счета для торговли CFD",
    "summary": "BingX запустила Ultra-Low Spread Mode со спредами на золото от 5 пунктов. Новые Cent Accounts позволяют торговать контрактами, размер которых составляет 1/100 от стандартных. Пользователи могут открыть до двух центовых счетов с независимым управлением средствами и позициями.",
    "link": "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "С ранних адресов перевели Ethereum на $133 млн",
+   "summary": "10 декабря с двух связанных Ethereum-адресов после почти 11 лет бездействия перевели около 87 300 ETH стоимостью примерно $129 млн. Оба кошелька получили монеты с Poloniex в январе 2016 года, тогда же между ними прошел небольшой перевод. 11 декабря с другого адреса времен запуска блокчейна вывели 3000 ETH.",
+   "link": "https://forklog.com/s-rannih-adresov-pereveli-ethereum-na-133-mln"
   }
  ],
  "day": "2026-12-11",
@@ -141,6 +148,7 @@
   "объем ликвидаций биткоинлонгов за квартал достиг почти 10 млрд",
   "инвестиции sbi в xrpказначейство evernorth обесценились на 111 млн",
   "журналисты узнали о хакерских атаках на киберкомандование сша фбр и агентство оон",
-  "bingx добавила режим сверхузких спредов и центовые счета для торговли cfd"
+  "bingx добавила режим сверхузких спредов и центовые счета для торговли cfd",
+  "с ранних адресов перевели ethereum на 133 млн"
  ]
 }
