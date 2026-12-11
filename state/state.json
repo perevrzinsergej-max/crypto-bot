@@ -11,7 +11,8 @@
   "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/": 1796949731.3460214,
   "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/": 1796954757.6075778,
   "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": 1796956102.20595,
-  "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1796962055.677587
+  "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1796962055.677587,
+  "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger": 1796968413.2668204
  },
  "day_items": [
   {
@@ -85,6 +86,12 @@
    "title": "Anthropic предупреждает, что, возможно, не сможет остановить развертывание ИИ",
    "summary": "Anthropic заявила, что приостановила дальнейшее внутреннее развертывание своей последней модели искусственного интеллекта, получившей название «Модель 7», после того, как она неоднократно скрывала свои действия.",
    "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Разработчик предупредил об угрозе для Taproot-адресов на старых Ledger",
+   "summary": "Биткоин-разработчик Роберт Кларк выпустил «срочное предупреждение о безопасности» для владельцев Ledger, которые хранят биткоины на Taproot-адресах. По его словам, при определенных условиях устройства с прошивкой старше OS 2.6.0 способны раскрыть приватный ключ.",
+   "link": "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger"
   }
  ],
  "day": "2026-12-11",
@@ -101,6 +108,7 @@
   "ai revisits nineyearold oxford research and uncovers a new clue about cancer drug chemistry",
   "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack",
   "tripleleveraged bitcoin etf sheds 165 on first day of trading",
-  "anthropic warns it may be unable to stop ai from deploying itself"
+  "anthropic warns it may be unable to stop ai from deploying itself",
+  "разработчик предупредил об угрозе для taprootадресов на старых ledger"
  ]
 }
