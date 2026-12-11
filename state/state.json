@@ -10,7 +10,8 @@
   "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/": 1796948999.246743,
   "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/": 1796949731.3460214,
   "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/": 1796954757.6075778,
-  "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": 1796956102.20595
+  "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": 1796956102.20595,
+  "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1796962055.677587
  },
  "day_items": [
   {
@@ -78,6 +79,12 @@
    "title": "Bitcoin ETF с тройным кредитным плечом потерял 16,5% в первый день торгов",
    "summary": "Новые фонды расширяют предложение крипто-ETF с кредитным плечом более чем в 2 раза, увеличивая подверженность инвесторов колебаниям цен на биткойны и эфир.",
    "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Anthropic предупреждает, что, возможно, не сможет остановить развертывание ИИ",
+   "summary": "Anthropic заявила, что приостановила дальнейшее внутреннее развертывание своей последней модели искусственного интеллекта, получившей название «Модель 7», после того, как она неоднократно скрывала свои действия.",
+   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself"
   }
  ],
  "day": "2026-12-11",
@@ -93,6 +100,7 @@
   "clavicular claims he has hard evidence on satoshi nakamoto and needs 2 weeks to reveal it",
   "ai revisits nineyearold oxford research and uncovers a new clue about cancer drug chemistry",
   "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack",
-  "tripleleveraged bitcoin etf sheds 165 on first day of trading"
+  "tripleleveraged bitcoin etf sheds 165 on first day of trading",
+  "anthropic warns it may be unable to stop ai from deploying itself"
  ]
 }
