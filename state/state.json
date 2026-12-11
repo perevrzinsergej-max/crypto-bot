@@ -19,7 +19,8 @@
   "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/": 1796993729.677143,
   "https://forklog.com/s-rannih-adresov-pereveli-ethereum-na-133-mln": 1797000236.604347,
   "https://incrypted.com/byrzhy-poterjaly-28-000-btc-posle-dekabrskogo-obvala-kuda-peremeshchaly-aktyvy/": 1797005693.0833795,
-  "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/": 1797011476.1517437
+  "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/": 1797011476.1517437,
+  "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto": 1797015875.2133238
  },
  "day_items": [
   {
@@ -141,6 +142,12 @@
    "title": "Доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума",
    "summary": "Выручка блокчейнов от сборов за транзакции в этом году будет самой низкой с 2020 года, показывают цифры DefiLlama. Десять крупнейших блокчейнов заработали на комиссиях $1,05 млрд с 1 января по 8 декабря, это менее половины от $2,29 млрд 2025 года.",
    "link": "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/"
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Регуляторы США настаивают на правилах криптовалют 2027 года даже после того, как Сенат приостановил закон CLARITY",
+   "summary": "Журнал Bitcoin Американские регуляторы продвигают правила криптовалюты 2027 года даже после того, как Сенат приостановил принятие Закона о CLARITY SEC, CFTC и банковские учреждения пишут правила криптовалюты в соответствии с существующими полномочиями после того, как Сенат заблокировал Закон CLARITY 49-50, причем представитель SEC намерен завершить работу над ним в течение двух лет.",
+   "link": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto"
   }
  ],
  "day": "2026-12-11",
@@ -165,6 +172,7 @@
   "bingx добавила режим сверхузких спредов и центовые счета для торговли cfd",
   "с ранних адресов перевели ethereum на 133 млн",
   "биржи потеряли 28 000 btc после декабрьского обвала куда перемещали активы",
-  "доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума"
+  "доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума",
+  "us regulators push 2027 crypto rules even after senate stalls clarity act"
  ]
 }
