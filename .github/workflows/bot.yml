@@ -1,0 +1,42 @@
+name: crypto-bot
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # новости каждые 30 минут
+    - cron: "0 18 * * *"     # итоги дня: 18:00 UTC = 21:00 по Москве
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Что опубликовать"
+        type: choice
+        options: [news, digest]
+        default: news
+permissions:
+  contents: write
+concurrency: crypto-bot
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Run
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: "@cryyptonewsss"
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          STATE_FILE: state/state.json
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 18 * * *" ] || [ "${{ inputs.mode }}" = "digest" ]; then
+            python bot.py digest
+          else
+            python bot.py news
+          fi
+      - name: Save state
+        run: |
+          git config user.name "crypto-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -f state/state.json || true
+          git commit -m "update state" || exit 0
+          git pull --rebase && git push
