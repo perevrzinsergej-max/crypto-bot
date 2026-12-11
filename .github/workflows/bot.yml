@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # всегда свежая версия файлов, даже при Re-run
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
@@ -37,6 +39,10 @@ jobs:
         run: |
           git config user.name "crypto-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -f state/state.json || true
+          cp state/state.json /tmp/state.json 2>/dev/null || exit 0
+          git fetch origin main
+          git reset --hard origin/main
+          mkdir -p state && cp /tmp/state.json state/state.json
+          git add -f state/state.json
           git commit -m "update state" || exit 0
-          git pull --rebase && git push
+          git push
