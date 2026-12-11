@@ -15,7 +15,8 @@
   "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger": 1796968413.2668204,
   "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd": 1796974413.8091404,
   "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844,
-  "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241
+  "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241,
+  "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/": 1796993729.677143
  },
  "day_items": [
   {
@@ -113,6 +114,12 @@
    "title": "Журналисты узнали о хакерских атаках на Киберкомандование США, ФБР и агентство ООН",
    "summary": "Злоумышленники получили доступ к двум внутренним сетям Киберкомандования США, которое отвечает за защиту военной инфраструктуры в киберпространстве.",
    "link": "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon"
+  },
+  {
+   "source": "Incrypted",
+   "title": "BingX добавила режим сверхузких спредов и центовые счета для торговли CFD",
+   "summary": "BingX запустила Ultra-Low Spread Mode со спредами на золото от 5 пунктов. Новые Cent Accounts позволяют торговать контрактами, размер которых составляет 1/100 от стандартных. Пользователи могут открыть до двух центовых счетов с независимым управлением средствами и позициями.",
+   "link": "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/"
   }
  ],
  "day": "2026-12-11",
@@ -133,6 +140,7 @@
   "разработчик предупредил об угрозе для taprootадресов на старых ledger",
   "объем ликвидаций биткоинлонгов за квартал достиг почти 10 млрд",
   "инвестиции sbi в xrpказначейство evernorth обесценились на 111 млн",
-  "журналисты узнали о хакерских атаках на киберкомандование сша фбр и агентство оон"
+  "журналисты узнали о хакерских атаках на киберкомандование сша фбр и агентство оон",
+  "bingx добавила режим сверхузких спредов и центовые счета для торговли cfd"
  ]
 }
