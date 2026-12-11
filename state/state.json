@@ -9,7 +9,8 @@
   "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796948999.2467394,
   "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/": 1796948999.246743,
   "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/": 1796949731.3460214,
-  "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/": 1796954757.6075778
+  "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/": 1796954757.6075778,
+  "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": 1796956102.20595
  },
  "day_items": [
   {
@@ -71,6 +72,12 @@
    "title": "Chainflip может потребоваться своп на сумму 3,6 миллиарда долларов, чтобы собрать достаточно комиссий для покрытия взлома на сумму 12,6 миллиона долларов.",
    "summary": "SwapKit направляет новые сделки через внешних поставщиков, в то время как собственный протокол Chainflip остается приостановленным. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETF с тройным кредитным плечом потерял 16,5% в первый день торгов",
+   "summary": "Новые фонды расширяют предложение крипто-ETF с кредитным плечом более чем в 2 раза, увеличивая подверженность инвесторов колебаниям цен на биткойны и эфир.",
+   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading"
   }
  ],
  "day": "2026-12-11",
@@ -85,6 +92,7 @@
   "heres what happened in crypto today",
   "clavicular claims he has hard evidence on satoshi nakamoto and needs 2 weeks to reveal it",
   "ai revisits nineyearold oxford research and uncovers a new clue about cancer drug chemistry",
-  "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack"
+  "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack",
+  "tripleleveraged bitcoin etf sheds 165 on first day of trading"
  ]
 }
