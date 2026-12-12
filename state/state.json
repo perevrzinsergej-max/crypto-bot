@@ -29,7 +29,8 @@
   "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797044826.561835,
   "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954,
   "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225,
-  "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027
+  "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027,
+  "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka": 1797066887.3086102
  },
  "day_items": [
   {
@@ -79,6 +80,12 @@
    "title": "Что случилось бы с Биткойном, если бы 1 миллион BTC Сатоши был украден и выброшен?",
    "summary": "Вот что сказал генеральный директор BitGo Майк Белше и считает ли он, что опасность реальна.",
    "link": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "16 лет без Сатоши: поиски создателя биткоина, борьба за его монеты и обвал рынка",
+   "summary": "12 декабря 2010 года Сатоши Накамото — создатель первой криптовалюты — оставил последнее сообщение на форуме BitcoinTalk. Спустя 16 лет споры о его личности так и не утихли, а в уходящем году к ним добавились борьба за монеты и обвал рынка, который почти вдвое снизил их стоимость.",
+   "link": "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka"
   }
  ],
  "day": "2026-12-12",
@@ -113,6 +120,7 @@
   "bitcoin treasury firm sold 275 million in btc and is now raising thousands to buy it back",
   "ииагента opencode научили красть данные криптоинвесторов кошелек bitkey столкнулся с утечками и другие события кибербезопасности",
   "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more",
-  "what would happen to bitcoin if satoshis 1 million btc were stolen and dumped"
+  "what would happen to bitcoin if satoshis 1 million btc were stolen and dumped",
+  "16 лет без сатоши поиски создателя биткоина борьба за его монеты и обвал рынка"
  ]
 }
