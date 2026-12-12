@@ -39,119 +39,18 @@
   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559,
   "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366,
   "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797105579.7546873,
-  "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842
+  "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842,
+  "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797113376.9621751
  },
  "day_items": [
   {
-   "source": "Bits.media",
-   "title": "Доход майнеров упал до четырехлетнего минимума",
-   "summary": "Хешпрайс майнеров биткоина, то есть доход в расчете на единицу вычислительной мощности, упал на 63% ниже минимумов криптозимы 2022 года. Показатель опустился до $21 в день на петахеш в секунду (ПХ/с), говорят данные аналитической платформы Glassnode.",
-   "link": "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "NYSE и Nasdaq раскрывают стоимость включения Уолл-стрит в сеть",
-   "summary": "Предлагаемая площадка NYSE будет немедленно обменивать стейблкоины на акции, в то время как Latitude Nasdaq будет проводить чистые сделки в течение дня и оставлять официальную запись своих токенов акций эмитентам или их трансфер-агентам. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ethereum Whale просыпается после 10 лет, чтобы переместить огромные активы: подробности внутри",
-   "summary": "Первоначально эти монеты были куплены по выгодной цене 1,47 доллара за ETH.",
-   "link": "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Со дна уже постучали? Прогнозы для рынка криптовалют",
-   "summary": "Биткоин и крупнейшие альткоины остаются под давлением после резкого падения начала декабря, но аналитики расходятся во мнениях о том, достиг ли рынок дна. Одни рассчитывают на восстановление к концу года, другие допускают новую волну продаж.",
-   "link": "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Биткойн-казначейская фирма продала BTC на 27,5 миллионов фунтов стерлингов и теперь собирает тысячи, чтобы выкупить их обратно.",
-   "summary": "Перепродажа 250 акций MORE добавляет около 3000 фунтов стерлингов в виде годовых дивидендов по текущей переменной ставке, что соответствует 13,9% чистой выручки. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "ИИ-агента OpenCode научили красть данные криптоинвесторов, кошелек Bitkey столкнулся с утечками и другие события кибербезопасности",
-   "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
-   "link": "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti"
-  },
-  {
    "source": "The Block",
-   "title": "Ledger подтверждает ошибку в приложении Bitcoin, генеральный директор BitGo о свалке монет Сатоши и многое другое",
-   "summary": "В сегодняшнем информационном бюллетене Ledger подтверждает наличие недостатка в приложении Bitcoin; Генеральный директор BitGo говорит, что биткойн восстановится «довольно быстро» после сброса монет Сатоши; и многое другое.",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Что случилось бы с Биткойном, если бы 1 миллион BTC Сатоши был украден и выброшен?",
-   "summary": "Вот что сказал генеральный директор BitGo Майк Белше и считает ли он, что опасность реальна.",
-   "link": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "16 лет без Сатоши: поиски создателя биткоина, борьба за его монеты и обвал рынка",
-   "summary": "12 декабря 2010 года Сатоши Накамото — создатель первой криптовалюты — оставил последнее сообщение на форуме BitcoinTalk. Спустя 16 лет споры о его личности так и не утихли, а в уходящем году к ним добавились борьба за монеты и обвал рынка, который почти вдвое снизил их стоимость.",
-   "link": "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Follow the Money: сделка Metaplanet на $129 млн, раунд JusToken и активность в секторе M&A",
-   "summary": "В период с 1 по 11 декабря 2026 года включительно редакция Incrypted зафиксировала 24 инвестиционные сделки. По 11 из них известны суммы финансирования. В целом за указанный период объем сделок в сфере Web3 составил $172,05 млн.",
-   "link": "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Ledger нашла уязвимость еще в семи приложениях",
-   "summary": "Команда Ledger обнаружила уязвимость еще в семи приложениях для своих аппаратных кошельков: при определенных условиях она позволяла восстановить приватный ключ пользователя. Компания завершила расследование и выпустила исправления, говорится в ее сообщении.",
-   "link": "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah"
-  },
-  {
-   "source": "Incrypted",
-   "title": "LBank раздает ваучеры на оплату криптовалютой: пользователи могут получить до 423,5 USDT",
-   "summary": "LBank запустила акцию Spending Voucher Giveaway с вознаграждениями до 423,5 USDT. За регистрацию, прохождение KYC и выполнение условий пользователи получат ваучеры на 3,5 USDT в течение семи дней. Дополнительные вознаграждения можно получить за приглашение до 10 новых пользователей, которые выполнят условия кампании.",
-   "link": "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Доходность биткоин-майнинга упала до рекордного минимума",
-   "summary": "По данным Glassnode, 11 декабря доход майнеров на единицу вычислительной мощности опустился до $21 за PH/s в сутки. Это на 63% ниже минимума медвежьего рынка 2022 года. На следующий день сложность майнинга снизилась на 7,18% — до 134,68 T.",
-   "link": "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "EchoTrade завершила запуск 200 токенов в 2026 году: отчет о цифрах и росте",
-   "summary": "EchoTrade, базирующийся в Дубае маркет-мейкер криптовалют, основанный в 2023 году, поддержал запуск 200 токенов в 2026 году. Сорок из запусков в этом году прошли через Binance Alpha, а 80% клиентов EchoTrade на Binance Alpha перешли на фьючерсы Binance после листинга.",
-   "link": "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/"
-  },
-  {
-   "source": "The Block",
-   "title": "«gg no re»: хакер заработал 5,2 миллиона долларов на протоколе Solana Hylo за 12 секунд",
-   "summary": "Примерно через 40 минут после начала атаки на кошельке злоумышленника появилось сообщение в сети, в котором он хвастался эксплойтом: «gg, не увидимся на x.com».",
-   "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Собственные ограничения SEC могут сделать торговлю акциями на блокчейне более дорогой",
-   "summary": "Покупка акций американской публичной компании на протяжении десятилетий выглядела одинаково: вы открываете брокерский счет, размещаете заказ в рабочее время в будние дни и ждете день, пока бэк-офисные системы Уолл-стрит переведут ваши деньги и документы о собственности. 2 ноября две финансовые компании протестировали совершенно разные способы торговли.",
-   "link": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/"
-  },
-  {
-   "source": "The Block",
-   "title": "Биткойн-ETFs прервали шестинедельную полосу оттока с еженедельным притоком в 571 миллион долларов, несмотря на потери в пятницу",
-   "summary": "Биткоин-фонды и фонды Hyperliquid были единственными из 15 категорий, которые сообщали о еженедельных притоках, а спотовые крипто-ETF в США собрали около 493,3 миллиона долларов вместе взятых.",
-   "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Выход Hyperliquid в крипто-ETF показывает, кто решает, какими токенами владеют инвесторы",
-   "summary": "В конце сентября каждые 100 долларов в криптоиндексном фонде Hashdex включали HYPE на сумму 3,34 доллара, токен торговой сети Hyperliquid. Те же 100 долларов в криптоиндексном фонде Франклина Темплтона не включали ни одного. Совсем недавно, в августе, компания, проводящая тест Франклина, добавила HYPE в сентябрьский список.",
-   "link": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/"
+   "title": "Криптограф Биткойна говорит, что переход на новую криптографию подписи «должен быть главным приоритетом Биткойна»",
+   "summary": "Тим Раффинг сказал, что новая атака, обнаруженная OpenAI и Anthropic, потенциально может повлечь за собой большие единовременные затраты, после чего взлом каждого ключа может оказаться дешевым.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
   }
  ],
- "day": "2026-12-12",
+ "day": "2026-12-13",
  "last_digest": "2026-12-12",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -193,6 +92,7 @@
   "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds",
   "the secs own restrictions could make blockchain stock trading more expensive",
   "bitcoin etfs snap sixweek outflow streak with 571 million weekly inflow despite friday losses",
-  "hyperliquids entry into crypto etfs reveals who decides which tokens investors own"
+  "hyperliquids entry into crypto etfs reveals who decides which tokens investors own",
+  "bitcoin cryptographer says moving to new signature cryptography has to be bitcoins top priority"
  ]
 }
