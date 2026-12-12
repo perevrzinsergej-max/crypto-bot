@@ -28,7 +28,8 @@
   "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503,
   "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797044826.561835,
   "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225
+  "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225,
+  "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027
  },
  "day_items": [
   {
@@ -72,6 +73,12 @@
    "title": "Ledger подтверждает ошибку в приложении Bitcoin, генеральный директор BitGo о свалке монет Сатоши и многое другое",
    "summary": "В сегодняшнем информационном бюллетене Ledger подтверждает наличие недостатка в приложении Bitcoin; Генеральный директор BitGo говорит, что биткойн восстановится «довольно быстро» после сброса монет Сатоши; и многое другое.",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Что случилось бы с Биткойном, если бы 1 миллион BTC Сатоши был украден и выброшен?",
+   "summary": "Вот что сказал генеральный директор BitGo Майк Белше и считает ли он, что опасность реальна.",
+   "link": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/"
   }
  ],
  "day": "2026-12-12",
@@ -105,6 +112,7 @@
   "со дна уже постучали прогнозы для рынка криптовалют",
   "bitcoin treasury firm sold 275 million in btc and is now raising thousands to buy it back",
   "ииагента opencode научили красть данные криптоинвесторов кошелек bitkey столкнулся с утечками и другие события кибербезопасности",
-  "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more"
+  "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more",
+  "what would happen to bitcoin if satoshis 1 million btc were stolen and dumped"
  ]
 }
