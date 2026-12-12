@@ -38,7 +38,8 @@
   "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797089750.8546288,
   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559,
   "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366,
-  "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797105579.7546873
+  "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797105579.7546873,
+  "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842
  },
  "day_items": [
   {
@@ -142,6 +143,12 @@
    "title": "Биткойн-ETFs прервали шестинедельную полосу оттока с еженедельным притоком в 571 миллион долларов, несмотря на потери в пятницу",
    "summary": "Биткоин-фонды и фонды Hyperliquid были единственными из 15 категорий, которые сообщали о еженедельных притоках, а спотовые крипто-ETF в США собрали около 493,3 миллиона долларов вместе взятых.",
    "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Выход Hyperliquid в крипто-ETF показывает, кто решает, какими токенами владеют инвесторы",
+   "summary": "В конце сентября каждые 100 долларов в криптоиндексном фонде Hashdex включали HYPE на сумму 3,34 доллара, токен торговой сети Hyperliquid. Те же 100 долларов в криптоиндексном фонде Франклина Темплтона не включали ни одного. Совсем недавно, в августе, компания, проводящая тест Франклина, добавила HYPE в сентябрьский список.",
+   "link": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/"
   }
  ],
  "day": "2026-12-12",
@@ -185,6 +192,7 @@
   "echotrade completed 200 token launches in 2026 numbers and growth report",
   "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds",
   "the secs own restrictions could make blockchain stock trading more expensive",
-  "bitcoin etfs snap sixweek outflow streak with 571 million weekly inflow despite friday losses"
+  "bitcoin etfs snap sixweek outflow streak with 571 million weekly inflow despite friday losses",
+  "hyperliquids entry into crypto etfs reveals who decides which tokens investors own"
  ]
 }
