@@ -33,7 +33,8 @@
   "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka": 1797066887.3086102,
   "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/": 1797071825.6754322,
   "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah": 1797076027.801413,
-  "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/": 1797080308.840523
+  "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/": 1797080308.840523,
+  "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma": 1797085551.1377914
  },
  "day_items": [
   {
@@ -107,6 +108,12 @@
    "title": "LBank раздает ваучеры на оплату криптовалютой: пользователи могут получить до 423,5 USDT",
    "summary": "LBank запустила акцию Spending Voucher Giveaway с вознаграждениями до 423,5 USDT. За регистрацию, прохождение KYC и выполнение условий пользователи получат ваучеры на 3,5 USDT в течение семи дней. Дополнительные вознаграждения можно получить за приглашение до 10 новых пользователей, которые выполнят условия кампании.",
    "link": "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Доходность биткоин-майнинга упала до рекордного минимума",
+   "summary": "По данным Glassnode, 11 декабря доход майнеров на единицу вычислительной мощности опустился до $21 за PH/s в сутки. Это на 63% ниже минимума медвежьего рынка 2022 года. На следующий день сложность майнинга снизилась на 7,18% — до 134,68 T.",
+   "link": "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma"
   }
  ],
  "day": "2026-12-12",
@@ -145,6 +152,7 @@
   "16 лет без сатоши поиски создателя биткоина борьба за его монеты и обвал рынка",
   "follow the money сделка metaplanet на 129 млн раунд justoken и активность в секторе ma",
   "ledger нашла уязвимость еще в семи приложениях",
-  "lbank раздает ваучеры на оплату криптовалютой пользователи могут получить до 4235 usdt"
+  "lbank раздает ваучеры на оплату криптовалютой пользователи могут получить до 4235 usdt",
+  "доходность биткоинмайнинга упала до рекордного минимума"
  ]
 }
