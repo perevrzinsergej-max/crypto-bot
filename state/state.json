@@ -24,7 +24,8 @@
   "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/": 1797021348.180367,
   "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469,
   "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/": 1797029869.7669861,
-  "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/": 1797033563.9532692
+  "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/": 1797033563.9532692,
+  "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503
  },
  "day_items": [
   {
@@ -44,6 +45,12 @@
    "title": "Ethereum Whale просыпается после 10 лет, чтобы переместить огромные активы: подробности внутри",
    "summary": "Первоначально эти монеты были куплены по выгодной цене 1,47 доллара за ETH.",
    "link": "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Со дна уже постучали? Прогнозы для рынка криптовалют",
+   "summary": "Биткоин и крупнейшие альткоины остаются под давлением после резкого падения начала декабря, но аналитики расходятся во мнениях о том, достиг ли рынок дна. Одни рассчитывают на восстановление к концу года, другие допускают новую волну продаж.",
+   "link": "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/"
   }
  ],
  "day": "2026-12-12",
@@ -73,6 +80,7 @@
   "банк россии не готов начислять проценты на цифровые рубли",
   "доход майнеров упал до четырехлетнего минимума",
   "nyse and nasdaq reveal the cost of bringing wall street onchain",
-  "ethereum whale wakes up after 10 years to move massive holdings details inside"
+  "ethereum whale wakes up after 10 years to move massive holdings details inside",
+  "со дна уже постучали прогнозы для рынка криптовалют"
  ]
 }
