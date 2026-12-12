@@ -32,7 +32,8 @@
   "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027,
   "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka": 1797066887.3086102,
   "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/": 1797071825.6754322,
-  "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah": 1797076027.801413
+  "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah": 1797076027.801413,
+  "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/": 1797080308.840523
  },
  "day_items": [
   {
@@ -100,6 +101,12 @@
    "title": "Ledger нашла уязвимость еще в семи приложениях",
    "summary": "Команда Ledger обнаружила уязвимость еще в семи приложениях для своих аппаратных кошельков: при определенных условиях она позволяла восстановить приватный ключ пользователя. Компания завершила расследование и выпустила исправления, говорится в ее сообщении.",
    "link": "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah"
+  },
+  {
+   "source": "Incrypted",
+   "title": "LBank раздает ваучеры на оплату криптовалютой: пользователи могут получить до 423,5 USDT",
+   "summary": "LBank запустила акцию Spending Voucher Giveaway с вознаграждениями до 423,5 USDT. За регистрацию, прохождение KYC и выполнение условий пользователи получат ваучеры на 3,5 USDT в течение семи дней. Дополнительные вознаграждения можно получить за приглашение до 10 новых пользователей, которые выполнят условия кампании.",
+   "link": "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/"
   }
  ],
  "day": "2026-12-12",
@@ -137,6 +144,7 @@
   "what would happen to bitcoin if satoshis 1 million btc were stolen and dumped",
   "16 лет без сатоши поиски создателя биткоина борьба за его монеты и обвал рынка",
   "follow the money сделка metaplanet на 129 млн раунд justoken и активность в секторе ma",
-  "ledger нашла уязвимость еще в семи приложениях"
+  "ledger нашла уязвимость еще в семи приложениях",
+  "lbank раздает ваучеры на оплату криптовалютой пользователи могут получить до 4235 usdt"
  ]
 }
