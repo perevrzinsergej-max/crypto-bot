@@ -31,7 +31,8 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225,
   "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027,
   "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka": 1797066887.3086102,
-  "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/": 1797071825.6754322
+  "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/": 1797071825.6754322,
+  "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah": 1797076027.801413
  },
  "day_items": [
   {
@@ -93,6 +94,12 @@
    "title": "Follow the Money: сделка Metaplanet на $129 млн, раунд JusToken и активность в секторе M&A",
    "summary": "В период с 1 по 11 декабря 2026 года включительно редакция Incrypted зафиксировала 24 инвестиционные сделки. По 11 из них известны суммы финансирования. В целом за указанный период объем сделок в сфере Web3 составил $172,05 млн.",
    "link": "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Ledger нашла уязвимость еще в семи приложениях",
+   "summary": "Команда Ledger обнаружила уязвимость еще в семи приложениях для своих аппаратных кошельков: при определенных условиях она позволяла восстановить приватный ключ пользователя. Компания завершила расследование и выпустила исправления, говорится в ее сообщении.",
+   "link": "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah"
   }
  ],
  "day": "2026-12-12",
@@ -129,6 +136,7 @@
   "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more",
   "what would happen to bitcoin if satoshis 1 million btc were stolen and dumped",
   "16 лет без сатоши поиски создателя биткоина борьба за его монеты и обвал рынка",
-  "follow the money сделка metaplanet на 129 млн раунд justoken и активность в секторе ma"
+  "follow the money сделка metaplanet на 129 млн раунд justoken и активность в секторе ma",
+  "ledger нашла уязвимость еще в семи приложениях"
  ]
 }
