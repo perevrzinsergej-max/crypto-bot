@@ -35,7 +35,8 @@
   "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah": 1797076027.801413,
   "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/": 1797080308.840523,
   "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma": 1797085551.1377914,
-  "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797089750.8546288
+  "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797089750.8546288,
+  "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559
  },
  "day_items": [
   {
@@ -121,6 +122,12 @@
    "title": "EchoTrade завершила запуск 200 токенов в 2026 году: отчет о цифрах и росте",
    "summary": "EchoTrade, базирующийся в Дубае маркет-мейкер криптовалют, основанный в 2023 году, поддержал запуск 200 токенов в 2026 году. Сорок из запусков в этом году прошли через Binance Alpha, а 80% клиентов EchoTrade на Binance Alpha перешли на фьючерсы Binance после листинга.",
    "link": "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/"
+  },
+  {
+   "source": "The Block",
+   "title": "«gg no re»: хакер заработал 5,2 миллиона долларов на протоколе Solana Hylo за 12 секунд",
+   "summary": "Примерно через 40 минут после начала атаки на кошельке злоумышленника появилось сообщение в сети, в котором он хвастался эксплойтом: «gg, не увидимся на x.com».",
+   "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
   }
  ],
  "day": "2026-12-12",
@@ -161,6 +168,7 @@
   "ledger нашла уязвимость еще в семи приложениях",
   "lbank раздает ваучеры на оплату криптовалютой пользователи могут получить до 4235 usdt",
   "доходность биткоинмайнинга упала до рекордного минимума",
-  "echotrade completed 200 token launches in 2026 numbers and growth report"
+  "echotrade completed 200 token launches in 2026 numbers and growth report",
+  "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds"
  ]
 }
