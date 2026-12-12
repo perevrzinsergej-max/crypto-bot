@@ -36,7 +36,8 @@
   "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/": 1797080308.840523,
   "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma": 1797085551.1377914,
   "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797089750.8546288,
-  "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559
+  "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559,
+  "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366
  },
  "day_items": [
   {
@@ -128,6 +129,12 @@
    "title": "«gg no re»: хакер заработал 5,2 миллиона долларов на протоколе Solana Hylo за 12 секунд",
    "summary": "Примерно через 40 минут после начала атаки на кошельке злоумышленника появилось сообщение в сети, в котором он хвастался эксплойтом: «gg, не увидимся на x.com».",
    "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Собственные ограничения SEC могут сделать торговлю акциями на блокчейне более дорогой",
+   "summary": "Покупка акций американской публичной компании на протяжении десятилетий выглядела одинаково: вы открываете брокерский счет, размещаете заказ в рабочее время в будние дни и ждете день, пока бэк-офисные системы Уолл-стрит переведут ваши деньги и документы о собственности. 2 ноября две финансовые компании протестировали совершенно разные способы торговли.",
+   "link": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/"
   }
  ],
  "day": "2026-12-12",
@@ -169,6 +176,7 @@
   "lbank раздает ваучеры на оплату криптовалютой пользователи могут получить до 4235 usdt",
   "доходность биткоинмайнинга упала до рекордного минимума",
   "echotrade completed 200 token launches in 2026 numbers and growth report",
-  "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds"
+  "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds",
+  "the secs own restrictions could make blockchain stock trading more expensive"
  ]
 }
