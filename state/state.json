@@ -27,7 +27,8 @@
   "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/": 1797033563.9532692,
   "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503,
   "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797044826.561835,
-  "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954
+  "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225
  },
  "day_items": [
   {
@@ -65,6 +66,12 @@
    "title": "ИИ-агента OpenCode научили красть данные криптоинвесторов, кошелек Bitkey столкнулся с утечками и другие события кибербезопасности",
    "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
    "link": "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti"
+  },
+  {
+   "source": "The Block",
+   "title": "Ledger подтверждает ошибку в приложении Bitcoin, генеральный директор BitGo о свалке монет Сатоши и многое другое",
+   "summary": "В сегодняшнем информационном бюллетене Ledger подтверждает наличие недостатка в приложении Bitcoin; Генеральный директор BitGo говорит, что биткойн восстановится «довольно быстро» после сброса монет Сатоши; и многое другое.",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
   }
  ],
  "day": "2026-12-12",
@@ -97,6 +104,7 @@
   "ethereum whale wakes up after 10 years to move massive holdings details inside",
   "со дна уже постучали прогнозы для рынка криптовалют",
   "bitcoin treasury firm sold 275 million in btc and is now raising thousands to buy it back",
-  "ииагента opencode научили красть данные криптоинвесторов кошелек bitkey столкнулся с утечками и другие события кибербезопасности"
+  "ииагента opencode научили красть данные криптоинвесторов кошелек bitkey столкнулся с утечками и другие события кибербезопасности",
+  "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more"
  ]
 }
