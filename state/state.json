@@ -37,7 +37,8 @@
   "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma": 1797085551.1377914,
   "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797089750.8546288,
   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559,
-  "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366
+  "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366,
+  "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797105579.7546873
  },
  "day_items": [
   {
@@ -135,6 +136,12 @@
    "title": "Собственные ограничения SEC могут сделать торговлю акциями на блокчейне более дорогой",
    "summary": "Покупка акций американской публичной компании на протяжении десятилетий выглядела одинаково: вы открываете брокерский счет, размещаете заказ в рабочее время в будние дни и ждете день, пока бэк-офисные системы Уолл-стрит переведут ваши деньги и документы о собственности. 2 ноября две финансовые компании протестировали совершенно разные способы торговли.",
    "link": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/"
+  },
+  {
+   "source": "The Block",
+   "title": "Биткойн-ETFs прервали шестинедельную полосу оттока с еженедельным притоком в 571 миллион долларов, несмотря на потери в пятницу",
+   "summary": "Биткоин-фонды и фонды Hyperliquid были единственными из 15 категорий, которые сообщали о еженедельных притоках, а спотовые крипто-ETF в США собрали около 493,3 миллиона долларов вместе взятых.",
+   "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
   }
  ],
  "day": "2026-12-12",
@@ -177,6 +184,7 @@
   "доходность биткоинмайнинга упала до рекордного минимума",
   "echotrade completed 200 token launches in 2026 numbers and growth report",
   "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds",
-  "the secs own restrictions could make blockchain stock trading more expensive"
+  "the secs own restrictions could make blockchain stock trading more expensive",
+  "bitcoin etfs snap sixweek outflow streak with 571 million weekly inflow despite friday losses"
  ]
 }
