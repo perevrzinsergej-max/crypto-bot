@@ -25,7 +25,8 @@
   "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469,
   "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/": 1797029869.7669861,
   "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/": 1797033563.9532692,
-  "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503
+  "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503,
+  "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797044826.561835
  },
  "day_items": [
   {
@@ -51,6 +52,12 @@
    "title": "Со дна уже постучали? Прогнозы для рынка криптовалют",
    "summary": "Биткоин и крупнейшие альткоины остаются под давлением после резкого падения начала декабря, но аналитики расходятся во мнениях о том, достиг ли рынок дна. Одни рассчитывают на восстановление к концу года, другие допускают новую волну продаж.",
    "link": "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Биткойн-казначейская фирма продала BTC на 27,5 миллионов фунтов стерлингов и теперь собирает тысячи, чтобы выкупить их обратно.",
+   "summary": "Перепродажа 250 акций MORE добавляет около 3000 фунтов стерлингов в виде годовых дивидендов по текущей переменной ставке, что соответствует 13,9% чистой выручки. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/"
   }
  ],
  "day": "2026-12-12",
@@ -81,6 +88,7 @@
   "доход майнеров упал до четырехлетнего минимума",
   "nyse and nasdaq reveal the cost of bringing wall street onchain",
   "ethereum whale wakes up after 10 years to move massive holdings details inside",
-  "со дна уже постучали прогнозы для рынка криптовалют"
+  "со дна уже постучали прогнозы для рынка криптовалют",
+  "bitcoin treasury firm sold 275 million in btc and is now raising thousands to buy it back"
  ]
 }
