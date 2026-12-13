@@ -54,7 +54,8 @@
   "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044,
   "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508,
   "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064,
-  "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078
+  "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078,
+  "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115
  },
  "day_items": [
   {
@@ -146,6 +147,12 @@
    "title": "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
    "summary": "В Омской области России суд отправил в следственный изолятор жителя Седельниковского района. Мужчину обвиняют в создании майнинговой фермы. Решения об аресте удалось добиться после предъявления задержанному статьи о хранении боеприпасов.",
    "link": "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Токенизированные акции столкнутся с новым испытанием в 2027 году, поскольку аналитики отмечают ключевые препятствия",
+   "summary": "Токенизированным акциям, возможно, потребуются более глубокие связи с брокерами и традиционными биржами, прежде чем привлекать основных эмитентов.",
+   "link": "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/"
   }
  ],
  "day": "2026-12-13",
@@ -205,6 +212,7 @@
   "why moving 340526 bitcoin may have said little about selling",
   "crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
   "lnd moves closer to letting bitcoin merchants reuse one lightning qr code at checkout",
-  "майнеру разрушили ферму и обвинили в хранении боеприпасов"
+  "майнеру разрушили ферму и обвинили в хранении боеприпасов",
+  "tokenized stocks face new test in 2027 as analyst flags key hurdles"
  ]
 }
