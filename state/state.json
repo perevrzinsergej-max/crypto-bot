@@ -52,7 +52,8 @@
   "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov": 1797170982.7380965,
   "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs": 1797175235.0605233,
   "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044,
-  "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508
+  "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508,
+  "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064
  },
  "day_items": [
   {
@@ -132,6 +133,12 @@
    "title": "Криптовалютные биржи объявляют о ликвидациях на миллиарды и оставляют свои доходы загадкой",
    "summary": "Когда в начале декабря биткойн упал ниже 42 000 долларов, одному трейдеру на Binance пришлось принудительно закрыть позицию на 52 миллиона долларов. По данным Alphractal, 3 и 4 декабря биржи ликвидировали более 832 000 позиций на сумму более $7 млрд, а почти $6 млрд поступило от длинных позиций.",
    "link": "https://cryptoslate.com/who-gets-money-crypto-liquidations/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "LND приближается к тому, чтобы позволить продавцам биткойнов повторно использовать один QR-код Lightning при оформлении заказа",
+   "summary": "Слияние 9 декабря позволит BOLT 12 получить в стандартных сборках обновленный код, который еще не появился в опубликованной версии. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/"
   }
  ],
  "day": "2026-12-13",
@@ -189,6 +196,7 @@
   "австралийское криптоприложение заморозило вывод средств под угрозой деньги 10 тысяч клиентов",
   "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс",
   "why moving 340526 bitcoin may have said little about selling",
-  "crypto exchanges publish billions in liquidations and leave their own earnings a mystery"
+  "crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
+  "lnd moves closer to letting bitcoin merchants reuse one lightning qr code at checkout"
  ]
 }
