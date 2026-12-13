@@ -48,7 +48,8 @@
   "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/": 1797150757.212057,
   "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/": 1797156410.0439482,
   "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461,
-  "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437
+  "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437,
+  "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov": 1797170982.7380965
  },
  "day_items": [
   {
@@ -104,6 +105,12 @@
    "title": "Майнер забрал 23,2 BTC на $1,1 млн из-за ошибки при переводе",
    "summary": "Неизвестный майнер получил 23,2 BTC стоимостью около $1,1 млн, воспользовавшись ошибкой в транзакции другого пользователя. Как сообщил глава исследований Galaxy Digital Алекс Торн, владелец кошелька, хранившего биткоины с 2015 года, отправил монеты на пять адресов с некорректными условиями расходования. Из-за ошибки средства мог забрать любой участник сети.",
    "link": "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Австралийское криптоприложение заморозило вывод средств. Под угрозой деньги 10 тысяч клиентов",
+   "summary": "Криптоприложение Bamboo приостановило операции, оставив без доступа к средствам около 10 500 пользователей. Общая сумма замороженных активов составляет 18,5 млн австралийских долларов (около $12 млн). Компания позволяла инвестировать небольшие суммы в криптовалюты, округляя повседневные покупки.",
+   "link": "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov"
   }
  ],
  "day": "2026-12-13",
@@ -157,6 +164,7 @@
   "инвесторы переместили более 30 млрд в биткоинах с уязвимых к квантовым атакам адресов  chainalysis",
   "grayscale назвала ключевые тренды и перспективные криптопроекты 2027 года",
   "разработчики conflux готовят экстренный хардфорк после сбоя в блокчейне",
-  "майнер забрал 232 btc на 11 млн изза ошибки при переводе"
+  "майнер забрал 232 btc на 11 млн изза ошибки при переводе",
+  "австралийское криптоприложение заморозило вывод средств под угрозой деньги 10 тысяч клиентов"
  ]
 }
