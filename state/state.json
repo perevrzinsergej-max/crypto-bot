@@ -43,7 +43,8 @@
   "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797113376.9621751,
   "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/": 1797116959.1604254,
   "https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/": 1797121010.5290263,
-  "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/": 1797128142.0026977
+  "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/": 1797128142.0026977,
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/": 1797135145.6618807
  },
  "day_items": [
   {
@@ -69,6 +70,12 @@
    "title": "Биткоин-разработчики провели первую квантово-устойчивую транзакцию",
    "summary": "Разработчики Биткоина объявили, что отправили первую устойчивую к квантовым атакам мультиподписную транзакцию в сети первой криптовалюты. Разработчики стали помечать подобные операции сокращением PQC — «постквантовая криптография».",
    "link": "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/"
+  },
+  {
+   "source": "NewsBTC",
+   "title": "Давление на продажу биткойнов ослабевает? Приток краткосрочных держателей упал на 77%",
+   "summary": "Депозиты биткойнов от краткосрочных держателей резко упали на Binance и Coinbase. Последние данные о ценах и ETF показывают, почему ослабления давления со стороны продавцов может быть недостаточно для длительного восстановления.",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/"
   }
  ],
  "day": "2026-12-13",
@@ -117,6 +124,7 @@
   "bitcoin cryptographer says moving to new signature cryptography has to be bitcoins top priority",
   "ethereums quantum proposal could leave smaller validators without a vote on transaction finality",
   "в дагестане уничтожили майнинговую ферму на 14 устройств",
-  "биткоинразработчики провели первую квантовоустойчивую транзакцию"
+  "биткоинразработчики провели первую квантовоустойчивую транзакцию",
+  "bitcoin selling pressure eases short term holder inflows drop 77"
  ]
 }
