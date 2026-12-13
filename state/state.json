@@ -47,7 +47,8 @@
   "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/": 1797135145.6618807,
   "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/": 1797150757.212057,
   "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/": 1797156410.0439482,
-  "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461
+  "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461,
+  "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437
  },
  "day_items": [
   {
@@ -97,6 +98,12 @@
    "title": "Разработчики Conflux готовят экстренный хардфорк после сбоя в блокчейне",
    "summary": "В основной сети Conflux возникли проблемы с производством блоков. Разработчики готовят экстренное обновление, чтобы восстановить нормальную работу блокчейна. На фоне сбоя криптобиржи Upbit и Bithumb приостановили ввод и вывод токенов CFX, но сохранили возможность торговли. Причину неполадок команда пока не установила.",
    "link": "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Майнер забрал 23,2 BTC на $1,1 млн из-за ошибки при переводе",
+   "summary": "Неизвестный майнер получил 23,2 BTC стоимостью около $1,1 млн, воспользовавшись ошибкой в транзакции другого пользователя. Как сообщил глава исследований Galaxy Digital Алекс Торн, владелец кошелька, хранившего биткоины с 2015 года, отправил монеты на пять адресов с некорректными условиями расходования. Из-за ошибки средства мог забрать любой участник сети.",
+   "link": "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode"
   }
  ],
  "day": "2026-12-13",
@@ -149,6 +156,7 @@
   "bitcoin selling pressure eases short term holder inflows drop 77",
   "инвесторы переместили более 30 млрд в биткоинах с уязвимых к квантовым атакам адресов  chainalysis",
   "grayscale назвала ключевые тренды и перспективные криптопроекты 2027 года",
-  "разработчики conflux готовят экстренный хардфорк после сбоя в блокчейне"
+  "разработчики conflux готовят экстренный хардфорк после сбоя в блокчейне",
+  "майнер забрал 232 btc на 11 млн изза ошибки при переводе"
  ]
 }
