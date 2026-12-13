@@ -46,7 +46,8 @@
   "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/": 1797128142.0026977,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/": 1797135145.6618807,
   "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/": 1797150757.212057,
-  "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/": 1797156410.0439482
+  "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/": 1797156410.0439482,
+  "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461
  },
  "day_items": [
   {
@@ -90,6 +91,12 @@
    "title": "Grayscale назвала ключевые тренды и перспективные криптопроекты 2027 года",
    "summary": "Grayscale ожидает, что в 2027 году токенизация станет одним из главных факторов трансформации финансовых рынков. Аналитики назвали квантовые угрозы и ИИ ключевыми вызовами для безопасности блокчейнов, одновременно отметив перспективы биткоина, Ethereum и Zcash как средств сохранения стоимости.",
    "link": "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Разработчики Conflux готовят экстренный хардфорк после сбоя в блокчейне",
+   "summary": "В основной сети Conflux возникли проблемы с производством блоков. Разработчики готовят экстренное обновление, чтобы восстановить нормальную работу блокчейна. На фоне сбоя криптобиржи Upbit и Bithumb приостановили ввод и вывод токенов CFX, но сохранили возможность торговли. Причину неполадок команда пока не установила.",
+   "link": "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne"
   }
  ],
  "day": "2026-12-13",
@@ -141,6 +148,7 @@
   "биткоинразработчики провели первую квантовоустойчивую транзакцию",
   "bitcoin selling pressure eases short term holder inflows drop 77",
   "инвесторы переместили более 30 млрд в биткоинах с уязвимых к квантовым атакам адресов  chainalysis",
-  "grayscale назвала ключевые тренды и перспективные криптопроекты 2027 года"
+  "grayscale назвала ключевые тренды и перспективные криптопроекты 2027 года",
+  "разработчики conflux готовят экстренный хардфорк после сбоя в блокчейне"
  ]
 }
