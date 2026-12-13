@@ -42,7 +42,8 @@
   "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842,
   "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797113376.9621751,
   "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/": 1797116959.1604254,
-  "https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/": 1797121010.5290263
+  "https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/": 1797121010.5290263,
+  "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/": 1797128142.0026977
  },
  "day_items": [
   {
@@ -62,6 +63,12 @@
    "title": "В Дагестане уничтожили майнинговую ферму на 14 устройств",
    "summary": "В селе Унцукуль Унцукульского района Дагестана силовики и энергетики уничтожили тайно работавшую майнинг-ферму. Компания «Дагестанэнерго» подсчитывает размер ущерба.",
    "link": "https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Биткоин-разработчики провели первую квантово-устойчивую транзакцию",
+   "summary": "Разработчики Биткоина объявили, что отправили первую устойчивую к квантовым атакам мультиподписную транзакцию в сети первой криптовалюты. Разработчики стали помечать подобные операции сокращением PQC — «постквантовая криптография».",
+   "link": "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/"
   }
  ],
  "day": "2026-12-13",
@@ -109,6 +116,7 @@
   "hyperliquids entry into crypto etfs reveals who decides which tokens investors own",
   "bitcoin cryptographer says moving to new signature cryptography has to be bitcoins top priority",
   "ethereums quantum proposal could leave smaller validators without a vote on transaction finality",
-  "в дагестане уничтожили майнинговую ферму на 14 устройств"
+  "в дагестане уничтожили майнинговую ферму на 14 устройств",
+  "биткоинразработчики провели первую квантовоустойчивую транзакцию"
  ]
 }
