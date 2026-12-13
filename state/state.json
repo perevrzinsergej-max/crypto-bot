@@ -51,7 +51,8 @@
   "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437,
   "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov": 1797170982.7380965,
   "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs": 1797175235.0605233,
-  "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044
+  "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044,
+  "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508
  },
  "day_items": [
   {
@@ -125,6 +126,12 @@
    "title": "Почему перемещение 340 526 биткойнов могло мало сказать о продаже",
    "summary": "Согласно корректировке фирмы, показатель на 6 декабря составит 41,9 миллиона монето-дней по сравнению с опубликованными 753,9 миллионами. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Криптовалютные биржи объявляют о ликвидациях на миллиарды и оставляют свои доходы загадкой",
+   "summary": "Когда в начале декабря биткойн упал ниже 42 000 долларов, одному трейдеру на Binance пришлось принудительно закрыть позицию на 52 миллиона долларов. По данным Alphractal, 3 и 4 декабря биржи ликвидировали более 832 000 позиций на сумму более $7 млрд, а почти $6 млрд поступило от длинных позиций.",
+   "link": "https://cryptoslate.com/who-gets-money-crypto-liquidations/"
   }
  ],
  "day": "2026-12-13",
@@ -181,6 +188,7 @@
   "майнер забрал 232 btc на 11 млн изза ошибки при переводе",
   "австралийское криптоприложение заморозило вывод средств под угрозой деньги 10 тысяч клиентов",
   "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс",
-  "why moving 340526 bitcoin may have said little about selling"
+  "why moving 340526 bitcoin may have said little about selling",
+  "crypto exchanges publish billions in liquidations and leave their own earnings a mystery"
  ]
 }
