@@ -55,9 +55,17 @@
   "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508,
   "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064,
   "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078,
-  "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115
+  "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115,
+  "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/": 1797202625.476542
  },
- "day_items": [],
+ "day_items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Optimism сокращает примерно половину своего персонала, говорит уволенный инженер OP Labs",
+   "summary": "Доказательствам ZK Optimism для быстрого вывода средств оставалось два дня до запуска, когда Ethereum Foundation пометил кривую BN254 как небезопасную.",
+   "link": "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/"
+  }
+ ],
  "day": "2026-12-14",
  "last_digest": "2026-12-13",
  "posted_titles": [
@@ -116,6 +124,7 @@
   "crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
   "lnd moves closer to letting bitcoin merchants reuse one lightning qr code at checkout",
   "майнеру разрушили ферму и обвинили в хранении боеприпасов",
-  "tokenized stocks face new test in 2027 as analyst flags key hurdles"
+  "tokenized stocks face new test in 2027 as analyst flags key hurdles",
+  "optimism cuts about half its staff says laidoff op labs engineer"
  ]
 }
