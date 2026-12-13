@@ -50,7 +50,8 @@
   "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461,
   "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437,
   "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov": 1797170982.7380965,
-  "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs": 1797175235.0605233
+  "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs": 1797175235.0605233,
+  "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044
  },
  "day_items": [
   {
@@ -118,6 +119,12 @@
    "title": "Итоги недели: неудачный тест биткоином $50 000 и «ястребиная» ФРС",
    "summary": "Федеральная резервная система США повысила ключевую ставку и подала жесткий сигнал рынкам, биткоин не смог закрепиться выше $50 000, разработчики криптовалют ускорили подготовку к постквантовой эре и другие события уходящей недели.",
    "link": "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Почему перемещение 340 526 биткойнов могло мало сказать о продаже",
+   "summary": "Согласно корректировке фирмы, показатель на 6 декабря составит 41,9 миллиона монето-дней по сравнению с опубликованными 753,9 миллионами. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/"
   }
  ],
  "day": "2026-12-13",
@@ -173,6 +180,7 @@
   "разработчики conflux готовят экстренный хардфорк после сбоя в блокчейне",
   "майнер забрал 232 btc на 11 млн изза ошибки при переводе",
   "австралийское криптоприложение заморозило вывод средств под угрозой деньги 10 тысяч клиентов",
-  "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс"
+  "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс",
+  "why moving 340526 bitcoin may have said little about selling"
  ]
 }
