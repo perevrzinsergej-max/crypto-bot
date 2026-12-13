@@ -53,7 +53,8 @@
   "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs": 1797175235.0605233,
   "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044,
   "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508,
-  "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064
+  "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064,
+  "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078
  },
  "day_items": [
   {
@@ -139,6 +140,12 @@
    "title": "LND приближается к тому, чтобы позволить продавцам биткойнов повторно использовать один QR-код Lightning при оформлении заказа",
    "summary": "Слияние 9 декабря позволит BOLT 12 получить в стандартных сборках обновленный код, который еще не появился в опубликованной версии. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Майнеру разрушили ферму и обвинили в хранении боеприпасов",
+   "summary": "В Омской области России суд отправил в следственный изолятор жителя Седельниковского района. Мужчину обвиняют в создании майнинговой фермы. Решения об аресте удалось добиться после предъявления задержанному статьи о хранении боеприпасов.",
+   "link": "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/"
   }
  ],
  "day": "2026-12-13",
@@ -197,6 +204,7 @@
   "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс",
   "why moving 340526 bitcoin may have said little about selling",
   "crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
-  "lnd moves closer to letting bitcoin merchants reuse one lightning qr code at checkout"
+  "lnd moves closer to letting bitcoin merchants reuse one lightning qr code at checkout",
+  "майнеру разрушили ферму и обвинили в хранении боеприпасов"
  ]
 }
