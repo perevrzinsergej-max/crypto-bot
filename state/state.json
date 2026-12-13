@@ -44,7 +44,8 @@
   "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/": 1797116959.1604254,
   "https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/": 1797121010.5290263,
   "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/": 1797128142.0026977,
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/": 1797135145.6618807
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/": 1797135145.6618807,
+  "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/": 1797150757.212057
  },
  "day_items": [
   {
@@ -76,6 +77,12 @@
    "title": "Давление на продажу биткойнов ослабевает? Приток краткосрочных держателей упал на 77%",
    "summary": "Депозиты биткойнов от краткосрочных держателей резко упали на Binance и Coinbase. Последние данные о ценах и ETF показывают, почему ослабления давления со стороны продавцов может быть недостаточно для длительного восстановления.",
    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Инвесторы переместили более $30 млрд в биткоинах с уязвимых к квантовым атакам адресов — Chainalysis",
+   "summary": "Примерно за неделю с уязвимых к квантовым атакам биткоин-адресов переместили активы на сумму более $30 млрд. Движение также зафиксировали среди биткоинов, которые считались утраченными, на сумму почти $1 млрд, в частности среди монет, добытых в 2009 году.",
+   "link": "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/"
   }
  ],
  "day": "2026-12-13",
@@ -125,6 +132,7 @@
   "ethereums quantum proposal could leave smaller validators without a vote on transaction finality",
   "в дагестане уничтожили майнинговую ферму на 14 устройств",
   "биткоинразработчики провели первую квантовоустойчивую транзакцию",
-  "bitcoin selling pressure eases short term holder inflows drop 77"
+  "bitcoin selling pressure eases short term holder inflows drop 77",
+  "инвесторы переместили более 30 млрд в биткоинах с уязвимых к квантовым атакам адресов  chainalysis"
  ]
 }
