@@ -58,7 +58,8 @@
   "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115,
   "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/": 1797202625.476542,
   "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797206100.9647698,
-  "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308
+  "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308,
+  "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797217798.3770669
  },
  "day_items": [
   {
@@ -78,6 +79,12 @@
    "title": "Биткойн прервал 9-недельную полосу неудач, прибавив почти 3%",
    "summary": "Единственный раз, когда Биткойн зафиксировал потери девять недель подряд, был в 2022 году, когда менее чем за две недели он потерял еще 40%.",
    "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Владельцы биткойнов за неделю вывели 30 миллиардов долларов с квантово-уязвимых адресов",
+   "summary": "По данным Chainaанализа, почти $1 миллиард перемещенных биткойнов поступил с адресов, которые бездействовали более десяти лет.",
+   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week"
   }
  ],
  "day": "2026-12-14",
@@ -141,6 +148,7 @@
   "tokenized stocks face new test in 2027 as analyst flags key hurdles",
   "optimism cuts about half its staff says laidoff op labs engineer",
   "vitalik not selling og bitcoin devs back urgent fork and p521 hodlers digest",
-  "bitcoin snaps 9week losing streak with nearly 3 gain"
+  "bitcoin snaps 9week losing streak with nearly 3 gain",
+  "bitcoin holders moved 30b out of quantumvulnerable addresses in a week"
  ]
 }
