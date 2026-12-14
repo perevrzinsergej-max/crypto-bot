@@ -57,7 +57,8 @@
   "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078,
   "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115,
   "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/": 1797202625.476542,
-  "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797206100.9647698
+  "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797206100.9647698,
+  "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308
  },
  "day_items": [
   {
@@ -71,6 +72,12 @@
    "title": "Виталик «не продает», разработчики OG Bitcoin поддерживают срочный форк и P-521: дайджест Ходлера",
    "summary": "Виталик Бутерин готов рискнуть своим собственным капиталом, чтобы Ethereum победил угрозу искусственного интеллекта, в то время как два наиболее важных участника Биткойна подчеркнули необходимость скорости и P-521.",
    "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Биткойн прервал 9-недельную полосу неудач, прибавив почти 3%",
+   "summary": "Единственный раз, когда Биткойн зафиксировал потери девять недель подряд, был в 2022 году, когда менее чем за две недели он потерял еще 40%.",
+   "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain"
   }
  ],
  "day": "2026-12-14",
@@ -133,6 +140,7 @@
   "майнеру разрушили ферму и обвинили в хранении боеприпасов",
   "tokenized stocks face new test in 2027 as analyst flags key hurdles",
   "optimism cuts about half its staff says laidoff op labs engineer",
-  "vitalik not selling og bitcoin devs back urgent fork and p521 hodlers digest"
+  "vitalik not selling og bitcoin devs back urgent fork and p521 hodlers digest",
+  "bitcoin snaps 9week losing streak with nearly 3 gain"
  ]
 }
