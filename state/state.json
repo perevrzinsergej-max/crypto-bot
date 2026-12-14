@@ -67,7 +67,8 @@
   "https://forklog.com/news/ssha-ogranichat-eksport-tehnologij-dlya-sozdaniya-kvantovyh-kompyuterov": 1797255645.4336953,
   "https://forklog.com/arhitektura-cat-qubits-sokratila-potrebnost-v-resursah-dlya-kvantovyh-vychislenij-v-39-raz": 1797262666.6061568,
   "https://bits.media/kyrgyzstanskie-banki-srochno-zakryvayut-scheta-kriptokompaniyam/": 1797268637.329901,
-  "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/": 1797274455.1980767
+  "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/": 1797274455.1980767,
+  "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/": 1797279088.2348454
  },
  "day_items": [
   {
@@ -141,6 +142,12 @@
    "title": "Постквантовое обновление Биткойна сталкивается с дебатами по поводу безопасности подписи",
    "summary": "Белше говорит, что в соответствии с предложенными вариантами пользователи могут столкнуться с транзакционными издержками в 10 раз больше, просто чтобы избежать операционных рисков.",
    "link": "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Polymarket запускает NEX, обновленную биржу, которая размещает заказы примерно в 200 раз быстрее",
+   "summary": "[ПРЕСС-РЕЛИЗ – Нью-Йорк, США, 14 декабря 2026 г.] Созданная с нуля примерно за четыре месяца, новая биржа сокращает время обработки заказов с более чем секунды до миллисекунд и обрабатывает в 10 раз больший объем торгов. Ордера на Polymarket теперь проходят за миллисекунды, а не за секунды. NEX, новая биржа Polymarket, заработала сегодня на",
+   "link": "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/"
   }
  ],
  "day": "2026-12-14",
@@ -213,6 +220,7 @@
   "сша ограничат экспорт технологий для создания квантовых компьютеров",
   "архитектура catqubits сократила потребность в ресурсах для квантовых вычислений в 39 раз",
   "кыргызстанские банки срочно закрывают счета криптокомпаниям",
-  "bitcoins postquantum upgrade faces debate over signature safety"
+  "bitcoins postquantum upgrade faces debate over signature safety",
+  "polymarket launches nex a rebuilt exchange that places orders about 200x faster"
  ]
 }
