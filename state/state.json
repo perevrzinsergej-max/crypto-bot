@@ -63,7 +63,8 @@
   "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797224310.561163,
   "https://forklog.com/news/glava-bitgo-predupredil-o-riskah-postkvantovyh-podpisej-dlya-bitkoina": 1797231834.0854318,
   "https://incrypted.com/tramp-podpysal-memorandum-ob-yspolzovanyy-yy-dlya-zashchyty-federalnykh-setey-y-rasshyrenyya-obmena-dannymy-o-kyberatakakh/": 1797241530.3844938,
-  "https://forklog.com/news/ai/smi-vracham-nachali-platit-za-obuchenie-sobstvennyh-ii-klonov": 1797248844.6977036
+  "https://forklog.com/news/ai/smi-vracham-nachali-platit-za-obuchenie-sobstvennyh-ii-klonov": 1797248844.6977036,
+  "https://forklog.com/news/ssha-ogranichat-eksport-tehnologij-dlya-sozdaniya-kvantovyh-kompyuterov": 1797255645.4336953
  },
  "day_items": [
   {
@@ -113,6 +114,12 @@
    "title": "СМИ: врачам начали платить за обучение собственных ИИ-клонов",
    "summary": "Стартапы начали платить врачам за обучение их ИИ-клонов, которых затем опрашивают фармкомпании для маркетинговых исследований. Об этом пишет MIT Technology Review.",
    "link": "https://forklog.com/news/ai/smi-vracham-nachali-platit-za-obuchenie-sobstvennyh-ii-klonov"
+  },
+  {
+   "source": "ForkLog",
+   "title": "США ограничат экспорт технологий для создания квантовых компьютеров",
+   "summary": "Министерство торговли США вводит глобальное лицензирование экспорта ряда технологий, связанных с разработкой квантовых компьютеров и передовых полупроводников.",
+   "link": "https://forklog.com/news/ssha-ogranichat-eksport-tehnologij-dlya-sozdaniya-kvantovyh-kompyuterov"
   }
  ],
  "day": "2026-12-14",
@@ -181,6 +188,7 @@
   "bitcoin og wallet moves 186 million worth of btc after six years of dormancy",
   "глава bitgo предупредил о рисках постквантовых подписей для биткоина",
   "трамп подписал меморандум об использовании ии для защиты федеральных сетей и расширения обмена данными о кибератаках",
-  "сми врачам начали платить за обучение собственных ииклонов"
+  "сми врачам начали платить за обучение собственных ииклонов",
+  "сша ограничат экспорт технологий для создания квантовых компьютеров"
  ]
 }
