@@ -70,7 +70,8 @@
   "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/": 1797274455.1980767,
   "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/": 1797279088.2348454,
   "https://bits.media/tether-zamorozila-3-7-mlrd/": 1797283353.7370887,
-  "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165
+  "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165,
+  "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903
  },
  "day_items": [
   {
@@ -84,6 +85,12 @@
    "title": "Влиятельный человек Looksmaxxing Clavicle собирался «разоблачить» Сатоши. Тогда Его не было.",
    "summary": "Clavicle пообещала идентифицировать создателя Биткойна в течение двух недель. Теперь стример, стремящийся к просмотру, говорит, что сохранит имена в секрете после того, как «член семьи» выразил обеспокоенность по поводу потенциальных преследований.",
    "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Трезор говорит, что из Skladon произошла утечка дополнительных данных, что затронуло 114 тысяч клиентов",
+   "summary": "Трезор предупредил пользователей остерегаться фишинга по телефону, текстовым сообщениям, электронной почте и по почте, а также «потенциальных рисков для физической безопасности».",
+   "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers"
   }
  ],
  "day": "2026-12-15",
@@ -159,6 +166,7 @@
   "bitcoins postquantum upgrade faces debate over signature safety",
   "polymarket launches nex a rebuilt exchange that places orders about 200x faster",
   "tether заморозила 37 млрд",
-  "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt"
+  "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt",
+  "trezor says more data leaked from skladon affecting 114k customers"
  ]
 }
