@@ -61,7 +61,8 @@
   "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308,
   "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797217798.3770669,
   "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797224310.561163,
-  "https://forklog.com/news/glava-bitgo-predupredil-o-riskah-postkvantovyh-podpisej-dlya-bitkoina": 1797231834.0854318
+  "https://forklog.com/news/glava-bitgo-predupredil-o-riskah-postkvantovyh-podpisej-dlya-bitkoina": 1797231834.0854318,
+  "https://incrypted.com/tramp-podpysal-memorandum-ob-yspolzovanyy-yy-dlya-zashchyty-federalnykh-setey-y-rasshyrenyya-obmena-dannymy-o-kyberatakakh/": 1797241530.3844938
  },
  "day_items": [
   {
@@ -99,6 +100,12 @@
    "title": "Глава BitGo предупредил о рисках постквантовых подписей для биткоина",
    "summary": "Глава кастодиального сервиса BitGo Майк Белше раскритиковал компактный режим схемы SHRINCS, которую разработчики предлагают для постквантовой защиты биткоина. По его мнению, ради экономии места в блоках сообщество готово пожертвовать безопасностью сети.",
    "link": "https://forklog.com/news/glava-bitgo-predupredil-o-riskah-postkvantovyh-podpisej-dlya-bitkoina"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Трамп подписал меморандум об использовании ИИ для защиты федеральных сетей и расширения обмена данными о кибератаках",
+   "summary": "Президент США Дональд Трамп подписал меморандум об усилении кибербезопасности. Он обязывает госучреждения применять ИИ для сканирования программных систем и призывает бизнес активнее делиться данными о киберинцидентах и угрозах. Документ должен снять опасения компаний относительно возможных нарушений антимонопольного законодательства во время обмена информацией.",
+   "link": "https://incrypted.com/tramp-podpysal-memorandum-ob-yspolzovanyy-yy-dlya-zashchyty-federalnykh-setey-y-rasshyrenyya-obmena-dannymy-o-kyberatakakh/"
   }
  ],
  "day": "2026-12-14",
@@ -165,6 +172,7 @@
   "bitcoin snaps 9week losing streak with nearly 3 gain",
   "bitcoin holders moved 30b out of quantumvulnerable addresses in a week",
   "bitcoin og wallet moves 186 million worth of btc after six years of dormancy",
-  "глава bitgo предупредил о рисках постквантовых подписей для биткоина"
+  "глава bitgo предупредил о рисках постквантовых подписей для биткоина",
+  "трамп подписал меморандум об использовании ии для защиты федеральных сетей и расширения обмена данными о кибератаках"
  ]
 }
