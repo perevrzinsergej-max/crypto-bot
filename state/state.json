@@ -59,7 +59,8 @@
   "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/": 1797202625.476542,
   "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797206100.9647698,
   "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308,
-  "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797217798.3770669
+  "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797217798.3770669,
+  "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797224310.561163
  },
  "day_items": [
   {
@@ -85,6 +86,12 @@
    "title": "Владельцы биткойнов за неделю вывели 30 миллиардов долларов с квантово-уязвимых адресов",
    "summary": "По данным Chainaанализа, почти $1 миллиард перемещенных биткойнов поступил с адресов, которые бездействовали более десяти лет.",
    "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week"
+  },
+  {
+   "source": "The Block",
+   "title": "Кошелек Bitcoin OG перевел BTC на сумму 186 миллионов долларов после шести лет бездействия",
+   "summary": "Согласно данным onchain, биткойн OG получил 3901 BTC, когда в 2020 году стек оценивался примерно в 35,77 миллиона долларов.",
+   "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073"
   }
  ],
  "day": "2026-12-14",
@@ -149,6 +156,7 @@
   "optimism cuts about half its staff says laidoff op labs engineer",
   "vitalik not selling og bitcoin devs back urgent fork and p521 hodlers digest",
   "bitcoin snaps 9week losing streak with nearly 3 gain",
-  "bitcoin holders moved 30b out of quantumvulnerable addresses in a week"
+  "bitcoin holders moved 30b out of quantumvulnerable addresses in a week",
+  "bitcoin og wallet moves 186 million worth of btc after six years of dormancy"
  ]
 }
