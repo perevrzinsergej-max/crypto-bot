@@ -65,7 +65,8 @@
   "https://incrypted.com/tramp-podpysal-memorandum-ob-yspolzovanyy-yy-dlya-zashchyty-federalnykh-setey-y-rasshyrenyya-obmena-dannymy-o-kyberatakakh/": 1797241530.3844938,
   "https://forklog.com/news/ai/smi-vracham-nachali-platit-za-obuchenie-sobstvennyh-ii-klonov": 1797248844.6977036,
   "https://forklog.com/news/ssha-ogranichat-eksport-tehnologij-dlya-sozdaniya-kvantovyh-kompyuterov": 1797255645.4336953,
-  "https://forklog.com/arhitektura-cat-qubits-sokratila-potrebnost-v-resursah-dlya-kvantovyh-vychislenij-v-39-raz": 1797262666.6061568
+  "https://forklog.com/arhitektura-cat-qubits-sokratila-potrebnost-v-resursah-dlya-kvantovyh-vychislenij-v-39-raz": 1797262666.6061568,
+  "https://bits.media/kyrgyzstanskie-banki-srochno-zakryvayut-scheta-kriptokompaniyam/": 1797268637.329901
  },
  "day_items": [
   {
@@ -127,6 +128,12 @@
    "title": "Архитектура cat-qubits сократила потребность в ресурсах для квантовых вычислений в 39 раз",
    "summary": "Исследователи компании Alice & Bob оценили, что архитектура cat-qubits позволяет сократить число физических кубитов, необходимых для сложных квантово-химических расчетов, до 39 раз по сравнению с традиционным подходом на основе поверхностного кода. В одном из сценариев для моделирования молекулярного кластера FeMoco потребовалось около 6800 кубитов вместо примерно 200 000.",
    "link": "https://forklog.com/arhitektura-cat-qubits-sokratila-potrebnost-v-resursah-dlya-kvantovyh-vychislenij-v-39-raz"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Кыргызстанские банки срочно закрывают счета криптокомпаниям",
+   "summary": "В Кыргызстане банки начали требовать от криптокомпаний закрыть счета и в течение одного дня вывести средства, сообщила республиканская Ассоциация участников рынка виртуальных активов. Участники ассоциации говорят, что остаются без банковского обслуживания главным образом из-за санкций Евросоюза.",
+   "link": "https://bits.media/kyrgyzstanskie-banki-srochno-zakryvayut-scheta-kriptokompaniyam/"
   }
  ],
  "day": "2026-12-14",
@@ -197,6 +204,7 @@
   "трамп подписал меморандум об использовании ии для защиты федеральных сетей и расширения обмена данными о кибератаках",
   "сми врачам начали платить за обучение собственных ииклонов",
   "сша ограничат экспорт технологий для создания квантовых компьютеров",
-  "архитектура catqubits сократила потребность в ресурсах для квантовых вычислений в 39 раз"
+  "архитектура catqubits сократила потребность в ресурсах для квантовых вычислений в 39 раз",
+  "кыргызстанские банки срочно закрывают счета криптокомпаниям"
  ]
 }
