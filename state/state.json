@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1796962055.677587,
   "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger": 1796968413.2668204,
   "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd": 1796974413.8091404,
   "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844,
@@ -62,7 +61,8 @@
   "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165,
   "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903,
   "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/": 1797297363.811716,
-  "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/": 1797304186.2880833
+  "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/": 1797304186.2880833,
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/": 1797310126.764191
  },
  "day_items": [
   {
@@ -94,6 +94,12 @@
    "title": "Компании, использующие несколько моделей искусственного интеллекта, возможно, диверсифицируются меньше, чем они думают.",
    "summary": "Google добавляет Клода в список своих бизнес-помощников, поскольку в препринте указаны 18 прямых поставщиков данных или рабочей силы, которыми поделились Google и OpenAI. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/"
+  },
+  {
+   "source": "NewsBTC",
+   "title": "Цена биткойнов упала ниже $45 000, лишив большую часть декабрьских прибылей",
+   "summary": "Биткойн отыграл большую часть своего декабрьского ралли. Новые продажи фьючерсов и снижение открытого интереса указывают на то, что восстановление все еще пытается набрать обороты.",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/"
   }
  ],
  "day": "2026-12-15",
@@ -172,6 +178,7 @@
   "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt",
   "trezor says more data leaked from skladon affecting 114k customers",
   "etherscan confirms server exploitation as ethereum users await answers on data exposure",
-  "businesses using multiple ai models may be diversifying less than they think"
+  "businesses using multiple ai models may be diversifying less than they think",
+  "bitcoin price crashes below 45000 wiping out most of decembers gains"
  ]
 }
