@@ -1,14 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw": 1796948999.2466567,
-  "https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/": 1796948999.2466884,
-  "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/": 1796948999.2466931,
-  "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express": 1796948999.2466965,
-  "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike": 1796948999.2467053,
-  "https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/": 1796948999.2467325,
-  "https://cointelegraph.com/news/what-happened-in-crypto-today": 1796948999.2467394,
-  "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/": 1796948999.246743,
-  "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/": 1796949731.3460214,
   "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/": 1796954757.6075778,
   "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": 1796956102.20595,
   "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself": 1796962055.677587,
@@ -71,7 +62,8 @@
   "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/": 1797279088.2348454,
   "https://bits.media/tether-zamorozila-3-7-mlrd/": 1797283353.7370887,
   "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165,
-  "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903
+  "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903,
+  "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/": 1797297363.811716
  },
  "day_items": [
   {
@@ -91,6 +83,12 @@
    "title": "Трезор говорит, что из Skladon произошла утечка дополнительных данных, что затронуло 114 тысяч клиентов",
    "summary": "Трезор предупредил пользователей остерегаться фишинга по телефону, текстовым сообщениям, электронной почте и по почте, а также «потенциальных рисков для физической безопасности».",
    "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Etherscan подтверждает эксплуатацию сервера, поскольку пользователи Ethereum ждут ответов о раскрытии данных",
+   "summary": "Обозреватель Ethereum заявил, что начал вносить исправления и менять учетные данные, а на его панели управления позже веб-сайт основной сети и API были указаны как рабочие. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/"
   }
  ],
  "day": "2026-12-15",
@@ -167,6 +165,7 @@
   "polymarket launches nex a rebuilt exchange that places orders about 200x faster",
   "tether заморозила 37 млрд",
   "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt",
-  "trezor says more data leaked from skladon affecting 114k customers"
+  "trezor says more data leaked from skladon affecting 114k customers",
+  "etherscan confirms server exploitation as ethereum users await answers on data exposure"
  ]
 }
