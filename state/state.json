@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/": 1797021348.180367,
-  "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469,
   "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/": 1797029869.7669861,
   "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/": 1797033563.9532692,
   "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503,
@@ -62,101 +60,18 @@
   "https://forklog.com/news/ai/openai-predlozhila-sozdat-federalnogo-regulyatora-iskusstvennogo-intellekta": 1797348588.2121418,
   "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag": 1797354053.9946249,
   "https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu": 1797359378.678099,
-  "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/": 1797364710.9057264
+  "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/": 1797364710.9057264,
+  "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/": 1797373657.9769635
  },
  "day_items": [
   {
    "source": "Bits.media",
-   "title": "Tether заморозила $3,7 млрд",
-   "summary": "Компания-эмитент стейблкоинов Tether заморозила с начала года более чем 3,7 млрд привязанных к доллару USDT. Активы хранились на кошельках, связанных с взломом криптобиржи Binance, с властями Северной Кореи, Ирана и так далее — итого более 3 800 адресов, сообщила компания.",
-   "link": "https://bits.media/tether-zamorozila-3-7-mlrd/"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Влиятельный человек Looksmaxxing Clavicle собирался «разоблачить» Сатоши. Тогда Его не было.",
-   "summary": "Clavicle пообещала идентифицировать создателя Биткойна в течение двух недель. Теперь стример, стремящийся к просмотру, говорит, что сохранит имена в секрете после того, как «член семьи» выразил обеспокоенность по поводу потенциальных преследований.",
-   "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Трезор говорит, что из Skladon произошла утечка дополнительных данных, что затронуло 114 тысяч клиентов",
-   "summary": "Трезор предупредил пользователей остерегаться фишинга по телефону, текстовым сообщениям, электронной почте и по почте, а также «потенциальных рисков для физической безопасности».",
-   "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Etherscan подтверждает эксплуатацию сервера, поскольку пользователи Ethereum ждут ответов о раскрытии данных",
-   "summary": "Обозреватель Ethereum заявил, что начал вносить исправления и менять учетные данные, а на его панели управления позже веб-сайт основной сети и API были указаны как рабочие. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Компании, использующие несколько моделей искусственного интеллекта, возможно, диверсифицируются меньше, чем они думают.",
-   "summary": "Google добавляет Клода в список своих бизнес-помощников, поскольку в препринте указаны 18 прямых поставщиков данных или рабочей силы, которыми поделились Google и OpenAI. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Цена биткойнов упала ниже $45 000, лишив большую часть декабрьских прибылей",
-   "summary": "Биткойн отыграл большую часть своего декабрьского ралли. Новые продажи фьючерсов и снижение открытого интереса указывают на то, что восстановление все еще пытается набрать обороты.",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Утечка у службы доставки Trezor затронула еще более 114 000 клиентов",
-   "summary": "14 декабря команда Trezor сообщила, что логистический партнер Skladon подтвердил утечку данных еще 114 133 клиентов. Это 10 169 покупателей за период с 8 ноября по 4 декабря и 103 964 более ранних заказа, в основном от 2021 года: Skladon не анонимизировал их, хотя этого требовали правила Trezor.",
-   "link": "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Solana отчиталась о прогрессе в переходе на постквантовую криптографию",
-   "summary": "Разработчики Solana тестируют постквантовые подписи в экспериментальном кластере с пропускной способностью 18 000 транзакций в секунду. В мейннете уже работает реализация алгоритма подписи Falcon-512. Solana Foundation подтвердила планы по внедрению постквантовой защиты активов до 31 марта 2027 года.",
-   "link": "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Исследователи вычислили по открытым подписям ключи от кошельков с активами на $6,6 млн",
-   "summary": "Немецкие исследователи восстановили 410 566 приватных ключей по ошибкам в цифровых подписях. На кошельках с этими ключами хранились криптоактивы на $6,6 млн, говорится в статье на arXiv.",
-   "link": "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln"
-  },
-  {
-   "source": "Bits.media",
-   "title": "ФБР изъяло 3 млн USDT у обвиненных в связях с Россией хакеров",
-   "summary": "Минюст США, Федеральное бюро расследований и правоохранительные органы еще 12 стран Европы, Америки и Азии сообщили об аресте оборудования и криптоактивов хакерской группы Akira. Правоохранители связывают группу с кражей корпоративных данных и вымогательством на $400 млн.",
-   "link": "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Бутерин призвал поднять планку защиты Ethereum до 160 бит",
-   "summary": "14 декабря сооснователь Ethereum Виталик Бутерин предложил закрепить за сетью долгосрочный запас прочности в 160 бит вместо нынешних 128. Он хочет выбрать уровень, который не придется пересматривать много лет: от стабильности параметров зависят аппаратные кошельки, кроссчейн-мосты и другие приложения.",
-   "link": "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit"
-  },
-  {
-   "source": "ForkLog",
-   "title": "OpenAI предложила создать федерального регулятора ИИ",
-   "summary": "OpenAI выступила с инициативой создания специализированного американского ведомства для надзора за разработкой наиболее мощных ИИ-моделей и соответствующего международного органа. Об этом сообщает Axios со ссылкой на директора компании по глобальным вопросам Криса Лихейна.",
-   "link": "https://forklog.com/news/ai/openai-predlozhila-sozdat-federalnogo-regulyatora-iskusstvennogo-intellekta"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Euroclear и Банк Франции запустили инфраструктуру для токенизации коммерческих бумаг",
-   "summary": "Банк Франции и депозитарий Euroclear представили инфраструктуру для выпуска токенизированных коммерческих бумаг. В первом этапе примут участие восемь эмитентов, включая Crédit Agricole и Bpifrance. К 2028 году регулятор намерен перевести на новую инфраструктуру рынок краткосрочных долговых инструментов объемом около 300 млрд евро ($322 млрд).",
-   "link": "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Swissquote провел транзакцию USDC с постквантовой подписью",
-   "summary": "Швейцарский банк Swissquote совместно с кастодиальной платформой Taurus осуществил перевод USDC в блокчейне Arc от Circle с использованием стандартизированного NIST алгоритма цифровой подписи SLH-DSA. Операция прошла в регулируемой банковской среде.",
-   "link": "https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Российские операторы крипомиксеров пытаются оспорить экстрадицию в США",
-   "summary": "Россияне Роман Остапенко и Александр Олейник, принимавшие участие в управлении криптомиксерами Blender и Sinbad, подали апелляцию в Федеральный суд Австралии: они пытаются оспорить постановлении суда штата Новый Южный Уэльс, разрешающее их выдачу США.",
-   "link": "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/"
+   "title": "Вывести эфир из стейкинга теперь можно не раньше будущего года",
+   "summary": "Желающих вывести эфир из стейкинга скопилось так много, что очередь растянулась до 26 дней, показывает сервис Ethereum Validator Queue. За последние 16 суток очередь увеличилась в 40 раз, до 1,45 млн ETH на $2,01 млрд.",
+   "link": "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/"
   }
  ],
- "day": "2026-12-15",
+ "day": "2026-12-16",
  "last_digest": "2026-12-15",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -242,6 +157,7 @@
   "openai предложила создать федерального регулятора ии",
   "euroclear и банк франции запустили инфраструктуру для токенизации коммерческих бумаг",
   "swissquote провел транзакцию usdc с постквантовой подписью",
-  "российские операторы крипомиксеров пытаются оспорить экстрадицию в сша"
+  "российские операторы крипомиксеров пытаются оспорить экстрадицию в сша",
+  "вывести эфир из стейкинга теперь можно не раньше будущего года"
  ]
 }
