@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844,
   "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241,
   "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/": 1796993729.677143,
   "https://forklog.com/s-rannih-adresov-pereveli-ethereum-na-133-mln": 1797000236.604347,
@@ -62,7 +61,8 @@
   "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/": 1797304186.2880833,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/": 1797310126.764191,
   "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov": 1797316247.591698,
-  "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326
+  "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326,
+  "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln": 1797330936.0262172
  },
  "day_items": [
   {
@@ -112,6 +112,12 @@
    "title": "Solana отчиталась о прогрессе в переходе на постквантовую криптографию",
    "summary": "Разработчики Solana тестируют постквантовые подписи в экспериментальном кластере с пропускной способностью 18 000 транзакций в секунду. В мейннете уже работает реализация алгоритма подписи Falcon-512. Solana Foundation подтвердила планы по внедрению постквантовой защиты активов до 31 марта 2027 года.",
    "link": "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Исследователи вычислили по открытым подписям ключи от кошельков с активами на $6,6 млн",
+   "summary": "Немецкие исследователи восстановили 410 566 приватных ключей по ошибкам в цифровых подписях. На кошельках с этими ключами хранились криптоактивы на $6,6 млн, говорится в статье на arXiv.",
+   "link": "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln"
   }
  ],
  "day": "2026-12-15",
@@ -193,6 +199,7 @@
   "businesses using multiple ai models may be diversifying less than they think",
   "bitcoin price crashes below 45000 wiping out most of decembers gains",
   "утечка у службы доставки trezor затронула еще более 114 000 клиентов",
-  "solana отчиталась о прогрессе в переходе на постквантовую криптографию"
+  "solana отчиталась о прогрессе в переходе на постквантовую криптографию",
+  "исследователи вычислили по открытым подписям ключи от кошельков с активами на 66 млн"
  ]
 }
