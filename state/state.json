@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/s-rannih-adresov-pereveli-ethereum-na-133-mln": 1797000236.604347,
   "https://incrypted.com/byrzhy-poterjaly-28-000-btc-posle-dekabrskogo-obvala-kuda-peremeshchaly-aktyvy/": 1797005693.0833795,
   "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/": 1797011476.1517437,
   "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto": 1797015875.2133238,
@@ -62,7 +61,8 @@
   "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326,
   "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln": 1797330936.0262172,
   "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/": 1797336550.9636312,
-  "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit": 1797342733.2905016
+  "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit": 1797342733.2905016,
+  "https://forklog.com/news/ai/openai-predlozhila-sozdat-federalnogo-regulyatora-iskusstvennogo-intellekta": 1797348588.2121418
  },
  "day_items": [
   {
@@ -130,6 +130,12 @@
    "title": "Бутерин призвал поднять планку защиты Ethereum до 160 бит",
    "summary": "14 декабря сооснователь Ethereum Виталик Бутерин предложил закрепить за сетью долгосрочный запас прочности в 160 бит вместо нынешних 128. Он хочет выбрать уровень, который не придется пересматривать много лет: от стабильности параметров зависят аппаратные кошельки, кроссчейн-мосты и другие приложения.",
    "link": "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit"
+  },
+  {
+   "source": "ForkLog",
+   "title": "OpenAI предложила создать федерального регулятора ИИ",
+   "summary": "OpenAI выступила с инициативой создания специализированного американского ведомства для надзора за разработкой наиболее мощных ИИ-моделей и соответствующего международного органа. Об этом сообщает Axios со ссылкой на директора компании по глобальным вопросам Криса Лихейна.",
+   "link": "https://forklog.com/news/ai/openai-predlozhila-sozdat-federalnogo-regulyatora-iskusstvennogo-intellekta"
   }
  ],
  "day": "2026-12-15",
@@ -214,6 +220,7 @@
   "solana отчиталась о прогрессе в переходе на постквантовую криптографию",
   "исследователи вычислили по открытым подписям ключи от кошельков с активами на 66 млн",
   "фбр изъяло 3 млн usdt у обвиненных в связях с россией хакеров",
-  "бутерин призвал поднять планку защиты ethereum до 160 бит"
+  "бутерин призвал поднять планку защиты ethereum до 160 бит",
+  "openai предложила создать федерального регулятора ии"
  ]
 }
