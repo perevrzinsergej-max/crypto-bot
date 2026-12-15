@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger": 1796968413.2668204,
   "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd": 1796974413.8091404,
   "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844,
   "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241,
@@ -62,7 +61,8 @@
   "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903,
   "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/": 1797297363.811716,
   "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/": 1797304186.2880833,
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/": 1797310126.764191
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/": 1797310126.764191,
+  "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov": 1797316247.591698
  },
  "day_items": [
   {
@@ -100,6 +100,12 @@
    "title": "Цена биткойнов упала ниже $45 000, лишив большую часть декабрьских прибылей",
    "summary": "Биткойн отыграл большую часть своего декабрьского ралли. Новые продажи фьючерсов и снижение открытого интереса указывают на то, что восстановление все еще пытается набрать обороты.",
    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Утечка у службы доставки Trezor затронула еще более 114 000 клиентов",
+   "summary": "14 декабря команда Trezor сообщила, что логистический партнер Skladon подтвердил утечку данных еще 114 133 клиентов. Это 10 169 покупателей за период с 8 ноября по 4 декабря и 103 964 более ранних заказа, в основном от 2021 года: Skladon не анонимизировал их, хотя этого требовали правила Trezor.",
+   "link": "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov"
   }
  ],
  "day": "2026-12-15",
@@ -179,6 +185,7 @@
   "trezor says more data leaked from skladon affecting 114k customers",
   "etherscan confirms server exploitation as ethereum users await answers on data exposure",
   "businesses using multiple ai models may be diversifying less than they think",
-  "bitcoin price crashes below 45000 wiping out most of decembers gains"
+  "bitcoin price crashes below 45000 wiping out most of decembers gains",
+  "утечка у службы доставки trezor затронула еще более 114 000 клиентов"
  ]
 }
