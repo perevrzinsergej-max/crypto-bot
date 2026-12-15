@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241,
   "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/": 1796993729.677143,
   "https://forklog.com/s-rannih-adresov-pereveli-ethereum-na-133-mln": 1797000236.604347,
   "https://incrypted.com/byrzhy-poterjaly-28-000-btc-posle-dekabrskogo-obvala-kuda-peremeshchaly-aktyvy/": 1797005693.0833795,
@@ -62,7 +61,8 @@
   "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/": 1797310126.764191,
   "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov": 1797316247.591698,
   "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326,
-  "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln": 1797330936.0262172
+  "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln": 1797330936.0262172,
+  "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/": 1797336550.9636312
  },
  "day_items": [
   {
@@ -118,6 +118,12 @@
    "title": "Исследователи вычислили по открытым подписям ключи от кошельков с активами на $6,6 млн",
    "summary": "Немецкие исследователи восстановили 410 566 приватных ключей по ошибкам в цифровых подписях. На кошельках с этими ключами хранились криптоактивы на $6,6 млн, говорится в статье на arXiv.",
    "link": "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln"
+  },
+  {
+   "source": "Bits.media",
+   "title": "ФБР изъяло 3 млн USDT у обвиненных в связях с Россией хакеров",
+   "summary": "Минюст США, Федеральное бюро расследований и правоохранительные органы еще 12 стран Европы, Америки и Азии сообщили об аресте оборудования и криптоактивов хакерской группы Akira. Правоохранители связывают группу с кражей корпоративных данных и вымогательством на $400 млн.",
+   "link": "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/"
   }
  ],
  "day": "2026-12-15",
@@ -200,6 +206,7 @@
   "bitcoin price crashes below 45000 wiping out most of decembers gains",
   "утечка у службы доставки trezor затронула еще более 114 000 клиентов",
   "solana отчиталась о прогрессе в переходе на постквантовую криптографию",
-  "исследователи вычислили по открытым подписям ключи от кошельков с активами на 66 млн"
+  "исследователи вычислили по открытым подписям ключи от кошельков с активами на 66 млн",
+  "фбр изъяло 3 млн usdt у обвиненных в связях с россией хакеров"
  ]
 }
