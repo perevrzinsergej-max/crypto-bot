@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/obem-likvidatsij-bitkoin-longov-za-kvartal-dostig-pochti-10-mlrd": 1796974413.8091404,
   "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln": 1796981464.3460844,
   "https://forklog.com/news/zhurnalisty-uznali-o-hakerskih-atakah-na-kiberkomandovanie-ssha-fbr-i-agentstvo-oon": 1796987798.7669241,
   "https://incrypted.com/bingx-dobavyla-rezhym-sverkhuzkykh-spredov-y-tsentovye-scheta-dlya-torhovly-cfd/": 1796993729.677143,
@@ -62,7 +61,8 @@
   "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/": 1797297363.811716,
   "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/": 1797304186.2880833,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/": 1797310126.764191,
-  "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov": 1797316247.591698
+  "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov": 1797316247.591698,
+  "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326
  },
  "day_items": [
   {
@@ -106,6 +106,12 @@
    "title": "Утечка у службы доставки Trezor затронула еще более 114 000 клиентов",
    "summary": "14 декабря команда Trezor сообщила, что логистический партнер Skladon подтвердил утечку данных еще 114 133 клиентов. Это 10 169 покупателей за период с 8 ноября по 4 декабря и 103 964 более ранних заказа, в основном от 2021 года: Skladon не анонимизировал их, хотя этого требовали правила Trezor.",
    "link": "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Solana отчиталась о прогрессе в переходе на постквантовую криптографию",
+   "summary": "Разработчики Solana тестируют постквантовые подписи в экспериментальном кластере с пропускной способностью 18 000 транзакций в секунду. В мейннете уже работает реализация алгоритма подписи Falcon-512. Solana Foundation подтвердила планы по внедрению постквантовой защиты активов до 31 марта 2027 года.",
+   "link": "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/"
   }
  ],
  "day": "2026-12-15",
@@ -186,6 +192,7 @@
   "etherscan confirms server exploitation as ethereum users await answers on data exposure",
   "businesses using multiple ai models may be diversifying less than they think",
   "bitcoin price crashes below 45000 wiping out most of decembers gains",
-  "утечка у службы доставки trezor затронула еще более 114 000 клиентов"
+  "утечка у службы доставки trezor затронула еще более 114 000 клиентов",
+  "solana отчиталась о прогрессе в переходе на постквантовую криптографию"
  ]
 }
