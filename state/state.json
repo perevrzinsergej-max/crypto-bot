@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/dokhody-blokcheynov-ot-komissiy-za-tranzaktsii-upali-do-shestiletnego-minimuma/": 1797011476.1517437,
   "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto": 1797015875.2133238,
   "https://bits.media/bank-rossii-ne-gotov-nachislyat-protsenty-na-tsifrovye-rubli/": 1797021348.180367,
   "https://bits.media/dokhod-maynerov-upal-do-chetyrekhletnego-minimuma-/": 1797025609.0949469,
@@ -62,7 +61,8 @@
   "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/": 1797336550.9636312,
   "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit": 1797342733.2905016,
   "https://forklog.com/news/ai/openai-predlozhila-sozdat-federalnogo-regulyatora-iskusstvennogo-intellekta": 1797348588.2121418,
-  "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag": 1797354053.9946249
+  "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag": 1797354053.9946249,
+  "https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu": 1797359378.678099
  },
  "day_items": [
   {
@@ -142,6 +142,12 @@
    "title": "Euroclear и Банк Франции запустили инфраструктуру для токенизации коммерческих бумаг",
    "summary": "Банк Франции и депозитарий Euroclear представили инфраструктуру для выпуска токенизированных коммерческих бумаг. В первом этапе примут участие восемь эмитентов, включая Crédit Agricole и Bpifrance. К 2028 году регулятор намерен перевести на новую инфраструктуру рынок краткосрочных долговых инструментов объемом около 300 млрд евро ($322 млрд).",
    "link": "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Swissquote провел транзакцию USDC с постквантовой подписью",
+   "summary": "Швейцарский банк Swissquote совместно с кастодиальной платформой Taurus осуществил перевод USDC в блокчейне Arc от Circle с использованием стандартизированного NIST алгоритма цифровой подписи SLH-DSA. Операция прошла в регулируемой банковской среде.",
+   "link": "https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu"
   }
  ],
  "day": "2026-12-15",
@@ -228,6 +234,7 @@
   "фбр изъяло 3 млн usdt у обвиненных в связях с россией хакеров",
   "бутерин призвал поднять планку защиты ethereum до 160 бит",
   "openai предложила создать федерального регулятора ии",
-  "euroclear и банк франции запустили инфраструктуру для токенизации коммерческих бумаг"
+  "euroclear и банк франции запустили инфраструктуру для токенизации коммерческих бумаг",
+  "swissquote провел транзакцию usdc с постквантовой подписью"
  ]
 }
