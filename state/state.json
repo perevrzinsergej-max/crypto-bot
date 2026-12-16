@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma": 1797085551.1377914,
   "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797089750.8546288,
   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559,
   "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366,
@@ -67,7 +66,8 @@
   "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/": 1797420464.407171,
   "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/": 1797423190.9731915,
   "https://incrypted.com/v-turtsyy-arestovaly-devjat-chelovek-po-delu-o-rynkah-predskazanyj/": 1797426822.479921,
-  "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/": 1797430162.955198
+  "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/": 1797430162.955198,
+  "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak": 1797433085.462603
  },
  "day_items": [
   {
@@ -177,6 +177,12 @@
    "title": "Пентагон запросил $50 млрд на вычислительные мощности для ИИ",
    "summary": "Администрация Дональда Трампа просит Конгресс выделить Пентагону около $50 млрд на развитие инфраструктуры искусственного интеллекта. Средства планируют направить на доступ к передовым ИИ-моделям и строительство секретных дата-центров. Внедрение технологий тормозят дефицит вычислительных ресурсов, требования кибербезопасности и нехватка специалистов.",
    "link": "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "CertiK призвала защитить биткоины от квантовых атак",
+   "summary": "Компания CertiK опубликовала руководство по защите первой криптовалюты от угроз со стороны квантовых компьютеров и искусственного интеллекта. По оценке аналитиков, 35,6% находящихся в обращении биткоинов хранятся на адресах с раскрытыми публичными ключами.",
+   "link": "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak"
   }
  ],
  "day": "2026-12-16",
@@ -283,6 +289,7 @@
   "gemini допустила продажу биткоинов для выполнения обязательств перед инвесторами",
   "anthropic openai и meta раскрыли схему вербовки иностранцев в армию рф для войны против украины с помощью ии",
   "в турции арестовали девять человек по делу о рынках предсказаний",
-  "пентагон запросил 50 млрд на вычислительные мощности для ии"
+  "пентагон запросил 50 млрд на вычислительные мощности для ии",
+  "certik призвала защитить биткоины от квантовых атак"
  ]
 }
