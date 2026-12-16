@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954,
   "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225,
   "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027,
   "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka": 1797066887.3086102,
@@ -63,7 +62,8 @@
   "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/": 1797386188.943775,
   "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says": 1797388704.3958166,
   "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072": 1797391426.8659277,
-  "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716": 1797394193.1508393
+  "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716": 1797394193.1508393,
+  "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797396813.0789945
  },
  "day_items": [
   {
@@ -107,6 +107,12 @@
    "title": "Калши соглашается выплатить 150 000 долларов для урегулирования иска о неуважении к суду в Мичигане, поскольку судебный процесс по ставкам на спорт продолжается",
    "summary": "Мичиган достиг соглашения с Калши, которое разрешает ходатайство о неуважении к суду, утверждающее, что платформа нарушила предварительный судебный запрет.",
    "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Криптостраховщики могут тщательно изучить постквантовые планы при следующих продлениях",
+   "summary": "Стремление криптоиндустрии к квантовому сопротивлению также может быть обусловлено тем, что генеральный директор Relm называет «невидимой рукой прогресса» — наличием страхового покрытия.",
+   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals"
   }
  ],
  "day": "2026-12-16",
@@ -202,6 +208,7 @@
   "kraken warns liquidation alerts for its new bitcoin loans may come too late",
   "rushing to quantumsafe wallets isnt worth the risk ethereum dev says",
   "the quantum selloff and whats next for crypto liquid funds",
-  "kalshi agrees to pay 150000 to settle michigan contempt motion as sports betting lawsuit continues"
+  "kalshi agrees to pay 150000 to settle michigan contempt motion as sports betting lawsuit continues",
+  "crypto insurers could scrutinize postquantum plans at next renewals"
  ]
 }
