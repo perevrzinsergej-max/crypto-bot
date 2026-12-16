@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797105579.7546873,
   "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842,
   "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797113376.9621751,
   "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/": 1797116959.1604254,
@@ -71,7 +70,8 @@
   "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
   "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814,
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377,
-  "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525
+  "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525,
+  "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/": 1797453417.8712697
  },
  "day_items": [
   {
@@ -229,6 +229,12 @@
    "title": "Уход биткоина с бирж поставил рекорд года",
    "summary": "Чистый суточный отток первой криптовалюты с криптобирж составил 21 909 BTC, в итоге число открытых позиций достигло годового минимума, обратил внимание аналитик CryptoQuant, опубликовавший результаты исследования под ником CoinNiel.",
    "link": "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "У спрятавшего ферму на своем участке майнера отобрали ASIC и деньги",
+   "summary": "В Петушинском округе Владимирской области российские силовики уничтожили майнинговую ферму, конфисковав у владельца ASIC-майнеры, примерно 900 000 рублей наличными, телефоны и «другие предметы, имеющие доказательное значение».",
+   "link": "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/"
   }
  ],
  "day": "2026-12-16",
@@ -343,6 +349,7 @@
   "убытки strategy от вложений в биткоин превысили капитализацию компании",
   "us justice department hit by aipowered hackers exploiting microsoft flaw",
   "robinhood seeks occ national trust bank charter to provide crypto custody",
-  "уход биткоина с бирж поставил рекорд года"
+  "уход биткоина с бирж поставил рекорд года",
+  "у спрятавшего ферму на своем участке майнера отобрали asic и деньги"
  ]
 }
