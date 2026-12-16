@@ -68,7 +68,8 @@
   "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/": 1797435464.1691968,
   "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565,
   "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868,
-  "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614
+  "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
+  "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814
  },
  "day_items": [
   {
@@ -208,6 +209,12 @@
    "title": "Убытки Strategy от вложений в биткоин превысили капитализацию компании",
    "summary": "Нереализованные убытки Strategy от вложений в биткоин выросли до $25,4–26,5 млрд. Убытки превысили рыночную оценку этого крупнейшего публичного корпоративного держателя первой криптовалюты, обратил внимание проект Solid Intel.",
    "link": "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Министерство юстиции США пострадало от хакеров с использованием искусственного интеллекта, воспользовавшихся недостатком Microsoft",
+   "summary": "Сообщается, что система экстренной связи Министерства юстиции стала жертвой растущей волны кибератак с использованием искусственного интеллекта, которые уже скомпрометировали правительственные и корпоративные серверы в десятках стран.",
+   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
   }
  ],
  "day": "2026-12-16",
@@ -319,6 +326,7 @@
   "майнер hut 8 переместил биткоины на 213 млн из кредитного залога что известно",
   "initia остановила блокчейн после третьего взлома за два месяца",
   "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей",
-  "убытки strategy от вложений в биткоин превысили капитализацию компании"
+  "убытки strategy от вложений в биткоин превысили капитализацию компании",
+  "us justice department hit by aipowered hackers exploiting microsoft flaw"
  ]
 }
