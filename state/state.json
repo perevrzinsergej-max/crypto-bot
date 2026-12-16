@@ -67,7 +67,8 @@
   "https://incrypted.com/v-turtsyy-arestovaly-devjat-chelovek-po-delu-o-rynkah-predskazanyj/": 1797426822.479921,
   "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/": 1797430162.955198,
   "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak": 1797433085.462603,
-  "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/": 1797435464.1691968
+  "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/": 1797435464.1691968,
+  "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565
  },
  "day_items": [
   {
@@ -189,6 +190,12 @@
    "title": "Майнер Hut 8 переместил биткоины на $213 млн из кредитного залога: что известно",
    "summary": "Hut 8 переместила около 4838 BTC на $213 млн из обеспечения по кредиту FalconX, согласно Kairos Research. Стоимость залога по кредиту на $200 млн опустилась ниже порога маржин-колла, по расчетам аналитиков. Компания не сообщала о продаже этих биткоинов или погашении кредита. В начале декабря Hut 8 заключила 18-летний контракт на аренду ИИ-инфраструктуры стоимостью $7,2 млрд.",
    "link": "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Initia остановила блокчейн после третьего взлома за два месяца",
+   "summary": "L1-блокчейн Initia приостановил работу после атаки, в результате которой злоумышленник похитил около $3,5 млн в USDC.  The Initia L1 halted at 12:56:45 UTC. Several rollups have since been halted. Our preliminary investigation indicates that an attacker exploited a vulnerability in Initia’s MoveVM that allowed them to impersonate any address onchain. This code has been audited",
+   "link": "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa"
   }
  ],
  "day": "2026-12-16",
@@ -297,6 +304,7 @@
   "в турции арестовали девять человек по делу о рынках предсказаний",
   "пентагон запросил 50 млрд на вычислительные мощности для ии",
   "certik призвала защитить биткоины от квантовых атак",
-  "майнер hut 8 переместил биткоины на 213 млн из кредитного залога что известно"
+  "майнер hut 8 переместил биткоины на 213 млн из кредитного залога что известно",
+  "initia остановила блокчейн после третьего взлома за два месяца"
  ]
 }
