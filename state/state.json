@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah": 1797076027.801413,
   "https://incrypted.com/lbank-razdaet-vauchery-na-oplatu-kryptovalyutoy-polzovately-mohut-poluchyt-do-4235-usdt/": 1797080308.840523,
   "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma": 1797085551.1377914,
   "https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797089750.8546288,
@@ -66,7 +65,8 @@
   "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki": 1797410118.09152,
   "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu": 1797413685.5478423,
   "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln": 1797417038.5684695,
-  "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/": 1797420464.407171
+  "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/": 1797420464.407171,
+  "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/": 1797423190.9731915
  },
  "day_items": [
   {
@@ -158,6 +158,12 @@
    "title": "Gemini допустила продажу биткоинов для выполнения обязательств перед инвесторами",
    "summary": "Gemini планирует выпустить долговые инструменты на сумму до $50 млн. Компания допустила продажу биткоинов в случае нехватки ликвидности. Ранее о возможности реализации крипторезервов заявила Metaplanet. Криптовалютная биржа Gemini допустила возможность продажи биткоинов и других цифровых активов для выполнения финансовых обязательств перед инвесторами.",
    "link": "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Anthropic, OpenAI и Meta раскрыли схему вербовки иностранцев в армию РФ для войны против Украины с помощью ИИ",
+   "summary": "Anthropic, OpenAI и Meta раскрыли схему вербовки иностранцев для участия в войне РФ против Украины с использованием ИИ и социальных сетей. Организаторы предлагали кандидатам $15 000 единовременной выплаты и ежемесячную зарплату в размере $2500 за работу на небоевых должностях. К операции были привлечены как минимум 52 сотрудника зарегистрированной в Москве компании.",
+   "link": "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/"
   }
  ],
  "day": "2026-12-16",
@@ -261,6 +267,7 @@
   "разработчики ethereum предупредили о рисках перехода на постквантовые кошельки",
   "страховщики оценят квантовые риски при продлении полисов криптобизнесу",
   "metaplanet перевела на coinbase биткоины на 381 млн",
-  "gemini допустила продажу биткоинов для выполнения обязательств перед инвесторами"
+  "gemini допустила продажу биткоинов для выполнения обязательств перед инвесторами",
+  "anthropic openai и meta раскрыли схему вербовки иностранцев в армию рф для войны против украины с помощью ии"
  ]
 }
