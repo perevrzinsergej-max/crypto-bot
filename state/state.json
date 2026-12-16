@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366,
   "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797105579.7546873,
   "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842,
   "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797113376.9621751,
@@ -68,7 +67,8 @@
   "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak": 1797433085.462603,
   "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/": 1797435464.1691968,
   "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565,
-  "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868
+  "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868,
+  "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614
  },
  "day_items": [
   {
@@ -202,6 +202,12 @@
    "title": "Четыре штата США подали иск против OpenAI и других ИИ-компаний с требованием остановить разработку новых моделей",
    "summary": "Генеральные прокуроры четырех американских штатов подали иск против девяти разработчиков ИИ. Истцы требуют приостановить разработку моделей высокого риска до проведения независимой оценки их безопасности. Среди предложенных мер — выделение не менее 10% вычислительных мощностей на исследования безопасности. Иск содержит показания 16 информаторов и экспертов.",
    "link": "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Убытки Strategy от вложений в биткоин превысили капитализацию компании",
+   "summary": "Нереализованные убытки Strategy от вложений в биткоин выросли до $25,4–26,5 млрд. Убытки превысили рыночную оценку этого крупнейшего публичного корпоративного держателя первой криптовалюты, обратил внимание проект Solid Intel.",
+   "link": "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/"
   }
  ],
  "day": "2026-12-16",
@@ -312,6 +318,7 @@
   "certik призвала защитить биткоины от квантовых атак",
   "майнер hut 8 переместил биткоины на 213 млн из кредитного залога что известно",
   "initia остановила блокчейн после третьего взлома за два месяца",
-  "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей"
+  "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей",
+  "убытки strategy от вложений в биткоин превысили капитализацию компании"
  ]
 }
