@@ -61,7 +61,8 @@
   "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/": 1797373657.9769635,
   "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/": 1797378404.9120064,
   "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/": 1797382581.0225363,
-  "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/": 1797386188.943775
+  "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/": 1797386188.943775,
+  "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says": 1797388704.3958166
  },
  "day_items": [
   {
@@ -87,6 +88,12 @@
    "title": "Kraken предупреждает, что оповещения о ликвидации новых кредитов в биткойнах могут прийти слишком поздно",
    "summary": "Кредит Kraken при достижении максимального размера заимствования может стать пригодным для ликвидации после падения цены на 3,45%, в то время как портал резервного копирования Coinbase требует предварительной настройки. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "По словам разработчика Ethereum, спешка к квантовобезопасным кошелькам не стоит риска",
+   "summary": "Переход на специализированные постквантовые кошельки несет в себе риски, включая возможность блокировки пользователей из своих учетных записей.",
+   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says"
   }
  ],
  "day": "2026-12-16",
@@ -179,6 +186,7 @@
   "вывести эфир из стейкинга теперь можно не раньше будущего года",
   "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear",
   "circle plans quantumproof wallet registry with no guarantee of usdc recovery",
-  "kraken warns liquidation alerts for its new bitcoin loans may come too late"
+  "kraken warns liquidation alerts for its new bitcoin loans may come too late",
+  "rushing to quantumsafe wallets isnt worth the risk ethereum dev says"
  ]
 }
