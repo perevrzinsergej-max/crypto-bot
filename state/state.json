@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/": 1797033563.9532692,
   "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503,
   "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797044826.561835,
   "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954,
@@ -61,7 +60,8 @@
   "https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu": 1797359378.678099,
   "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/": 1797364710.9057264,
   "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/": 1797373657.9769635,
-  "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/": 1797378404.9120064
+  "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/": 1797378404.9120064,
+  "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/": 1797382581.0225363
  },
  "day_items": [
   {
@@ -75,6 +75,12 @@
    "title": "Почти 20 миллионов XRP покинули активы ETF Франклина Темплтона, и их назначение остается неясным.",
    "summary": "На странице фонда от 14 декабря указано 303,31 миллиона XRP и 27,95 миллиона акций, что соответствует данным CryptoKeyhole от 11 декабря. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Circle планирует создать квантово-устойчивый реестр кошельков без гарантии восстановления USDC",
+   "summary": "Владелец кошелька может заранее зарегистрировать новый ключ, но условия Circle оставляют ему право решать, действовать ли в соответствии с записью. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/"
   }
  ],
  "day": "2026-12-16",
@@ -165,6 +171,7 @@
   "swissquote провел транзакцию usdc с постквантовой подписью",
   "российские операторы крипомиксеров пытаются оспорить экстрадицию в сша",
   "вывести эфир из стейкинга теперь можно не раньше будущего года",
-  "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear"
+  "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear",
+  "circle plans quantumproof wallet registry with no guarantee of usdc recovery"
  ]
 }
