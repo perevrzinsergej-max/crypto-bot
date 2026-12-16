@@ -71,7 +71,8 @@
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377,
   "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525,
   "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/": 1797453417.8712697,
-  "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/": 1797456104.3711133
+  "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/": 1797456104.3711133,
+  "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797458783.009802
  },
  "day_items": [
   {
@@ -79,6 +80,12 @@
    "title": "В Грузии снижают налог для избранных криптокомпаний",
    "summary": "С февраля в Грузии компании, получившие от правительства специальный статус, смогут платить налог на прибыль не 15%, а 5%. Этот бизнес будет освобожден от налога на дивиденды и налога на имущество, за исключением земли.",
    "link": "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Майнинг биткойнов может вернуться по мере изменения экономики искусственного интеллекта: стратег Schwab",
+   "summary": "Майнеры биткойнов заключили контракты, связанные с искусственным интеллектом, на сумму около 150 миллиардов долларов, но растущая конкуренция может изменить экономику этих сделок.",
+   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
   }
  ],
  "day": "2026-12-17",
@@ -195,6 +202,7 @@
   "robinhood seeks occ national trust bank charter to provide crypto custody",
   "уход биткоина с бирж поставил рекорд года",
   "у спрятавшего ферму на своем участке майнера отобрали asic и деньги",
-  "в грузии снижают налог для избранных криптокомпаний"
+  "в грузии снижают налог для избранных криптокомпаний",
+  "bitcoin mining could make a comeback as ai economics shift schwab strategist"
  ]
 }
