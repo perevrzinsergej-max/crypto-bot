@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797093810.398559,
   "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797097489.7297366,
   "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797105579.7546873,
   "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842,
@@ -68,7 +67,8 @@
   "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/": 1797430162.955198,
   "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak": 1797433085.462603,
   "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/": 1797435464.1691968,
-  "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565
+  "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565,
+  "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868
  },
  "day_items": [
   {
@@ -196,6 +196,12 @@
    "title": "Initia остановила блокчейн после третьего взлома за два месяца",
    "summary": "L1-блокчейн Initia приостановил работу после атаки, в результате которой злоумышленник похитил около $3,5 млн в USDC.  The Initia L1 halted at 12:56:45 UTC. Several rollups have since been halted. Our preliminary investigation indicates that an attacker exploited a vulnerability in Initia’s MoveVM that allowed them to impersonate any address onchain. This code has been audited",
    "link": "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Четыре штата США подали иск против OpenAI и других ИИ-компаний с требованием остановить разработку новых моделей",
+   "summary": "Генеральные прокуроры четырех американских штатов подали иск против девяти разработчиков ИИ. Истцы требуют приостановить разработку моделей высокого риска до проведения независимой оценки их безопасности. Среди предложенных мер — выделение не менее 10% вычислительных мощностей на исследования безопасности. Иск содержит показания 16 информаторов и экспертов.",
+   "link": "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/"
   }
  ],
  "day": "2026-12-16",
@@ -305,6 +311,7 @@
   "пентагон запросил 50 млрд на вычислительные мощности для ии",
   "certik призвала защитить биткоины от квантовых атак",
   "майнер hut 8 переместил биткоины на 213 млн из кредитного залога что известно",
-  "initia остановила блокчейн после третьего взлома за два месяца"
+  "initia остановила блокчейн после третьего взлома за два месяца",
+  "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей"
  ]
 }
