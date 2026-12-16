@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797044826.561835,
   "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954,
   "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225,
   "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027,
@@ -62,7 +61,8 @@
   "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/": 1797378404.9120064,
   "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/": 1797382581.0225363,
   "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/": 1797386188.943775,
-  "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says": 1797388704.3958166
+  "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says": 1797388704.3958166,
+  "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072": 1797391426.8659277
  },
  "day_items": [
   {
@@ -94,6 +94,12 @@
    "title": "По словам разработчика Ethereum, спешка к квантовобезопасным кошелькам не стоит риска",
    "summary": "Переход на специализированные постквантовые кошельки несет в себе риски, включая возможность блокировки пользователей из своих учетных записей.",
    "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says"
+  },
+  {
+   "source": "The Block",
+   "title": "Квантовая распродажа и что будет дальше с криптоликвидными фондами",
+   "summary": "Квантовая распродажа привела к падению биткоина почти на 30% за три дня. Я спросил менеджеров криптоликвидных фондов, как они позиционируются, как они видят риск и что они наблюдают дальше.",
+   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072"
   }
  ],
  "day": "2026-12-16",
@@ -187,6 +193,7 @@
   "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear",
   "circle plans quantumproof wallet registry with no guarantee of usdc recovery",
   "kraken warns liquidation alerts for its new bitcoin loans may come too late",
-  "rushing to quantumsafe wallets isnt worth the risk ethereum dev says"
+  "rushing to quantumsafe wallets isnt worth the risk ethereum dev says",
+  "the quantum selloff and whats next for crypto liquid funds"
  ]
 }
