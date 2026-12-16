@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/so-dna-uzhe-postuchali-prognozy-dlya-rynka-kriptovalyut/": 1797038992.1039503,
   "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797044826.561835,
   "https://forklog.com/news/ii-agenta-opencode-nauchili-krast-dannye-kriptoinvestorov-koshelek-bitkey-stolknulsya-s-utechkami-i-drugie-sobytiya-kiberbezopasnosti": 1797050516.5606954,
   "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797055973.543225,
@@ -61,7 +60,8 @@
   "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/": 1797364710.9057264,
   "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/": 1797373657.9769635,
   "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/": 1797378404.9120064,
-  "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/": 1797382581.0225363
+  "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/": 1797382581.0225363,
+  "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/": 1797386188.943775
  },
  "day_items": [
   {
@@ -81,6 +81,12 @@
    "title": "Circle планирует создать квантово-устойчивый реестр кошельков без гарантии восстановления USDC",
    "summary": "Владелец кошелька может заранее зарегистрировать новый ключ, но условия Circle оставляют ему право решать, действовать ли в соответствии с записью. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Kraken предупреждает, что оповещения о ликвидации новых кредитов в биткойнах могут прийти слишком поздно",
+   "summary": "Кредит Kraken при достижении максимального размера заимствования может стать пригодным для ликвидации после падения цены на 3,45%, в то время как портал резервного копирования Coinbase требует предварительной настройки. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/"
   }
  ],
  "day": "2026-12-16",
@@ -172,6 +178,7 @@
   "российские операторы крипомиксеров пытаются оспорить экстрадицию в сша",
   "вывести эфир из стейкинга теперь можно не раньше будущего года",
   "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear",
-  "circle plans quantumproof wallet registry with no guarantee of usdc recovery"
+  "circle plans quantumproof wallet registry with no guarantee of usdc recovery",
+  "kraken warns liquidation alerts for its new bitcoin loans may come too late"
  ]
 }
