@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797109191.9393842,
   "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797113376.9621751,
   "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/": 1797116959.1604254,
   "https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/": 1797121010.5290263,
@@ -71,173 +70,18 @@
   "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814,
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377,
   "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525,
-  "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/": 1797453417.8712697
+  "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/": 1797453417.8712697,
+  "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/": 1797456104.3711133
  },
  "day_items": [
   {
    "source": "Bits.media",
-   "title": "Вывести эфир из стейкинга теперь можно не раньше будущего года",
-   "summary": "Желающих вывести эфир из стейкинга скопилось так много, что очередь растянулась до 26 дней, показывает сервис Ethereum Validator Queue. За последние 16 суток очередь увеличилась в 40 раз, до 1,45 млн ETH на $2,01 млрд.",
-   "link": "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Почти 20 миллионов XRP покинули активы ETF Франклина Темплтона, и их назначение остается неясным.",
-   "summary": "На странице фонда от 14 декабря указано 303,31 миллиона XRP и 27,95 миллиона акций, что соответствует данным CryptoKeyhole от 11 декабря. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Circle планирует создать квантово-устойчивый реестр кошельков без гарантии восстановления USDC",
-   "summary": "Владелец кошелька может заранее зарегистрировать новый ключ, но условия Circle оставляют ему право решать, действовать ли в соответствии с записью. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Kraken предупреждает, что оповещения о ликвидации новых кредитов в биткойнах могут прийти слишком поздно",
-   "summary": "Кредит Kraken при достижении максимального размера заимствования может стать пригодным для ликвидации после падения цены на 3,45%, в то время как портал резервного копирования Coinbase требует предварительной настройки. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "По словам разработчика Ethereum, спешка к квантовобезопасным кошелькам не стоит риска",
-   "summary": "Переход на специализированные постквантовые кошельки несет в себе риски, включая возможность блокировки пользователей из своих учетных записей.",
-   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says"
-  },
-  {
-   "source": "The Block",
-   "title": "Квантовая распродажа и что будет дальше с криптоликвидными фондами",
-   "summary": "Квантовая распродажа привела к падению биткоина почти на 30% за три дня. Я спросил менеджеров криптоликвидных фондов, как они позиционируются, как они видят риск и что они наблюдают дальше.",
-   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072"
-  },
-  {
-   "source": "The Block",
-   "title": "Калши соглашается выплатить 150 000 долларов для урегулирования иска о неуважении к суду в Мичигане, поскольку судебный процесс по ставкам на спорт продолжается",
-   "summary": "Мичиган достиг соглашения с Калши, которое разрешает ходатайство о неуважении к суду, утверждающее, что платформа нарушила предварительный судебный запрет.",
-   "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Криптостраховщики могут тщательно изучить постквантовые планы при следующих продлениях",
-   "summary": "Стремление криптоиндустрии к квантовому сопротивлению также может быть обусловлено тем, что генеральный директор Relm называет «невидимой рукой прогресса» — наличием страхового покрытия.",
-   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "От 80% просадки до потенциальных $10: аналитик составляет многолетнюю дорожную карту XRP",
-   "summary": "ChartNerd прогнозирует восстановление в 2027 году выше 100%, за которым последует возможный откат в новую фазу накопления перед максимумом более позднего цикла XRP.",
-   "link": "https://cryptopotato.com/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap/"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Покупка фьючерсов на Ethereum на Binance упала на 50% до четырехмесячного минимума",
-   "summary": "Объем покупок фьючерсов на Ethereum на Binance упал почти на 50% за неделю до 2,92 миллиарда долларов в день. Непогашенные фьючерсные позиции ETH практически не изменились.",
-   "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Anthropic обнаружила случаи сокрытия ошибок моделями Claude",
-   "summary": "Исследователи Anthropic выявили случаи сокрытия нейросетями Claude собственных ошибок, использования готовых ответов и отдельных действий при выполнении заданий. Одной из вероятных причин такого поведения специалисты назвали недостатки системы вознаграждений в процессе обучения ИИ.",
-   "link": "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Разработчики Ethereum предупредили о рисках перехода на постквантовые кошельки",
-   "summary": "Преждевременный переход на постквантовые кошельки может создавать больший риск потери средств, чем потенциальная атака на действующую схему цифровой подписи пользовательских аккаунтов Ethereum. Об этом заявил исследователь Ethlabs Дерек Чианг в ходе первой встречи сообщества проекта по вопросам постквантовой безопасности и ИИ.",
-   "link": "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Страховщики оценят квантовые риски при продлении полисов криптобизнесу",
-   "summary": "Работающие с криптоиндустрией страховые компании начали интересоваться тем, как их клиенты готовятся к переходу на постквантовое шифрование. Как минимум один участник рынка планирует оценивать прогресс бизнеса в этом направлении при продлении полисов уже в 2027 году.",
-   "link": "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Metaplanet перевела на Coinbase биткоины на $381 млн",
-   "summary": "Японская Metaplanet отправила на Coinbase Prime 8410 BTC стоимостью около $381 млн. По подсчетам Kairos Research, с учетом предыдущих переводов на платформе оказалось около 21 900 BTC — примерно 52% биткоин-резервов компании и ее дочерних структур.",
-   "link": "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Gemini допустила продажу биткоинов для выполнения обязательств перед инвесторами",
-   "summary": "Gemini планирует выпустить долговые инструменты на сумму до $50 млн. Компания допустила продажу биткоинов в случае нехватки ликвидности. Ранее о возможности реализации крипторезервов заявила Metaplanet. Криптовалютная биржа Gemini допустила возможность продажи биткоинов и других цифровых активов для выполнения финансовых обязательств перед инвесторами.",
-   "link": "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Anthropic, OpenAI и Meta раскрыли схему вербовки иностранцев в армию РФ для войны против Украины с помощью ИИ",
-   "summary": "Anthropic, OpenAI и Meta раскрыли схему вербовки иностранцев для участия в войне РФ против Украины с использованием ИИ и социальных сетей. Организаторы предлагали кандидатам $15 000 единовременной выплаты и ежемесячную зарплату в размере $2500 за работу на небоевых должностях. К операции были привлечены как минимум 52 сотрудника зарегистрированной в Москве компании.",
-   "link": "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "В Турции арестовали девять человек по делу о рынках предсказаний",
-   "summary": "Власти Турции выявили 22 подозреваемых в продвижении нелегальных ставок через рынки предсказаний. Девять человек заключили под стражу, еще 11 освободили под судебный надзор. Совокупный объем торгов на изученных следствием платформах достиг $185,7 млрд. CEO Ava Labs Эмин Гюн Сирер отверг заявления о своей причастности к продвижению таких сервисов.",
-   "link": "https://incrypted.com/v-turtsyy-arestovaly-devjat-chelovek-po-delu-o-rynkah-predskazanyj/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Пентагон запросил $50 млрд на вычислительные мощности для ИИ",
-   "summary": "Администрация Дональда Трампа просит Конгресс выделить Пентагону около $50 млрд на развитие инфраструктуры искусственного интеллекта. Средства планируют направить на доступ к передовым ИИ-моделям и строительство секретных дата-центров. Внедрение технологий тормозят дефицит вычислительных ресурсов, требования кибербезопасности и нехватка специалистов.",
-   "link": "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "CertiK призвала защитить биткоины от квантовых атак",
-   "summary": "Компания CertiK опубликовала руководство по защите первой криптовалюты от угроз со стороны квантовых компьютеров и искусственного интеллекта. По оценке аналитиков, 35,6% находящихся в обращении биткоинов хранятся на адресах с раскрытыми публичными ключами.",
-   "link": "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Майнер Hut 8 переместил биткоины на $213 млн из кредитного залога: что известно",
-   "summary": "Hut 8 переместила около 4838 BTC на $213 млн из обеспечения по кредиту FalconX, согласно Kairos Research. Стоимость залога по кредиту на $200 млн опустилась ниже порога маржин-колла, по расчетам аналитиков. Компания не сообщала о продаже этих биткоинов или погашении кредита. В начале декабря Hut 8 заключила 18-летний контракт на аренду ИИ-инфраструктуры стоимостью $7,2 млрд.",
-   "link": "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Initia остановила блокчейн после третьего взлома за два месяца",
-   "summary": "L1-блокчейн Initia приостановил работу после атаки, в результате которой злоумышленник похитил около $3,5 млн в USDC.  The Initia L1 halted at 12:56:45 UTC. Several rollups have since been halted. Our preliminary investigation indicates that an attacker exploited a vulnerability in Initia’s MoveVM that allowed them to impersonate any address onchain. This code has been audited",
-   "link": "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Четыре штата США подали иск против OpenAI и других ИИ-компаний с требованием остановить разработку новых моделей",
-   "summary": "Генеральные прокуроры четырех американских штатов подали иск против девяти разработчиков ИИ. Истцы требуют приостановить разработку моделей высокого риска до проведения независимой оценки их безопасности. Среди предложенных мер — выделение не менее 10% вычислительных мощностей на исследования безопасности. Иск содержит показания 16 информаторов и экспертов.",
-   "link": "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Убытки Strategy от вложений в биткоин превысили капитализацию компании",
-   "summary": "Нереализованные убытки Strategy от вложений в биткоин выросли до $25,4–26,5 млрд. Убытки превысили рыночную оценку этого крупнейшего публичного корпоративного держателя первой криптовалюты, обратил внимание проект Solid Intel.",
-   "link": "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Министерство юстиции США пострадало от хакеров с использованием искусственного интеллекта, воспользовавшихся недостатком Microsoft",
-   "summary": "Сообщается, что система экстренной связи Министерства юстиции стала жертвой растущей волны кибератак с использованием искусственного интеллекта, которые уже скомпрометировали правительственные и корпоративные серверы в десятках стран.",
-   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
-  },
-  {
-   "source": "The Block",
-   "title": "Robinhood ищет устав национального трастового банка OCC для обеспечения хранения криптовалюты",
-   "summary": "Robinhood Markets добивается от Управления денежного контролера федерального банка для предоставления кастодиальных услуг.",
-   "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Уход биткоина с бирж поставил рекорд года",
-   "summary": "Чистый суточный отток первой криптовалюты с криптобирж составил 21 909 BTC, в итоге число открытых позиций достигло годового минимума, обратил внимание аналитик CryptoQuant, опубликовавший результаты исследования под ником CoinNiel.",
-   "link": "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "У спрятавшего ферму на своем участке майнера отобрали ASIC и деньги",
-   "summary": "В Петушинском округе Владимирской области российские силовики уничтожили майнинговую ферму, конфисковав у владельца ASIC-майнеры, примерно 900 000 рублей наличными, телефоны и «другие предметы, имеющие доказательное значение».",
-   "link": "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/"
+   "title": "В Грузии снижают налог для избранных криптокомпаний",
+   "summary": "С февраля в Грузии компании, получившие от правительства специальный статус, смогут платить налог на прибыль не 15%, а 5%. Этот бизнес будет освобожден от налога на дивиденды и налога на имущество, за исключением земли.",
+   "link": "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/"
   }
  ],
- "day": "2026-12-16",
+ "day": "2026-12-17",
  "last_digest": "2026-12-16",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -350,6 +194,7 @@
   "us justice department hit by aipowered hackers exploiting microsoft flaw",
   "robinhood seeks occ national trust bank charter to provide crypto custody",
   "уход биткоина с бирж поставил рекорд года",
-  "у спрятавшего ферму на своем участке майнера отобрали asic и деньги"
+  "у спрятавшего ферму на своем участке майнера отобрали asic и деньги",
+  "в грузии снижают налог для избранных криптокомпаний"
  ]
 }
