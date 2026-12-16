@@ -65,7 +65,8 @@
   "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/": 1797402147.4876757,
   "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude": 1797406327.6505408,
   "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki": 1797410118.09152,
-  "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu": 1797413685.5478423
+  "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu": 1797413685.5478423,
+  "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln": 1797417038.5684695
  },
  "day_items": [
   {
@@ -145,6 +146,12 @@
    "title": "Страховщики оценят квантовые риски при продлении полисов криптобизнесу",
    "summary": "Работающие с криптоиндустрией страховые компании начали интересоваться тем, как их клиенты готовятся к переходу на постквантовое шифрование. Как минимум один участник рынка планирует оценивать прогресс бизнеса в этом направлении при продлении полисов уже в 2027 году.",
    "link": "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Metaplanet перевела на Coinbase биткоины на $381 млн",
+   "summary": "Японская Metaplanet отправила на Coinbase Prime 8410 BTC стоимостью около $381 млн. По подсчетам Kairos Research, с учетом предыдущих переводов на платформе оказалось около 21 900 BTC — примерно 52% биткоин-резервов компании и ее дочерних структур.",
+   "link": "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln"
   }
  ],
  "day": "2026-12-16",
@@ -246,6 +253,7 @@
   "ethereum futures buying on binance plunges 50 to a four month low",
   "anthropic обнаружила случаи сокрытия ошибок моделями claude",
   "разработчики ethereum предупредили о рисках перехода на постквантовые кошельки",
-  "страховщики оценят квантовые риски при продлении полисов криптобизнесу"
+  "страховщики оценят квантовые риски при продлении полисов криптобизнесу",
+  "metaplanet перевела на coinbase биткоины на 381 млн"
  ]
 }
