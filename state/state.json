@@ -69,7 +69,8 @@
   "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565,
   "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868,
   "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
-  "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814
+  "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814,
+  "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377
  },
  "day_items": [
   {
@@ -215,6 +216,12 @@
    "title": "Министерство юстиции США пострадало от хакеров с использованием искусственного интеллекта, воспользовавшихся недостатком Microsoft",
    "summary": "Сообщается, что система экстренной связи Министерства юстиции стала жертвой растущей волны кибератак с использованием искусственного интеллекта, которые уже скомпрометировали правительственные и корпоративные серверы в десятках стран.",
    "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
+  },
+  {
+   "source": "The Block",
+   "title": "Robinhood ищет устав национального трастового банка OCC для обеспечения хранения криптовалюты",
+   "summary": "Robinhood Markets добивается от Управления денежного контролера федерального банка для предоставления кастодиальных услуг.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
   }
  ],
  "day": "2026-12-16",
@@ -327,6 +334,7 @@
   "initia остановила блокчейн после третьего взлома за два месяца",
   "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей",
   "убытки strategy от вложений в биткоин превысили капитализацию компании",
-  "us justice department hit by aipowered hackers exploiting microsoft flaw"
+  "us justice department hit by aipowered hackers exploiting microsoft flaw",
+  "robinhood seeks occ national trust bank charter to provide crypto custody"
  ]
 }
