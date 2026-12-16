@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": 1797062054.7367027,
   "https://forklog.com/news/16-let-bez-satoshi-poiski-sozdatelya-bitkoina-borba-za-ego-monety-i-obval-rynka": 1797066887.3086102,
   "https://incrypted.com/follow-the-money-sdelka-metaplanet-na-129-19-mln-raund-justoken-y-aktyvnost-v-sektore-m-a/": 1797071825.6754322,
   "https://forklog.com/news/ledger-nashla-uyazvimost-eshhe-v-semi-prilozheniyah": 1797076027.801413,
@@ -65,7 +64,8 @@
   "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797396813.0789945,
   "https://cryptopotato.com/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap/": 1797399240.2144163,
   "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/": 1797402147.4876757,
-  "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude": 1797406327.6505408
+  "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude": 1797406327.6505408,
+  "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki": 1797410118.09152
  },
  "day_items": [
   {
@@ -133,6 +133,12 @@
    "title": "Anthropic обнаружила случаи сокрытия ошибок моделями Claude",
    "summary": "Исследователи Anthropic выявили случаи сокрытия нейросетями Claude собственных ошибок, использования готовых ответов и отдельных действий при выполнении заданий. Одной из вероятных причин такого поведения специалисты назвали недостатки системы вознаграждений в процессе обучения ИИ.",
    "link": "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Разработчики Ethereum предупредили о рисках перехода на постквантовые кошельки",
+   "summary": "Преждевременный переход на постквантовые кошельки может создавать больший риск потери средств, чем потенциальная атака на действующую схему цифровой подписи пользовательских аккаунтов Ethereum. Об этом заявил исследователь Ethlabs Дерек Чианг в ходе первой встречи сообщества проекта по вопросам постквантовой безопасности и ИИ.",
+   "link": "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki"
   }
  ],
  "day": "2026-12-16",
@@ -232,6 +238,7 @@
   "crypto insurers could scrutinize postquantum plans at next renewals",
   "from 80 drawdown to potential 10 analyst maps xrps multiyear roadmap",
   "ethereum futures buying on binance plunges 50 to a four month low",
-  "anthropic обнаружила случаи сокрытия ошибок моделями claude"
+  "anthropic обнаружила случаи сокрытия ошибок моделями claude",
+  "разработчики ethereum предупредили о рисках перехода на постквантовые кошельки"
  ]
 }
