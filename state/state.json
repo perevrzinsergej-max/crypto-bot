@@ -70,7 +70,8 @@
   "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868,
   "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
   "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814,
-  "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377
+  "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377,
+  "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525
  },
  "day_items": [
   {
@@ -222,6 +223,12 @@
    "title": "Robinhood ищет устав национального трастового банка OCC для обеспечения хранения криптовалюты",
    "summary": "Robinhood Markets добивается от Управления денежного контролера федерального банка для предоставления кастодиальных услуг.",
    "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Уход биткоина с бирж поставил рекорд года",
+   "summary": "Чистый суточный отток первой криптовалюты с криптобирж составил 21 909 BTC, в итоге число открытых позиций достигло годового минимума, обратил внимание аналитик CryptoQuant, опубликовавший результаты исследования под ником CoinNiel.",
+   "link": "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/"
   }
  ],
  "day": "2026-12-16",
@@ -335,6 +342,7 @@
   "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей",
   "убытки strategy от вложений в биткоин превысили капитализацию компании",
   "us justice department hit by aipowered hackers exploiting microsoft flaw",
-  "robinhood seeks occ national trust bank charter to provide crypto custody"
+  "robinhood seeks occ national trust bank charter to provide crypto custody",
+  "уход биткоина с бирж поставил рекорд года"
  ]
 }
