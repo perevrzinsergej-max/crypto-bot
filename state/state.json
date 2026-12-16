@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797113376.9621751,
   "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/": 1797116959.1604254,
   "https://bits.media/v-dagestane-unichtozhili-mayningovuyu-fermu-na-14-ustroystv/": 1797121010.5290263,
   "https://bits.media/bitkoin-razrabotchiki-proveli-pervuyu-kvantovo-ustoychivuyu-tranzaktsiyu/": 1797128142.0026977,
@@ -72,7 +71,8 @@
   "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525,
   "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/": 1797453417.8712697,
   "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/": 1797456104.3711133,
-  "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797458783.009802
+  "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797458783.009802,
+  "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866": 1797461057.76003
  },
  "day_items": [
   {
@@ -86,6 +86,12 @@
    "title": "Майнинг биткойнов может вернуться по мере изменения экономики искусственного интеллекта: стратег Schwab",
    "summary": "Майнеры биткойнов заключили контракты, связанные с искусственным интеллектом, на сумму около 150 миллиардов долларов, но растущая конкуренция может изменить экономику этих сделок.",
    "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
+  },
+  {
+   "source": "The Block",
+   "title": "SEC разъясняет, что некоторые кредитные пулы выходят за рамки требований регистрации ценных бумаг",
+   "summary": "Заявление SEC в среду прозвучало в связи с тем, что отрасль также обдумывает, как следует регулировать хранилища.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
   }
  ],
  "day": "2026-12-17",
@@ -203,6 +209,7 @@
   "уход биткоина с бирж поставил рекорд года",
   "у спрятавшего ферму на своем участке майнера отобрали asic и деньги",
   "в грузии снижают налог для избранных криптокомпаний",
-  "bitcoin mining could make a comeback as ai economics shift schwab strategist"
+  "bitcoin mining could make a comeback as ai economics shift schwab strategist",
+  "sec clarifies certain lending pools fall outside securities registration requirements"
  ]
 }
