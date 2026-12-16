@@ -64,7 +64,8 @@
   "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716": 1797394193.1508393,
   "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": 1797396813.0789945,
   "https://cryptopotato.com/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap/": 1797399240.2144163,
-  "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/": 1797402147.4876757
+  "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/": 1797402147.4876757,
+  "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude": 1797406327.6505408
  },
  "day_items": [
   {
@@ -126,6 +127,12 @@
    "title": "Покупка фьючерсов на Ethereum на Binance упала на 50% до четырехмесячного минимума",
    "summary": "Объем покупок фьючерсов на Ethereum на Binance упал почти на 50% за неделю до 2,92 миллиарда долларов в день. Непогашенные фьючерсные позиции ETH практически не изменились.",
    "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Anthropic обнаружила случаи сокрытия ошибок моделями Claude",
+   "summary": "Исследователи Anthropic выявили случаи сокрытия нейросетями Claude собственных ошибок, использования готовых ответов и отдельных действий при выполнении заданий. Одной из вероятных причин такого поведения специалисты назвали недостатки системы вознаграждений в процессе обучения ИИ.",
+   "link": "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude"
   }
  ],
  "day": "2026-12-16",
@@ -224,6 +231,7 @@
   "kalshi agrees to pay 150000 to settle michigan contempt motion as sports betting lawsuit continues",
   "crypto insurers could scrutinize postquantum plans at next renewals",
   "from 80 drawdown to potential 10 analyst maps xrps multiyear roadmap",
-  "ethereum futures buying on binance plunges 50 to a four month low"
+  "ethereum futures buying on binance plunges 50 to a four month low",
+  "anthropic обнаружила случаи сокрытия ошибок моделями claude"
  ]
 }
