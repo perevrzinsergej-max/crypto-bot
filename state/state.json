@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044,
   "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508,
   "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064,
   "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078,
@@ -79,7 +78,8 @@
   "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/": 1797515777.2352953,
   "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln": 1797518449.6808414,
   "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/": 1797521071.215992,
-  "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594
+  "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594,
+  "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195
  },
  "day_items": [
   {
@@ -201,6 +201,12 @@
    "title": "CEO Strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
    "summary": "Фонг Ле заявил об отсутствии доказательств компрометации криптографии биткоина. По его мнению, разработчики могут представить решение для противодействия новым угрозам до конца I квартала 2027 года. CEO Strategy назвал текущую коррекцию возможностью для покупки первой криптовалюты.",
    "link": "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "ФБР: хакеры получили доступ к закрытым квантовым исследованиям",
+   "summary": "Киберпреступники уже добрались до конфиденциальных разработок в области квантовых вычислений. С таким предупреждением на конференции Q2B26 x Chicago Quantum Summit выступил представитель ФБР Тодд Хеммен, пишет New Scientist.",
+   "link": "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam"
   }
  ],
  "day": "2026-12-17",
@@ -336,6 +342,7 @@
   "ес запретил транзакции с криптоплатформами кыргызстана и kucoin в рамках 22го пакета санкций",
   "суд одобрил продажу платформы characterai за 25 млн",
   "демократы сша представили билль о правах в сфере ии",
-  "ceo strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года"
+  "ceo strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
+  "фбр хакеры получили доступ к закрытым квантовым исследованиям"
  ]
 }
