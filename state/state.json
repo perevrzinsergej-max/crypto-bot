@@ -77,7 +77,8 @@
   "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348,
   "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/": 1797506338.4430468,
   "https://incrypted.com/ponad-7-mlrd-vidtoku-z-bitkoyn-etf-i-obval-na-50-u-2026-rotsi-holovni-vysnovky-bloomberg/": 1797509034.9931579,
-  "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak": 1797512417.2472315
+  "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak": 1797512417.2472315,
+  "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/": 1797515777.2352953
  },
  "day_items": [
   {
@@ -175,6 +176,12 @@
    "title": "В ЕС предупредили о росте числа автономных ИИ-атак",
    "summary": "С октября CERT-EU фиксирует рост числа кибератак на европейские учреждения, в которых ИИ самостоятельно выполняет практически все этапы взлома — от разведки до кражи данных.",
    "link": "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak"
+  },
+  {
+   "source": "Incrypted",
+   "title": "ЕС запретил транзакции с криптоплатформами Кыргызстана и KuCoin в рамках 22-го пакета санкций",
+   "summary": "ЕС впервые задействовал механизм противодействия обходу криптовалютных санкций в отношении целой страны — Кыргызстана. Под запрет на транзакции попали KuCoin и другие криптовалютные и платежные платформы. Ограничения затронули семь российских компаний, связанных с майнингом. Еврокомиссия получила полномочия формировать публичный перечень подсанкционных криптокошельков.",
+   "link": "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/"
   }
  ],
  "day": "2026-12-17",
@@ -306,6 +313,7 @@
   "ошибка в приговоре на 5 лет и смартфон за решеткой детали расследования в отношении до квона",
   "derstar  участвуем в тестнете опционной биржи с прицелом на дроп",
   "более 7 млрд оттока из биткоинetf и обвал на 50 в 2026 году главные выводы bloomberg",
-  "в ес предупредили о росте числа автономных ииатак"
+  "в ес предупредили о росте числа автономных ииатак",
+  "ес запретил транзакции с криптоплатформами кыргызстана и kucoin в рамках 22го пакета санкций"
  ]
 }
