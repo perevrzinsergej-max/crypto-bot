@@ -84,7 +84,8 @@
   "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/": 1797542943.483135,
   "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824,
   "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797547399.171212,
-  "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474
+  "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474,
+  "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453
  },
  "day_items": [
   {
@@ -110,6 +111,12 @@
    "title": "Данные о клиентах Ledger снова раскрыты, на этот раз через обзоры производителей биткойн-кошельков",
    "summary": "В Ledger говорят, что взлом поставщика обзоров продуктов мог раскрыть, какие аппаратные кошельки клиенты купили и когда, что дало мошенникам убедительный способ выдать себя за сотрудников службы поддержки компании.",
    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Блок Джека Дорси выплатит почти 1 миллиард долларов за неудачи в отмывании денег в приложении Cash",
+   "summary": "Прокуроры утверждают, что производитель приложения Cash App умышленно уничтожил меры по борьбе с отмыванием денег, позволяя мошенничеству, доходам от торговли людьми и незаконным потокам биткойнов проходить через приложение в течение многих лет.",
+   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
   }
  ],
  "day": "2026-12-18",
@@ -256,6 +263,7 @@
   "назван размер биткоинрезервов tether",
   "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest",
   "solanas inflation overhaul could cut staking issuance rewards by 22 over three years",
-  "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor"
+  "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor",
+  "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures"
  ]
 }
