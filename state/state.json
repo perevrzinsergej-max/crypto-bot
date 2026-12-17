@@ -81,173 +81,18 @@
   "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": 1797536174.513838,
   "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918,
-  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917
+  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917,
+  "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/": 1797542943.483135
  },
  "day_items": [
   {
    "source": "Bits.media",
-   "title": "В Грузии снижают налог для избранных криптокомпаний",
-   "summary": "С февраля в Грузии компании, получившие от правительства специальный статус, смогут платить налог на прибыль не 15%, а 5%. Этот бизнес будет освобожден от налога на дивиденды и налога на имущество, за исключением земли.",
-   "link": "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Майнинг биткойнов может вернуться по мере изменения экономики искусственного интеллекта: стратег Schwab",
-   "summary": "Майнеры биткойнов заключили контракты, связанные с искусственным интеллектом, на сумму около 150 миллиардов долларов, но растущая конкуренция может изменить экономику этих сделок.",
-   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
-  },
-  {
-   "source": "The Block",
-   "title": "SEC разъясняет, что некоторые кредитные пулы выходят за рамки требований регистрации ценных бумаг",
-   "summary": "Заявление SEC в среду прозвучало в связи с тем, что отрасль также обдумывает, как следует регулировать хранилища.",
-   "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "План CFTC по торговле криптовалютой с использованием кредитного плеча получил поддержку Coinbase",
-   "summary": "Coinbase хочет, чтобы клиенты, торгующие криптопродуктами с кредитным плечом, получали ту же защиту активов, что и фьючерсные клиенты.",
-   "link": "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Сотрудники SEC говорят, что некоторые виды кредитования DeFi не требуют регистрации",
-   "summary": "Общая стоимость протоколов децентрализованного кредитования составляет почти 37 миллиардов долларов, при этом на Aave и Morpho приходится более половины рынка.",
-   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
-  },
-  {
-   "source": "The Block",
-   "title": "Держатели BTC сокращают свою квантовую уязвимость, исследования искусственного интеллекта утверждают, что это непрактичный способ взломать криптографию Биткойна и многое другое",
-   "summary": "Согласно сегодняшнему информационному бюллетеню, количество биткойнов, подвергающихся квантовому воздействию, сократилось на 919 000 BTC по данным CryptoQuant; Исследования искусственного интеллекта утверждают, что существует теоретический, но непрактичный способ взлома криптографии Биткойна; и многое другое.",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Обновление Zcash NU8 запущено: частные платежи по-прежнему сталкиваются с квантовым риском",
-   "summary": "Zcash активировал NU8 на блоке 3 685 000, введя квантово-устойчивые государственные платежи. Обновление меняет старые пулы конфиденциальности и будущие поставки ZEC, но существующие активы не получают защиту автоматически.",
-   "link": "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Ученый сумел атаковать блокчейн Биткоина при помощи ChatGPT — без квантового компьютера",
-   "summary": "Китайский математик использовал последнюю модель искусственного интеллекта компании OpenAI для разработки нового способа атаки на криптографию, лежащую в основе Биткоина, Эфириума и значительной части современного интернета, — и квантовый компьютер ученому для этого не понадобился.",
-   "link": "https://bits.media/uchenyy-sumel-atakovat-blokcheyn-bitkoina-pri-pomoshchi-chatgpt-bez-kvantovogo-kompyutera/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "SEC уточнила статус DeFi-кредитования по законам о ценных бумагах",
-   "summary": "Сотрудники Комиссии по ценным бумагам и биржам США (SEC) представили позицию, согласно которой определенные ончейн-кредитные пулы могут не подпадать под действие федерального законодательства о ценных бумагах.",
-   "link": "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Аналитики оценили перспективы биткоина перед халвингом 2028 года",
-   "summary": "Следующий халвинг биткоина ожидается в апреле 2028 года. По оценке Ки Янга Джу, затраты на майнинг могут вырасти с $62 000 до $124 000 за 1 BTC. CryptoQuant отметила, что биткоин торгуется ниже реализованной цены, однако предыдущие циклы показывают, что первое закрытие ниже этого уровня не совпадало с рыночным дном.",
-   "link": "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Джастин Дрейк призвал пользователей Tornado Cash срочно вывести средства",
-   "summary": "Исследователь Ethereum Foundation (EF) Джастин Дрейк призвал пользователей криптомиксера Tornado Cash вывести средства в ближайшие дни.",
-   "link": "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления NU8",
-   "summary": "17 декабря 2026 года в основной сети Zcash активировали обновление NU8. Оно предусматривает внедрение постквантовых прозрачных адресов на базе схемы цифровых подписей Bonsai. По данным Kairos Research, около 7,09 млн ZEC на $4,65 млрд хранятся на прозрачных адресах, публичные ключи которых уже раскрыты в блокчейне.",
-   "link": "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Ошибка в приговоре на 5 лет и смартфон за решеткой: детали расследования в отношении До Квона",
-   "summary": "Основатель Terraform Labs До Квон, по данным Protos, имеет доступ к смартфону и интернету в тюрьме. Из-за ошибки в судебных документах его наказание временно указали как 10 лет вместо назначенных устно 15 лет. После обращения издания суд исправил расхождение. По состоянию на 16 декабря срок Квона составляет 15 лет.",
-   "link": "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Derstar — участвуем в тестнете опционной биржи с прицелом на дроп",
-   "summary": "Derstar — децентрализованная опционная биржа на Arbitrum. Здесь можно покупать и продавать европейские колы и путы на BTC и ETH прямо из кошелька. Сделки проходят через ончейн-стакан на Arbitrum Stylus, а опционы выпускаются токенами в кошельке пользователя. В ноябре Arbitrum включил проект в список новых команд экосистемы.",
-   "link": "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Более $7 млрд оттока из биткоин-ETF и обвал на 50% в 2026 году: главные выводы Bloomberg",
-   "summary": "Биткоин подешевел примерно на 50% с начала года, тогда как большинство традиционных активов показали лучшую динамику. Американские спотовые биткоин-ETF зафиксировали более $7 млрд чистого оттока средств. Аналитики связывают падение с усилением избегания риска, сокращением ликвидности и опасениями относительно безопасности цифровых активов.",
-   "link": "https://incrypted.com/ponad-7-mlrd-vidtoku-z-bitkoyn-etf-i-obval-na-50-u-2026-rotsi-holovni-vysnovky-bloomberg/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В ЕС предупредили о росте числа автономных ИИ-атак",
-   "summary": "С октября CERT-EU фиксирует рост числа кибератак на европейские учреждения, в которых ИИ самостоятельно выполняет практически все этапы взлома — от разведки до кражи данных.",
-   "link": "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak"
-  },
-  {
-   "source": "Incrypted",
-   "title": "ЕС запретил транзакции с криптоплатформами Кыргызстана и KuCoin в рамках 22-го пакета санкций",
-   "summary": "ЕС впервые задействовал механизм противодействия обходу криптовалютных санкций в отношении целой страны — Кыргызстана. Под запрет на транзакции попали KuCoin и другие криптовалютные и платежные платформы. Ограничения затронули семь российских компаний, связанных с майнингом. Еврокомиссия получила полномочия формировать публичный перечень подсанкционных криптокошельков.",
-   "link": "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Суд одобрил продажу платформы Character․AI за $25 млн",
-   "summary": "16 декабря судья по делам о банкротстве в Делавэре (США) разрешил Character․AI продать приложение и бизнес чат-ботов компании Smirks and Pangs, которую поддерживает венчурный фонд Octave, за $24,7 млн. Он отклонил возражение Blackrand, за которой стоит основатель Tron Джастин Сан.",
-   "link": "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Демократы США представили Билль о правах в сфере ИИ",
-   "summary": "Демократы Палаты представителей США представили Билль о правах в сфере ИИ, который охватывает десять направлений регулирования технологии. Документ предусматривает обязательную проверку передовых ИИ-моделей перед их выпуском и возможность принудительного прекращения их работы. Голосование по соответствующей резолюции запланировано на начало работы Конгресса США 120-го созыва.",
-   "link": "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "CEO Strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
-   "summary": "Фонг Ле заявил об отсутствии доказательств компрометации криптографии биткоина. По его мнению, разработчики могут представить решение для противодействия новым угрозам до конца I квартала 2027 года. CEO Strategy назвал текущую коррекцию возможностью для покупки первой криптовалюты.",
-   "link": "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "ФБР: хакеры получили доступ к закрытым квантовым исследованиям",
-   "summary": "Киберпреступники уже добрались до конфиденциальных разработок в области квантовых вычислений. С таким предупреждением на конференции Q2B26 x Chicago Quantum Summit выступил представитель ФБР Тодд Хеммен, пишет New Scientist.",
-   "link": "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Ethereum получил лучшую оценку в анализе рисков от S&P",
-   "summary": "Рейтинговое агентство S&P Global Ratings присвоило Ethereum оценку «1» — минимальный уровень риска на шестибалльной шкале. Главными преимуществами блокчейна специалисты назвали децентрализованный набор валидаторов и надежную финальность, а также развитую экосистему для разработки и тестирования. Solana и Arbitrum S&P оценило на «2», Base — на «3».",
-   "link": "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "ЕС грозит Польше и Румынии судебным иском из-за незавершенного регулирования криптовалют",
-   "summary": "ЕС дал обоим правительствам два месяца на ответ. Для клиентов всё начинается с компании, которая хранит их биткоины. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Мужчина потерял $0,5 млн пенсионных накоплений на криптоинвестициях",
-   "summary": "Житель штата Огайо потерял более $0,5 млн пенсионных сбережений из-за криптомошенничества. Минюст США добивается конфискации связанных с преступлением стейблкоином USDC.",
-   "link": "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/"
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Цена биткойнов взлетела выше $46 000, поскольку Strategy (MSTR) и Strive (ASST) подскочили на 10%",
-   "summary": "Журнал Bitcoin Цена на биткойны взлетела выше 46 000 долларов США, поскольку стратегии (MSTR) и Strive (ASST) подскочили на 10%. Цена биткойнов держалась выше 46 000 долларов США в четверг днем ​​после достижения 46 444,44 долларов США в 13:15 по тихоокеанскому времени. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%.",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000"
-  },
-  {
-   "source": "Bits.media",
-   "title": "KuCoin обжалует санкции Евросоюза",
-   "summary": "Криптовалютная биржа KuCoin собирается обратиться в Суд Европейского союза, чтобы опротестовать обвинения в помощи российским властям и подсанкционным компаниям обходить ограничения ЕС. Биржа еще в октябре объявила об уходе с российского и белорусского рынков.",
-   "link": "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/"
-  },
-  {
-   "source": "The Block",
-   "title": "JPMorgan говорит, что позиционирование биткойнов становится «чрезвычайно медвежьим» на фоне квантовых опасений",
-   "summary": "Некоторые индикаторы позиционирования и потока биткойнов JPMorgan перешли на «крайне медвежью территорию» на фоне опасений по поводу угрозы, которую квантовые вычисления могут представлять для биткойнов.",
-   "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
+   "title": "Назван размер биткоин-резервов Tether",
+   "summary": "Компания Tether увеличивает свои запасы биткоина, обратили внимание аналитики Arkham. Они назвали размеры резерва первой криптовалюты компании-эмитента стейблкоина USDT и заметили закономерность: новые покупки последний год приходятся на конец каждого квартала.",
+   "link": "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/"
   }
  ],
- "day": "2026-12-17",
+ "day": "2026-12-18",
  "last_digest": "2026-12-17",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -387,6 +232,7 @@
   "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях",
   "bitcoin price soars above 46000 as strategy mstr and strive asst jump 10",
   "kucoin обжалует санкции евросоюза",
-  "jpmorgan says bitcoin positioning turns extremely bearish amid quantum fears"
+  "jpmorgan says bitcoin positioning turns extremely bearish amid quantum fears",
+  "назван размер биткоинрезервов tether"
  ]
 }
