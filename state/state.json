@@ -80,7 +80,8 @@
   "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195,
   "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361,
   "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626,
-  "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395
+  "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395,
+  "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": 1797536174.513838
  },
  "day_items": [
   {
@@ -226,6 +227,12 @@
    "title": "Мужчина потерял $0,5 млн пенсионных накоплений на криптоинвестициях",
    "summary": "Житель штата Огайо потерял более $0,5 млн пенсионных сбережений из-за криптомошенничества. Минюст США добивается конфискации связанных с преступлением стейблкоином USDC.",
    "link": "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/"
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Цена биткойнов взлетела выше $46 000, поскольку Strategy (MSTR) и Strive (ASST) подскочили на 10%",
+   "summary": "Журнал Bitcoin Цена на биткойны взлетела выше 46 000 долларов США, поскольку стратегии (MSTR) и Strive (ASST) подскочили на 10%. Цена биткойнов держалась выше 46 000 долларов США в четверг днем ​​после достижения 46 444,44 долларов США в 13:15 по тихоокеанскому времени. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%.",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000"
   }
  ],
  "day": "2026-12-17",
@@ -365,6 +372,7 @@
   "фбр хакеры получили доступ к закрытым квантовым исследованиям",
   "ethereum получил лучшую оценку в анализе рисков от sp",
   "eu threatens court action against poland and romania over unfinished crypto rules",
-  "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях"
+  "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях",
+  "bitcoin price soars above 46000 as strategy mstr and strive asst jump 10"
  ]
 }
