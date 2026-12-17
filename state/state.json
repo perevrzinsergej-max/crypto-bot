@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/": 1797156410.0439482,
   "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461,
   "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437,
   "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov": 1797170982.7380965,
@@ -76,7 +75,8 @@
   "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939,
   "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747,
   "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671,
-  "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826
+  "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826,
+  "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348
  },
  "day_items": [
   {
@@ -150,6 +150,12 @@
    "title": "Zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления NU8",
    "summary": "17 декабря 2026 года в основной сети Zcash активировали обновление NU8. Оно предусматривает внедрение постквантовых прозрачных адресов на базе схемы цифровых подписей Bonsai. По данным Kairos Research, около 7,09 млн ZEC на $4,65 млрд хранятся на прозрачных адресах, публичные ключи которых уже раскрыты в блокчейне.",
    "link": "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Ошибка в приговоре на 5 лет и смартфон за решеткой: детали расследования в отношении До Квона",
+   "summary": "Основатель Terraform Labs До Квон, по данным Protos, имеет доступ к смартфону и интернету в тюрьме. Из-за ошибки в судебных документах его наказание временно указали как 10 лет вместо назначенных устно 15 лет. После обращения издания суд исправил расхождение. По состоянию на 16 декабря срок Квона составляет 15 лет.",
+   "link": "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/"
   }
  ],
  "day": "2026-12-17",
@@ -277,6 +283,7 @@
   "sec уточнила статус defiкредитования по законам о ценных бумагах",
   "аналитики оценили перспективы биткоина перед халвингом 2028 года",
   "джастин дрейк призвал пользователей tornado cash срочно вывести средства",
-  "zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления nu8"
+  "zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления nu8",
+  "ошибка в приговоре на 5 лет и смартфон за решеткой детали расследования в отношении до квона"
  ]
 }
