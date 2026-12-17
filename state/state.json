@@ -76,7 +76,8 @@
   "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747,
   "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671,
   "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826,
-  "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348
+  "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348,
+  "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/": 1797506338.4430468
  },
  "day_items": [
   {
@@ -156,6 +157,12 @@
    "title": "Ошибка в приговоре на 5 лет и смартфон за решеткой: детали расследования в отношении До Квона",
    "summary": "Основатель Terraform Labs До Квон, по данным Protos, имеет доступ к смартфону и интернету в тюрьме. Из-за ошибки в судебных документах его наказание временно указали как 10 лет вместо назначенных устно 15 лет. После обращения издания суд исправил расхождение. По состоянию на 16 декабря срок Квона составляет 15 лет.",
    "link": "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Derstar — участвуем в тестнете опционной биржи с прицелом на дроп",
+   "summary": "Derstar — децентрализованная опционная биржа на Arbitrum. Здесь можно покупать и продавать европейские колы и путы на BTC и ETH прямо из кошелька. Сделки проходят через ончейн-стакан на Arbitrum Stylus, а опционы выпускаются токенами в кошельке пользователя. В ноябре Arbitrum включил проект в список новых команд экосистемы.",
+   "link": "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/"
   }
  ],
  "day": "2026-12-17",
@@ -284,6 +291,7 @@
   "аналитики оценили перспективы биткоина перед халвингом 2028 года",
   "джастин дрейк призвал пользователей tornado cash срочно вывести средства",
   "zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления nu8",
-  "ошибка в приговоре на 5 лет и смартфон за решеткой детали расследования в отношении до квона"
+  "ошибка в приговоре на 5 лет и смартфон за решеткой детали расследования в отношении до квона",
+  "derstar  участвуем в тестнете опционной биржи с прицелом на дроп"
  ]
 }
