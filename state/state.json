@@ -79,7 +79,8 @@
   "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln": 1797518449.6808414,
   "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/": 1797521071.215992,
   "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594,
-  "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195
+  "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195,
+  "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361
  },
  "day_items": [
   {
@@ -207,6 +208,12 @@
    "title": "ФБР: хакеры получили доступ к закрытым квантовым исследованиям",
    "summary": "Киберпреступники уже добрались до конфиденциальных разработок в области квантовых вычислений. С таким предупреждением на конференции Q2B26 x Chicago Quantum Summit выступил представитель ФБР Тодд Хеммен, пишет New Scientist.",
    "link": "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Ethereum получил лучшую оценку в анализе рисков от S&P",
+   "summary": "Рейтинговое агентство S&P Global Ratings присвоило Ethereum оценку «1» — минимальный уровень риска на шестибалльной шкале. Главными преимуществами блокчейна специалисты назвали децентрализованный набор валидаторов и надежную финальность, а также развитую экосистему для разработки и тестирования. Solana и Arbitrum S&P оценило на «2», Base — на «3».",
+   "link": "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p"
   }
  ],
  "day": "2026-12-17",
@@ -343,6 +350,7 @@
   "суд одобрил продажу платформы characterai за 25 млн",
   "демократы сша представили билль о правах в сфере ии",
   "ceo strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
-  "фбр хакеры получили доступ к закрытым квантовым исследованиям"
+  "фбр хакеры получили доступ к закрытым квантовым исследованиям",
+  "ethereum получил лучшую оценку в анализе рисков от sp"
  ]
 }
