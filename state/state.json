@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437,
   "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov": 1797170982.7380965,
   "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs": 1797175235.0605233,
   "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044,
@@ -77,7 +76,8 @@
   "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826,
   "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348,
   "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/": 1797506338.4430468,
-  "https://incrypted.com/ponad-7-mlrd-vidtoku-z-bitkoyn-etf-i-obval-na-50-u-2026-rotsi-holovni-vysnovky-bloomberg/": 1797509034.9931579
+  "https://incrypted.com/ponad-7-mlrd-vidtoku-z-bitkoyn-etf-i-obval-na-50-u-2026-rotsi-holovni-vysnovky-bloomberg/": 1797509034.9931579,
+  "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak": 1797512417.2472315
  },
  "day_items": [
   {
@@ -169,6 +169,12 @@
    "title": "Более $7 млрд оттока из биткоин-ETF и обвал на 50% в 2026 году: главные выводы Bloomberg",
    "summary": "Биткоин подешевел примерно на 50% с начала года, тогда как большинство традиционных активов показали лучшую динамику. Американские спотовые биткоин-ETF зафиксировали более $7 млрд чистого оттока средств. Аналитики связывают падение с усилением избегания риска, сокращением ликвидности и опасениями относительно безопасности цифровых активов.",
    "link": "https://incrypted.com/ponad-7-mlrd-vidtoku-z-bitkoyn-etf-i-obval-na-50-u-2026-rotsi-holovni-vysnovky-bloomberg/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В ЕС предупредили о росте числа автономных ИИ-атак",
+   "summary": "С октября CERT-EU фиксирует рост числа кибератак на европейские учреждения, в которых ИИ самостоятельно выполняет практически все этапы взлома — от разведки до кражи данных.",
+   "link": "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak"
   }
  ],
  "day": "2026-12-17",
@@ -299,6 +305,7 @@
   "zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления nu8",
   "ошибка в приговоре на 5 лет и смартфон за решеткой детали расследования в отношении до квона",
   "derstar  участвуем в тестнете опционной биржи с прицелом на дроп",
-  "более 7 млрд оттока из биткоинetf и обвал на 50 в 2026 году главные выводы bloomberg"
+  "более 7 млрд оттока из биткоинetf и обвал на 50 в 2026 году главные выводы bloomberg",
+  "в ес предупредили о росте числа автономных ииатак"
  ]
 }
