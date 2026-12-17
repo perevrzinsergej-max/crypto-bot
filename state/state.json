@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/": 1797135145.6618807,
   "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/": 1797150757.212057,
   "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/": 1797156410.0439482,
   "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461,
@@ -71,7 +70,8 @@
   "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797458783.009802,
   "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866": 1797461057.76003,
   "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/": 1797464912.578704,
-  "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration": 1797471570.0231822
+  "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration": 1797471570.0231822,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797482213.0761442
  },
  "day_items": [
   {
@@ -103,6 +103,12 @@
    "title": "Сотрудники SEC говорят, что некоторые виды кредитования DeFi не требуют регистрации",
    "summary": "Общая стоимость протоколов децентрализованного кредитования составляет почти 37 миллиардов долларов, при этом на Aave и Morpho приходится более половины рынка.",
    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
+  },
+  {
+   "source": "The Block",
+   "title": "Держатели BTC сокращают свою квантовую уязвимость, исследования искусственного интеллекта утверждают, что это непрактичный способ взломать криптографию Биткойна и многое другое",
+   "summary": "Согласно сегодняшнему информационному бюллетеню, количество биткойнов, подвергающихся квантовому воздействию, сократилось на 919 000 BTC по данным CryptoQuant; Исследования искусственного интеллекта утверждают, что существует теоретический, но непрактичный способ взлома криптографии Биткойна; и многое другое.",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864"
   }
  ],
  "day": "2026-12-17",
@@ -223,6 +229,7 @@
   "bitcoin mining could make a comeback as ai economics shift schwab strategist",
   "sec clarifies certain lending pools fall outside securities registration requirements",
   "cftc plan for leveraged crypto trading wins coinbase support",
-  "sec staff says certain defi lending activities dont require registration"
+  "sec staff says certain defi lending activities dont require registration",
+  "btc holders are reducing their quantum exposure ai research claims impractical way to break bitcoins cryptography and more"
  ]
 }
