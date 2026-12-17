@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/avstralijskoe-kriptoprilozhenie-zamorozilo-vyvod-sredstv-pod-ugrozoj-dengi-10-tysyach-klientov": 1797170982.7380965,
   "https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs": 1797175235.0605233,
   "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797179584.129044,
   "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508,
@@ -78,7 +77,8 @@
   "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/": 1797506338.4430468,
   "https://incrypted.com/ponad-7-mlrd-vidtoku-z-bitkoyn-etf-i-obval-na-50-u-2026-rotsi-holovni-vysnovky-bloomberg/": 1797509034.9931579,
   "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak": 1797512417.2472315,
-  "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/": 1797515777.2352953
+  "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/": 1797515777.2352953,
+  "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln": 1797518449.6808414
  },
  "day_items": [
   {
@@ -182,6 +182,12 @@
    "title": "ЕС запретил транзакции с криптоплатформами Кыргызстана и KuCoin в рамках 22-го пакета санкций",
    "summary": "ЕС впервые задействовал механизм противодействия обходу криптовалютных санкций в отношении целой страны — Кыргызстана. Под запрет на транзакции попали KuCoin и другие криптовалютные и платежные платформы. Ограничения затронули семь российских компаний, связанных с майнингом. Еврокомиссия получила полномочия формировать публичный перечень подсанкционных криптокошельков.",
    "link": "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Суд одобрил продажу платформы Character․AI за $25 млн",
+   "summary": "16 декабря судья по делам о банкротстве в Делавэре (США) разрешил Character․AI продать приложение и бизнес чат-ботов компании Smirks and Pangs, которую поддерживает венчурный фонд Octave, за $24,7 млн. Он отклонил возражение Blackrand, за которой стоит основатель Tron Джастин Сан.",
+   "link": "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln"
   }
  ],
  "day": "2026-12-17",
@@ -314,6 +320,7 @@
   "derstar  участвуем в тестнете опционной биржи с прицелом на дроп",
   "более 7 млрд оттока из биткоинetf и обвал на 50 в 2026 году главные выводы bloomberg",
   "в ес предупредили о росте числа автономных ииатак",
-  "ес запретил транзакции с криптоплатформами кыргызстана и kucoin в рамках 22го пакета санкций"
+  "ес запретил транзакции с криптоплатформами кыргызстана и kucoin в рамках 22го пакета санкций",
+  "суд одобрил продажу платформы characterai за 25 млн"
  ]
 }
