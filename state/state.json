@@ -74,7 +74,8 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797482213.0761442,
   "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/": 1797485127.791279,
   "https://bits.media/uchenyy-sumel-atakovat-blokcheyn-bitkoina-pri-pomoshchi-chatgpt-bez-kvantovogo-kompyutera/": 1797487765.259222,
-  "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939
+  "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939,
+  "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747
  },
  "day_items": [
   {
@@ -130,6 +131,12 @@
    "title": "SEC уточнила статус DeFi-кредитования по законам о ценных бумагах",
    "summary": "Сотрудники Комиссии по ценным бумагам и биржам США (SEC) представили позицию, согласно которой определенные ончейн-кредитные пулы могут не подпадать под действие федерального законодательства о ценных бумагах.",
    "link": "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Аналитики оценили перспективы биткоина перед халвингом 2028 года",
+   "summary": "Следующий халвинг биткоина ожидается в апреле 2028 года. По оценке Ки Янга Джу, затраты на майнинг могут вырасти с $62 000 до $124 000 за 1 BTC. CryptoQuant отметила, что биткоин торгуется ниже реализованной цены, однако предыдущие циклы показывают, что первое закрытие ниже этого уровня не совпадало с рыночным дном.",
+   "link": "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/"
   }
  ],
  "day": "2026-12-17",
@@ -254,6 +261,7 @@
   "btc holders are reducing their quantum exposure ai research claims impractical way to break bitcoins cryptography and more",
   "zcash nu8 upgrade goes live private payments still face quantum risk",
   "ученый сумел атаковать блокчейн биткоина при помощи chatgpt  без квантового компьютера",
-  "sec уточнила статус defiкредитования по законам о ценных бумагах"
+  "sec уточнила статус defiкредитования по законам о ценных бумагах",
+  "аналитики оценили перспективы биткоина перед халвингом 2028 года"
  ]
 }
