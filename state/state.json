@@ -82,7 +82,8 @@
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": 1797536174.513838,
   "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918,
   "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917,
-  "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/": 1797542943.483135
+  "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/": 1797542943.483135,
+  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824
  },
  "day_items": [
   {
@@ -90,6 +91,12 @@
    "title": "Назван размер биткоин-резервов Tether",
    "summary": "Компания Tether увеличивает свои запасы биткоина, обратили внимание аналитики Arkham. Они назвали размеры резерва первой криптовалюты компании-эмитента стейблкоина USDT и заметили закономерность: новые покупки последний год приходятся на конец каждого квартала.",
    "link": "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Рекордный сбор северокорейских хакеров в 8 миллиардов долларов, IPO ИИ может ударить по криптовалюте: дайджест Ходлера",
+   "summary": "В этом году северокорейские хакеры украли почти 8 миллиардов долларов в криптовалюте. Генеральный директор Bybit говорит, что IPO DeepSeek и Open AI могут отнять инвестиции из криптовалюты в течение следующих шести месяцев.",
+   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest"
   }
  ],
  "day": "2026-12-18",
@@ -233,6 +240,7 @@
   "bitcoin price soars above 46000 as strategy mstr and strive asst jump 10",
   "kucoin обжалует санкции евросоюза",
   "jpmorgan says bitcoin positioning turns extremely bearish amid quantum fears",
-  "назван размер биткоинрезервов tether"
+  "назван размер биткоинрезервов tether",
+  "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest"
  ]
 }
