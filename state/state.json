@@ -83,7 +83,8 @@
   "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918,
   "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917,
   "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/": 1797542943.483135,
-  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824
+  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824,
+  "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797547399.171212
  },
  "day_items": [
   {
@@ -97,6 +98,12 @@
    "title": "Рекордный сбор северокорейских хакеров в 8 миллиардов долларов, IPO ИИ может ударить по криптовалюте: дайджест Ходлера",
    "summary": "В этом году северокорейские хакеры украли почти 8 миллиардов долларов в криптовалюте. Генеральный директор Bybit говорит, что IPO DeepSeek и Open AI могут отнять инвестиции из криптовалюты в течение следующих шести месяцев.",
    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Пересмотр инфляции Solana может сократить вознаграждение за выпуск ставок на 22% в течение трех лет",
+   "summary": "Поскольку активация еще не завершена, предлагаемый график сократит вознаграждение за выпуск для делегаторов и уменьшит размытие для нестейкхолдеров. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/"
   }
  ],
  "day": "2026-12-18",
@@ -241,6 +248,7 @@
   "kucoin обжалует санкции евросоюза",
   "jpmorgan says bitcoin positioning turns extremely bearish amid quantum fears",
   "назван размер биткоинрезервов tether",
-  "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest"
+  "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest",
+  "solanas inflation overhaul could cut staking issuance rewards by 22 over three years"
  ]
 }
