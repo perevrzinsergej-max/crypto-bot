@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115,
   "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/": 1797202625.476542,
   "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797206100.9647698,
   "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308,
@@ -81,7 +80,8 @@
   "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626,
   "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": 1797536174.513838,
-  "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918
+  "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918,
+  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917
  },
  "day_items": [
   {
@@ -239,6 +239,12 @@
    "title": "KuCoin обжалует санкции Евросоюза",
    "summary": "Криптовалютная биржа KuCoin собирается обратиться в Суд Европейского союза, чтобы опротестовать обвинения в помощи российским властям и подсанкционным компаниям обходить ограничения ЕС. Биржа еще в октябре объявила об уходе с российского и белорусского рынков.",
    "link": "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/"
+  },
+  {
+   "source": "The Block",
+   "title": "JPMorgan говорит, что позиционирование биткойнов становится «чрезвычайно медвежьим» на фоне квантовых опасений",
+   "summary": "Некоторые индикаторы позиционирования и потока биткойнов JPMorgan перешли на «крайне медвежью территорию» на фоне опасений по поводу угрозы, которую квантовые вычисления могут представлять для биткойнов.",
+   "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
   }
  ],
  "day": "2026-12-17",
@@ -380,6 +386,7 @@
   "eu threatens court action against poland and romania over unfinished crypto rules",
   "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях",
   "bitcoin price soars above 46000 as strategy mstr and strive asst jump 10",
-  "kucoin обжалует санкции евросоюза"
+  "kucoin обжалует санкции евросоюза",
+  "jpmorgan says bitcoin positioning turns extremely bearish amid quantum fears"
  ]
 }
