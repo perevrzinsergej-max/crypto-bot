@@ -75,7 +75,8 @@
   "https://bits.media/uchenyy-sumel-atakovat-blokcheyn-bitkoina-pri-pomoshchi-chatgpt-bez-kvantovogo-kompyutera/": 1797487765.259222,
   "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939,
   "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747,
-  "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671
+  "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671,
+  "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826
  },
  "day_items": [
   {
@@ -143,6 +144,12 @@
    "title": "Джастин Дрейк призвал пользователей Tornado Cash срочно вывести средства",
    "summary": "Исследователь Ethereum Foundation (EF) Джастин Дрейк призвал пользователей криптомиксера Tornado Cash вывести средства в ближайшие дни.",
    "link": "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления NU8",
+   "summary": "17 декабря 2026 года в основной сети Zcash активировали обновление NU8. Оно предусматривает внедрение постквантовых прозрачных адресов на базе схемы цифровых подписей Bonsai. По данным Kairos Research, около 7,09 млн ZEC на $4,65 млрд хранятся на прозрачных адресах, публичные ключи которых уже раскрыты в блокчейне.",
+   "link": "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/"
   }
  ],
  "day": "2026-12-17",
@@ -269,6 +276,7 @@
   "ученый сумел атаковать блокчейн биткоина при помощи chatgpt  без квантового компьютера",
   "sec уточнила статус defiкредитования по законам о ценных бумагах",
   "аналитики оценили перспективы биткоина перед халвингом 2028 года",
-  "джастин дрейк призвал пользователей tornado cash срочно вывести средства"
+  "джастин дрейк призвал пользователей tornado cash срочно вывести средства",
+  "zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления nu8"
  ]
 }
