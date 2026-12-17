@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064,
   "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078,
   "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115,
   "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/": 1797202625.476542,
@@ -80,7 +79,8 @@
   "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594,
   "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195,
   "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361,
-  "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626
+  "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626,
+  "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395
  },
  "day_items": [
   {
@@ -220,6 +220,12 @@
    "title": "ЕС грозит Польше и Румынии судебным иском из-за незавершенного регулирования криптовалют",
    "summary": "ЕС дал обоим правительствам два месяца на ответ. Для клиентов всё начинается с компании, которая хранит их биткоины. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Мужчина потерял $0,5 млн пенсионных накоплений на криптоинвестициях",
+   "summary": "Житель штата Огайо потерял более $0,5 млн пенсионных сбережений из-за криптомошенничества. Минюст США добивается конфискации связанных с преступлением стейблкоином USDC.",
+   "link": "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/"
   }
  ],
  "day": "2026-12-17",
@@ -358,6 +364,7 @@
   "ceo strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
   "фбр хакеры получили доступ к закрытым квантовым исследованиям",
   "ethereum получил лучшую оценку в анализе рисков от sp",
-  "eu threatens court action against poland and romania over unfinished crypto rules"
+  "eu threatens court action against poland and romania over unfinished crypto rules",
+  "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях"
  ]
 }
