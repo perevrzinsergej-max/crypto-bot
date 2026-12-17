@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/": 1797150757.212057,
   "https://incrypted.com/grayscale-nazvala-klyuchevye-trendy-y-perspektyvnye-kryptoproekty-2027-hoda/": 1797156410.0439482,
   "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne": 1797161547.5661461,
   "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode": 1797165859.2706437,
@@ -75,7 +74,8 @@
   "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/": 1797485127.791279,
   "https://bits.media/uchenyy-sumel-atakovat-blokcheyn-bitkoina-pri-pomoshchi-chatgpt-bez-kvantovogo-kompyutera/": 1797487765.259222,
   "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939,
-  "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747
+  "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747,
+  "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671
  },
  "day_items": [
   {
@@ -137,6 +137,12 @@
    "title": "Аналитики оценили перспективы биткоина перед халвингом 2028 года",
    "summary": "Следующий халвинг биткоина ожидается в апреле 2028 года. По оценке Ки Янга Джу, затраты на майнинг могут вырасти с $62 000 до $124 000 за 1 BTC. CryptoQuant отметила, что биткоин торгуется ниже реализованной цены, однако предыдущие циклы показывают, что первое закрытие ниже этого уровня не совпадало с рыночным дном.",
    "link": "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Джастин Дрейк призвал пользователей Tornado Cash срочно вывести средства",
+   "summary": "Исследователь Ethereum Foundation (EF) Джастин Дрейк призвал пользователей криптомиксера Tornado Cash вывести средства в ближайшие дни.",
+   "link": "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva"
   }
  ],
  "day": "2026-12-17",
@@ -262,6 +268,7 @@
   "zcash nu8 upgrade goes live private payments still face quantum risk",
   "ученый сумел атаковать блокчейн биткоина при помощи chatgpt  без квантового компьютера",
   "sec уточнила статус defiкредитования по законам о ценных бумагах",
-  "аналитики оценили перспективы биткоина перед халвингом 2028 года"
+  "аналитики оценили перспективы биткоина перед халвингом 2028 года",
+  "джастин дрейк призвал пользователей tornado cash срочно вывести средства"
  ]
 }
