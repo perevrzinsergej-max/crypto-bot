@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797183676.6968508,
   "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797187096.52064,
   "https://bits.media/mayneru-razrushili-fermu-i-obvinili-v-khranenii-boepripasov/": 1797191902.881078,
   "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": 1797195220.7274115,
@@ -80,7 +79,8 @@
   "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/": 1797521071.215992,
   "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594,
   "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195,
-  "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361
+  "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361,
+  "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626
  },
  "day_items": [
   {
@@ -214,6 +214,12 @@
    "title": "Ethereum получил лучшую оценку в анализе рисков от S&P",
    "summary": "Рейтинговое агентство S&P Global Ratings присвоило Ethereum оценку «1» — минимальный уровень риска на шестибалльной шкале. Главными преимуществами блокчейна специалисты назвали децентрализованный набор валидаторов и надежную финальность, а также развитую экосистему для разработки и тестирования. Solana и Arbitrum S&P оценило на «2», Base — на «3».",
    "link": "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "ЕС грозит Польше и Румынии судебным иском из-за незавершенного регулирования криптовалют",
+   "summary": "ЕС дал обоим правительствам два месяца на ответ. Для клиентов всё начинается с компании, которая хранит их биткоины. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/"
   }
  ],
  "day": "2026-12-17",
@@ -351,6 +357,7 @@
   "демократы сша представили билль о правах в сфере ии",
   "ceo strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
   "фбр хакеры получили доступ к закрытым квантовым исследованиям",
-  "ethereum получил лучшую оценку в анализе рисков от sp"
+  "ethereum получил лучшую оценку в анализе рисков от sp",
+  "eu threatens court action against poland and romania over unfinished crypto rules"
  ]
 }
