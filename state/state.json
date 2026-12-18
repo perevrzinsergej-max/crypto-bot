@@ -96,7 +96,8 @@
   "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi": 1797602362.4281359,
   "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln": 1797605071.0360634,
   "https://incrypted.com/v-river-otsynyly-rysk-dlya-182-mln-btc-dazhe-posle-perekhoda-na-postkvantovuyu-kryptohrafyyu/": 1797607490.7588043,
-  "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/": 1797609812.757711
+  "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/": 1797609812.757711,
+  "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793
  },
  "day_items": [
   {
@@ -248,6 +249,12 @@
    "title": "Bitget получила полную лицензию VARA в Дубае и создаст региональный инновационный хаб",
    "summary": "Дубайская структура Bitget получила лицензию VASP от VARA, которая охватывает все согласованные виды деятельности. Компания планирует превратить Дубай в инновационный центр для региона MENA и нанять на старте до 30 сотрудников.",
    "link": "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В JPMorgan зафиксировали крайне медвежье позиционирование по биткоину",
+   "summary": "На фоне опасений из-за квантовой угрозы ряд индикаторов позиционирования и потоков капитала на рынке первой криптовалюты опустился в зону «крайне медвежьих» значений. Об этом со ссылкой на отчет аналитиков JPMorgan пишет The Block.",
+   "link": "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu"
   }
  ],
  "day": "2026-12-18",
@@ -415,6 +422,7 @@
   "глава coinbase определил агентные финансы как главное направление биржи",
   "четыре спавших более 10 лет адреса переместили биткоины на 92 млн",
   "в river оцинили риск для 182 млн btc даже после перехода на постквантовую криптографию",
-  "bitget получила полную лицензию vara в дубае и создаст региональный инновационный хаб"
+  "bitget получила полную лицензию vara в дубае и создаст региональный инновационный хаб",
+  "в jpmorgan зафиксировали крайне медвежье позиционирование по биткоину"
  ]
 }
