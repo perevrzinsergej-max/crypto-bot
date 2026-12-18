@@ -97,7 +97,8 @@
   "https://incrypted.com/v-river-otsynyly-rysk-dlya-182-mln-btc-dazhe-posle-perekhoda-na-postkvantovuyu-kryptohrafyyu/": 1797607490.7588043,
   "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/": 1797609812.757711,
   "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793,
-  "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892
+  "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892,
+  "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962
  },
  "day_items": [
   {
@@ -261,6 +262,12 @@
    "title": "Coinbase отказывается от поставщика услуг проверки личности после утечки данных клиента",
    "summary": "Coinbase заявляет, что средства клиентов остаются в безопасности, но прекратила делиться информацией с компанией по проверке личности после того, как нарушение безопасности затронуло нераскрытое количество клиентов криптобиржи.",
    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Трейдеры продают биткойн-ETF BlackRock на рекордных уровнях, поскольку его активы сократились на 30 миллиардов долларов.",
+   "summary": "Трейдеры держали короткие позиции на 51,3 миллиона акций IBIT при соглашении 30 ноября, прежде чем к 17 декабря биткойн упал примерно еще на четверть. Прочтите полную историю на CryptoSlate. Узнайте, какие крипто-истории имеют значение и что смотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/"
   }
  ],
  "day": "2026-12-18",
@@ -430,6 +437,7 @@
   "в river оцинили риск для 182 млн btc даже после перехода на постквантовую криптографию",
   "bitget получила полную лицензию vara в дубае и создаст региональный инновационный хаб",
   "в jpmorgan зафиксировали крайне медвежье позиционирование по биткоину",
-  "coinbase drops identity verification provider after customer data breach"
+  "coinbase drops identity verification provider after customer data breach",
+  "traders are shorting blackrocks bitcoin etf at record levels as its assets shrink by 30 billion"
  ]
 }
