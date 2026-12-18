@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/glava-bitgo-predupredil-o-riskah-postkvantovyh-podpisej-dlya-bitkoina": 1797231834.0854318,
   "https://incrypted.com/tramp-podpysal-memorandum-ob-yspolzovanyy-yy-dlya-zashchyty-federalnykh-setey-y-rasshyrenyya-obmena-dannymy-o-kyberatakakh/": 1797241530.3844938,
   "https://forklog.com/news/ai/smi-vracham-nachali-platit-za-obuchenie-sobstvennyh-ii-klonov": 1797248844.6977036,
   "https://forklog.com/news/ssha-ogranichat-eksport-tehnologij-dlya-sozdaniya-kvantovyh-kompyuterov": 1797255645.4336953,
@@ -89,7 +88,8 @@
   "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/": 1797566325.1108859,
   "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": 1797569077.6716168,
   "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/": 1797571590.2770824,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797574078.7191236
+  "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797574078.7191236,
+  "https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000": 1797577809.697766
  },
  "day_items": [
   {
@@ -169,6 +169,12 @@
    "title": "JPMorgan говорит, что квантовые страхи делают биткойн-трейдеров «чрезвычайно медвежьими», Джастин Дрейк предупреждает о более серьезной криптографической атаке и многом другом",
    "summary": "В сегодняшнем информационном бюллетене JPMorgan сообщает, что позиционирование биткойнов становится «чрезвычайно медвежьим» на фоне квантовых опасений; Джастин Дрейк из Ethereum предупреждает о более разрушительной криптографической атаке; и многое другое.",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Аналитик допустил затяжную консолидацию биткоина у $40 000",
+   "summary": "Несмотря на появление исторических признаков формирования рыночного дна, биткоин может провести несколько недель или даже месяцев вблизи $40 000. Такое мнение высказал теханалитик Али Мартинес.",
+   "link": "https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000"
   }
  ],
  "day": "2026-12-18",
@@ -324,6 +330,7 @@
   "ethereums january upgrade could leave steth balances temporarily out of sync with staking rewards",
   "bitcoin developers publish revised waystone quantum upgrade proposal following community pushback",
   "what happens to bitcoin if strategy dumps all its btc 3 ais weigh in",
-  "jpmorgan says quantum fears turn bitcoin traders extremely bearish justin drake warns of a more serious cryptographic attack and more"
+  "jpmorgan says quantum fears turn bitcoin traders extremely bearish justin drake warns of a more serious cryptographic attack and more",
+  "аналитик допустил затяжную консолидацию биткоина у 40 000"
  ]
 }
