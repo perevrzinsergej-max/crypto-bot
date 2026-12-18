@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/tramp-podpysal-memorandum-ob-yspolzovanyy-yy-dlya-zashchyty-federalnykh-setey-y-rasshyrenyya-obmena-dannymy-o-kyberatakakh/": 1797241530.3844938,
   "https://forklog.com/news/ai/smi-vracham-nachali-platit-za-obuchenie-sobstvennyh-ii-klonov": 1797248844.6977036,
   "https://forklog.com/news/ssha-ogranichat-eksport-tehnologij-dlya-sozdaniya-kvantovyh-kompyuterov": 1797255645.4336953,
   "https://forklog.com/arhitektura-cat-qubits-sokratila-potrebnost-v-resursah-dlya-kvantovyh-vychislenij-v-39-raz": 1797262666.6061568,
@@ -91,7 +90,8 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797574078.7191236,
   "https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000": 1797577809.697766,
   "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma": 1797581668.3757985,
-  "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794
+  "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794,
+  "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/": 1797587727.730702
  },
  "day_items": [
   {
@@ -189,6 +189,12 @@
    "title": "Block Джека Дорси признала нарушения AML-правил в Cash App",
    "summary": "Компания Block Джека Дорси признала ответственность за неэффективную AML-программу в Cash App и подписала с Минюстом США соглашение об отсрочке уголовного преследования. Об этом говорится в пресс-релизе ведомства.",
    "link": "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Ethereum вырос до $1500 на фоне оптимизма инвесторов по поводу квантовой безопасности — Santiment",
+   "summary": "Ethereum поднялся до $1500. Соотношение позитивных и негативных комментариев об Ethereum достигло 3,04 — самого высокого уровня с июля. По данным Glassnode, около 42 млн ETH хранятся на адресах с публично раскрытыми ключами. Из этого количества 13 млн ETH находятся на биржах. Ethereum вырос до $1500 на фоне усиления оптимизма участников рынка в отношении актива.",
+   "link": "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/"
   }
  ],
  "day": "2026-12-18",
@@ -347,6 +353,7 @@
   "jpmorgan says quantum fears turn bitcoin traders extremely bearish justin drake warns of a more serious cryptographic attack and more",
   "аналитик допустил затяжную консолидацию биткоина у 40 000",
   "mercado bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
-  "block джека дорси признала нарушения amlправил в cash app"
+  "block джека дорси признала нарушения amlправил в cash app",
+  "ethereum вырос до 1500 на фоне оптимизма инвесторов по поводу квантовой безопасности  santiment"
  ]
 }
