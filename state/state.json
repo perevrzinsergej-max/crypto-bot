@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/tether-zamorozila-3-7-mlrd/": 1797283353.7370887,
   "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165,
   "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903,
   "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/": 1797297363.811716,
@@ -98,191 +97,18 @@
   "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892,
   "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962,
   "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205,
-  "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942
+  "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942,
+  "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954
  },
  "day_items": [
   {
    "source": "Bits.media",
-   "title": "Назван размер биткоин-резервов Tether",
-   "summary": "Компания Tether увеличивает свои запасы биткоина, обратили внимание аналитики Arkham. Они назвали размеры резерва первой криптовалюты компании-эмитента стейблкоина USDT и заметили закономерность: новые покупки последний год приходятся на конец каждого квартала.",
-   "link": "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Рекордный сбор северокорейских хакеров в 8 миллиардов долларов, IPO ИИ может ударить по криптовалюте: дайджест Ходлера",
-   "summary": "В этом году северокорейские хакеры украли почти 8 миллиардов долларов в криптовалюте. Генеральный директор Bybit говорит, что IPO DeepSeek и Open AI могут отнять инвестиции из криптовалюты в течение следующих шести месяцев.",
-   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Пересмотр инфляции Solana может сократить вознаграждение за выпуск ставок на 22% в течение трех лет",
-   "summary": "Поскольку активация еще не завершена, предлагаемый график сократит вознаграждение за выпуск для делегаторов и уменьшит размытие для нестейкхолдеров. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Данные о клиентах Ledger снова раскрыты, на этот раз через обзоры производителей биткойн-кошельков",
-   "summary": "В Ledger говорят, что взлом поставщика обзоров продуктов мог раскрыть, какие аппаратные кошельки клиенты купили и когда, что дало мошенникам убедительный способ выдать себя за сотрудников службы поддержки компании.",
-   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Блок Джека Дорси выплатит почти 1 миллиард долларов за неудачи в отмывании денег в приложении Cash",
-   "summary": "Прокуроры утверждают, что производитель приложения Cash App умышленно уничтожил меры по борьбе с отмыванием денег, позволяя мошенничеству, доходам от торговли людьми и незаконным потокам биткойнов проходить через приложение в течение многих лет.",
-   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Новый продукт Uphold по доходности XRP может заставить пользователей ждать несколько дней, чтобы вернуть свои токены",
-   "summary": "Ожидание может зависеть от того, насколько быстро хранилище освободит активы и насколько быстро система Flare превратит FXRP обратно в собственный XRP. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Zcash активирует квантовую защиту своего публичного пула стоимостью 8 миллиардов долларов",
-   "summary": "ZEC вырос примерно на 11% за 24 часа, и для использования защиты владельцам необходим совместимый кошелек и новый адрес. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Coinbase присоединяется к OKX, предлагая розничные бессрочные фьючерсы в Австралии",
-   "summary": "Запуск усиливает конкуренцию среди криптовалютных бирж, стремящихся стать «всеми биржами» в Австралии и во всем мире.",
-   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
-  },
-  {
-   "source": "The Block",
-   "title": "«Больше не просто криптовалютная компания»: генеральный директор Coinbase Брайан Армстронг объявляет агентское финансирование новым направлением стратегии",
-   "summary": "Coinbase уже представила встроенные в приложение AI-агенты и функцию, позволяющую пользователям подключать своих агентов к торговому приложению.",
-   "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Январское обновление Ethereum может привести к временной рассинхронизации балансов stETH с вознаграждениями за стейкинг",
-   "summary": "Ethereum подтвердил дату 26 января для Glamsterdam, предоставив Lido ограниченное время, чтобы успеть обновить баланс stETH и курсы конвертации wstETH в срок. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях из мира криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/"
-  },
-  {
-   "source": "The Block",
-   "title": "Разработчики биткойнов публикуют пересмотренное предложение по квантовому обновлению Waystone после сопротивления сообщества",
-   "summary": "Разработчики Биткойна выпустили пересмотренное предложение Waystone, удалив функцию Tripwire и ожидаемое ее отключение.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Что произойдет с биткойнами, если Strategy сбросит все свои BTC? 3 ИИ взвешиваются",
-   "summary": "«Как только панические распродажи прекратятся, Биткойн все равно останется Биткойном», — сказал Perplexity.",
-   "link": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/"
-  },
-  {
-   "source": "The Block",
-   "title": "JPMorgan говорит, что квантовые страхи делают биткойн-трейдеров «чрезвычайно медвежьими», Джастин Дрейк предупреждает о более серьезной криптографической атаке и многом другом",
-   "summary": "В сегодняшнем информационном бюллетене JPMorgan сообщает, что позиционирование биткойнов становится «чрезвычайно медвежьим» на фоне квантовых опасений; Джастин Дрейк из Ethereum предупреждает о более разрушительной криптографической атаке; и многое другое.",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Аналитик допустил затяжную консолидацию биткоина у $40 000",
-   "summary": "Несмотря на появление исторических признаков формирования рыночного дна, биткоин может провести несколько недель или даже месяцев вблизи $40 000. Такое мнение высказал теханалитик Али Мартинес.",
-   "link": "https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Mercado Bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
-   "summary": "17 декабря бразильская биржа Mercado Bitcoin возобновила вывод криптовалют на внешние кошельки, приостановленный после атаки 2 ноября. Пока операции доступны для 188 из 220 поддерживаемых активов. Платформа оценила ущерб от взлома в $36,3 млн и пообещала полностью возместить потери пользователей. По данным Chainalysis, хакеры похитили около $49 млн.",
-   "link": "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Block Джека Дорси признала нарушения AML-правил в Cash App",
-   "summary": "Компания Block Джека Дорси признала ответственность за неэффективную AML-программу в Cash App и подписала с Минюстом США соглашение об отсрочке уголовного преследования. Об этом говорится в пресс-релизе ведомства.",
-   "link": "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Ethereum вырос до $1500 на фоне оптимизма инвесторов по поводу квантовой безопасности — Santiment",
-   "summary": "Ethereum поднялся до $1500. Соотношение позитивных и негативных комментариев об Ethereum достигло 3,04 — самого высокого уровня с июля. По данным Glassnode, около 42 млн ETH хранятся на адресах с публично раскрытыми ключами. Из этого количества 13 млн ETH находятся на биржах. Ethereum вырос до $1500 на фоне усиления оптимизма участников рынка в отношении актива.",
-   "link": "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "В ZODL объяснили, как обновление Ironwood заложило основу для перехода Zcash на постквантовую криптографию",
-   "summary": "В ZODL представили результаты разработки протокола Zcash за III квартал накануне голосования по ретроактивным грантам. Заявка охватывает 492 интегрированных запроса на внесение изменений в код в 22 репозиториях. Команда раскрыла подробности разработки конфиденциального пула Ironwood и механизма восстановления доступа к средствам в случае квантовой угрозы.",
-   "link": "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Крупнейший корпоративный держатель SOL отчитался об убытке в $548 млн",
-   "summary": "По предварительным данным за 2026 финансовый год, крупнейший корпоративный держатель SOL — компания Forward Industries — сообщила о чистом убытке в размере $548 млн. При этом четвертый квартал компания завершила с прибылью в $389,7 млн. С 9 ноября по 11 декабря резервы фирмы сократились на 2,9%, до 8,48 млн SOL (около 1,4% от рыночного предложения криптовалюты).",
-   "link": "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln"
-  },
-  {
-   "source": "ForkLog",
-   "title": "WSJ: ошибки в распознавании лиц через ИИ привели к аресту 16 невиновных жителей США",
-   "summary": "Не менее 16 жителей Соединенных Штатов в последние годы оказались под арестом из-за ошибок ИИ-систем распознавания лиц. Об этом пишет The Wall Street Journal (WSJ) со ссылкой на организации, которые занимаются вопросами уголовного правосудия.",
-   "link": "https://forklog.com/news/ai/wsj-oshibki-v-raspoznavanii-lits-cherez-ii-priveli-k-arestu-16-nevinovnyh-zhitelej-ssha"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Mistral AI выпустила две модели пятого поколения с участием Nvidia",
-   "summary": "17 декабря французская компания Mistral AI представила превью моделей Mistral 5 Nano и Mistral 5 Flash с открытыми весами. Их предобучение Mistral провела вместе с командой Nvidia Nemotron на платформе DSX AI Factory, а дообучение — самостоятельно.",
-   "link": "https://forklog.com/mistral-ai-vypustila-dve-modeli-pyatogo-pokoleniya-s-uchastiem-nvidia"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Глава Coinbase определил агентные финансы как главное направление биржи",
-   "summary": "17 декабря глава Coinbase Брайан Армстронг представил новую стратегию биржи. По его словам, площадка намерена стать надежным финансовым счетом в агентной экономике. С июня пользователи могут подключать к аккаунту собственных ИИ-агентов, а в приложении работает встроенный агент. В будущем Coinbase позволит цифровым ассистентам открывать собственные аккаунты.",
-   "link": "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Четыре «спавших» более 10 лет адреса переместили биткоины на $92 млн",
-   "summary": "Четыре биткоин-адреса, бездействовавшие почти десять лет, за восемь часов перевели в общей сложности 2037,79 BTC (~$91,8 млн). На это обратил внимание сервис Whale Alert.",
-   "link": "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln"
-  },
-  {
-   "source": "Incrypted",
-   "title": "В River оцинили риск для 1,82 млн BTC даже после перехода на постквантовую криптографию",
-   "summary": "По оценке River, около 1,82 млн BTC могут остаться уязвимыми даже после перехода биткоина на постквантовую криптографию. Из них около 850 000 BTC считаются утраченными, а еще 970 000 BTC связывают с Сатоши Накамото. В целом около 6,36 млн BTC находятся на адресах с раскрытыми публичными ключами.",
-   "link": "https://incrypted.com/v-river-otsynyly-rysk-dlya-182-mln-btc-dazhe-posle-perekhoda-na-postkvantovuyu-kryptohrafyyu/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Bitget получила полную лицензию VARA в Дубае и создаст региональный инновационный хаб",
-   "summary": "Дубайская структура Bitget получила лицензию VASP от VARA, которая охватывает все согласованные виды деятельности. Компания планирует превратить Дубай в инновационный центр для региона MENA и нанять на старте до 30 сотрудников.",
-   "link": "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В JPMorgan зафиксировали крайне медвежье позиционирование по биткоину",
-   "summary": "На фоне опасений из-за квантовой угрозы ряд индикаторов позиционирования и потоков капитала на рынке первой криптовалюты опустился в зону «крайне медвежьих» значений. Об этом со ссылкой на отчет аналитиков JPMorgan пишет The Block.",
-   "link": "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Coinbase отказывается от поставщика услуг проверки личности после утечки данных клиента",
-   "summary": "Coinbase заявляет, что средства клиентов остаются в безопасности, но прекратила делиться информацией с компанией по проверке личности после того, как нарушение безопасности затронуло нераскрытое количество клиентов криптобиржи.",
-   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Трейдеры продают биткойн-ETF BlackRock на рекордных уровнях, поскольку его активы сократились на 30 миллиардов долларов.",
-   "summary": "Трейдеры держали короткие позиции на 51,3 миллиона акций IBIT при соглашении 30 ноября, прежде чем к 17 декабря биткойн упал примерно еще на четверть. Прочтите полную историю на CryptoSlate. Узнайте, какие крипто-истории имеют значение и что смотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "У криптобиржи Coinbase украли данные клиентов",
-   "summary": "Крупнейшая криптобиржа США Coinbase сообщила об утечке персональных данных клиентов. Торговая площадка дала понять, что в инциденте виноват партнер — сервис Au10tix, через который происходит идентификация личности пользователей (KYC).",
-   "link": "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Беспилотные автомобили Waymo на 84% реже попадают в аварии с травмами, чем водители-люди.",
-   "summary": "Новые сравнения компании-роботакси выходят за рамки ее устоявшихся рынков, а несколько нерешенных случаев могут удвоить общий показатель серьезных аварий. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/"
+   "title": "Евросоюз собирается подавать в суд на Польшу и Румынию за неправильное крипторегулирование",
+   "summary": "Европейская комиссия дала Польше и Румынии два месяца на то, чтобы «завершить перенос криптовалютного законодательства ЕС в национальное право». В противном случае главный исполнительный орган ЕС обещает подать на два государства в Суд Европейского союза.",
+   "link": "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/"
   }
  ],
- "day": "2026-12-18",
+ "day": "2026-12-19",
  "last_digest": "2026-12-18",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -452,6 +278,7 @@
   "coinbase drops identity verification provider after customer data breach",
   "traders are shorting blackrocks bitcoin etf at record levels as its assets shrink by 30 billion",
   "у криптобиржи coinbase украли данные клиентов",
-  "waymos driverless cars record 84 fewer injurycrash involvements than human drivers"
+  "waymos driverless cars record 84 fewer injurycrash involvements than human drivers",
+  "евросоюз собирается подавать в суд на польшу и румынию за неправильное крипторегулирование"
  ]
 }
