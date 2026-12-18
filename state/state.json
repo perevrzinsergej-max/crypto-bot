@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/": 1797279088.2348454,
   "https://bits.media/tether-zamorozila-3-7-mlrd/": 1797283353.7370887,
   "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165,
   "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903,
@@ -98,7 +97,8 @@
   "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793,
   "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892,
   "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962,
-  "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205
+  "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205,
+  "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942
  },
  "day_items": [
   {
@@ -274,6 +274,12 @@
    "title": "У криптобиржи Coinbase украли данные клиентов",
    "summary": "Крупнейшая криптобиржа США Coinbase сообщила об утечке персональных данных клиентов. Торговая площадка дала понять, что в инциденте виноват партнер — сервис Au10tix, через который происходит идентификация личности пользователей (KYC).",
    "link": "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Беспилотные автомобили Waymo на 84% реже попадают в аварии с травмами, чем водители-люди.",
+   "summary": "Новые сравнения компании-роботакси выходят за рамки ее устоявшихся рынков, а несколько нерешенных случаев могут удвоить общий показатель серьезных аварий. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/"
   }
  ],
  "day": "2026-12-18",
@@ -445,6 +451,7 @@
   "в jpmorgan зафиксировали крайне медвежье позиционирование по биткоину",
   "coinbase drops identity verification provider after customer data breach",
   "traders are shorting blackrocks bitcoin etf at record levels as its assets shrink by 30 billion",
-  "у криптобиржи coinbase украли данные клиентов"
+  "у криптобиржи coinbase украли данные клиентов",
+  "waymos driverless cars record 84 fewer injurycrash involvements than human drivers"
  ]
 }
