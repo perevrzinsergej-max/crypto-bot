@@ -99,7 +99,8 @@
   "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205,
   "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942,
   "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954,
-  "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226
+  "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226,
+  "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/": 1797633192.0630016
  },
  "day_items": [
   {
@@ -113,6 +114,12 @@
    "title": "Крипто-кражи превысили рекордные 10 миллиардов долларов в 2026 году, причем большая часть из них стоит за Северной Кореей",
    "summary": "Chainaанализ сообщает, что в этом году было украдено более 10 миллиардов долларов, что вдвое больше, чем в 2025 году, причем около 86% этой суммы принадлежит Северной Корее, а злоумышленники все чаще охотятся за самыми богатыми кошельками.",
    "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "По оценкам Block, предполагаемое мошенничество с безработицей составило 15,4% его прибыли в биткойнах за один квартал.",
+   "summary": "Сотрудник Cash App подсчитал, что подозрительные выплаты по безработице, конвертированные в биткойны для вывода, составили 15,4% прибыли Block в биткойнах во втором квартале 2020 года. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/"
   }
  ],
  "day": "2026-12-19",
@@ -287,6 +294,7 @@
   "у криптобиржи coinbase украли данные клиентов",
   "waymos driverless cars record 84 fewer injurycrash involvements than human drivers",
   "евросоюз собирается подавать в суд на польшу и румынию за неправильное крипторегулирование",
-  "crypto thefts topped a record 10 billion in 2026with north korea behind most of it"
+  "crypto thefts topped a record 10 billion in 2026with north korea behind most of it",
+  "block estimated suspected unemployment fraud accounted for 154 of its bitcoin profits in one quarter"
  ]
 }
