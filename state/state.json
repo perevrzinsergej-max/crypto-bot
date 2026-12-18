@@ -85,7 +85,8 @@
   "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474,
   "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453,
   "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": 1797552997.2656853,
-  "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": 1797557516.4469876
+  "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": 1797557516.4469876,
+  "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797560671.3707862
  },
  "day_items": [
   {
@@ -129,6 +130,12 @@
    "title": "Zcash активирует квантовую защиту своего публичного пула стоимостью 8 миллиардов долларов",
    "summary": "ZEC вырос примерно на 11% за 24 часа, и для использования защиты владельцам необходим совместимый кошелек и новый адрес. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Coinbase присоединяется к OKX, предлагая розничные бессрочные фьючерсы в Австралии",
+   "summary": "Запуск усиливает конкуренцию среди криптовалютных бирж, стремящихся стать «всеми биржами» в Австралии и во всем мире.",
+   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia"
   }
  ],
  "day": "2026-12-18",
@@ -278,6 +285,7 @@
   "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor",
   "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures",
   "upholds new xrp yield product could leave users waiting days to recover their tokens",
-  "zcash activates an optin quantum defense for its 8 billion public pool"
+  "zcash activates an optin quantum defense for its 8 billion public pool",
+  "coinbase joins okx in offering retail perpetual futures in australia"
  ]
 }
