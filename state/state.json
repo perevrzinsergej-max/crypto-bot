@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797206100.9647698,
   "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308,
   "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797217798.3770669,
   "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797224310.561163,
@@ -85,7 +84,8 @@
   "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824,
   "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797547399.171212,
   "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474,
-  "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453
+  "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453,
+  "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": 1797552997.2656853
  },
  "day_items": [
   {
@@ -117,6 +117,12 @@
    "title": "Блок Джека Дорси выплатит почти 1 миллиард долларов за неудачи в отмывании денег в приложении Cash",
    "summary": "Прокуроры утверждают, что производитель приложения Cash App умышленно уничтожил меры по борьбе с отмыванием денег, позволяя мошенничеству, доходам от торговли людьми и незаконным потокам биткойнов проходить через приложение в течение многих лет.",
    "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Новый продукт Uphold по доходности XRP может заставить пользователей ждать несколько дней, чтобы вернуть свои токены",
+   "summary": "Ожидание может зависеть от того, насколько быстро хранилище освободит активы и насколько быстро система Flare превратит FXRP обратно в собственный XRP. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/"
   }
  ],
  "day": "2026-12-18",
@@ -264,6 +270,7 @@
   "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest",
   "solanas inflation overhaul could cut staking issuance rewards by 22 over three years",
   "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor",
-  "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures"
+  "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures",
+  "upholds new xrp yield product could leave users waiting days to recover their tokens"
  ]
 }
