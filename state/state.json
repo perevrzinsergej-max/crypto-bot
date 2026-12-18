@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/smi-vracham-nachali-platit-za-obuchenie-sobstvennyh-ii-klonov": 1797248844.6977036,
   "https://forklog.com/news/ssha-ogranichat-eksport-tehnologij-dlya-sozdaniya-kvantovyh-kompyuterov": 1797255645.4336953,
   "https://forklog.com/arhitektura-cat-qubits-sokratila-potrebnost-v-resursah-dlya-kvantovyh-vychislenij-v-39-raz": 1797262666.6061568,
   "https://bits.media/kyrgyzstanskie-banki-srochno-zakryvayut-scheta-kriptokompaniyam/": 1797268637.329901,
@@ -93,7 +92,8 @@
   "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794,
   "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/": 1797587727.730702,
   "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/": 1797590141.7994735,
-  "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln": 1797592729.7192981
+  "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln": 1797592729.7192981,
+  "https://forklog.com/news/ai/wsj-oshibki-v-raspoznavanii-lits-cherez-ii-priveli-k-arestu-16-nevinovnyh-zhitelej-ssha": 1797595451.2079818
  },
  "day_items": [
   {
@@ -209,6 +209,12 @@
    "title": "Крупнейший корпоративный держатель SOL отчитался об убытке в $548 млн",
    "summary": "По предварительным данным за 2026 финансовый год, крупнейший корпоративный держатель SOL — компания Forward Industries — сообщила о чистом убытке в размере $548 млн. При этом четвертый квартал компания завершила с прибылью в $389,7 млн. С 9 ноября по 11 декабря резервы фирмы сократились на 2,9%, до 8,48 млн SOL (около 1,4% от рыночного предложения криптовалюты).",
    "link": "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln"
+  },
+  {
+   "source": "ForkLog",
+   "title": "WSJ: ошибки в распознавании лиц через ИИ привели к аресту 16 невиновных жителей США",
+   "summary": "Не менее 16 жителей Соединенных Штатов в последние годы оказались под арестом из-за ошибок ИИ-систем распознавания лиц. Об этом пишет The Wall Street Journal (WSJ) со ссылкой на организации, которые занимаются вопросами уголовного правосудия.",
+   "link": "https://forklog.com/news/ai/wsj-oshibki-v-raspoznavanii-lits-cherez-ii-priveli-k-arestu-16-nevinovnyh-zhitelej-ssha"
   }
  ],
  "day": "2026-12-18",
@@ -370,6 +376,7 @@
   "block джека дорси признала нарушения amlправил в cash app",
   "ethereum вырос до 1500 на фоне оптимизма инвесторов по поводу квантовой безопасности  santiment",
   "в zodl объяснили как обновление ironwood заложило основу для перехода zcash на постквантовую криптографию",
-  "крупнейший корпоративный держатель sol отчитался об убытке в 548 млн"
+  "крупнейший корпоративный держатель sol отчитался об убытке в 548 млн",
+  "wsj ошибки в распознавании лиц через ии привели к аресту 16 невиновных жителей сша"
  ]
 }
