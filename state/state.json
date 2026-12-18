@@ -95,7 +95,8 @@
   "https://forklog.com/news/ai/wsj-oshibki-v-raspoznavanii-lits-cherez-ii-priveli-k-arestu-16-nevinovnyh-zhitelej-ssha": 1797595451.2079818,
   "https://forklog.com/mistral-ai-vypustila-dve-modeli-pyatogo-pokoleniya-s-uchastiem-nvidia": 1797598937.3817668,
   "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi": 1797602362.4281359,
-  "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln": 1797605071.0360634
+  "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln": 1797605071.0360634,
+  "https://incrypted.com/v-river-otsynyly-rysk-dlya-182-mln-btc-dazhe-posle-perekhoda-na-postkvantovuyu-kryptohrafyyu/": 1797607490.7588043
  },
  "day_items": [
   {
@@ -235,6 +236,12 @@
    "title": "Четыре «спавших» более 10 лет адреса переместили биткоины на $92 млн",
    "summary": "Четыре биткоин-адреса, бездействовавшие почти десять лет, за восемь часов перевели в общей сложности 2037,79 BTC (~$91,8 млн). На это обратил внимание сервис Whale Alert.",
    "link": "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln"
+  },
+  {
+   "source": "Incrypted",
+   "title": "В River оцинили риск для 1,82 млн BTC даже после перехода на постквантовую криптографию",
+   "summary": "По оценке River, около 1,82 млн BTC могут остаться уязвимыми даже после перехода биткоина на постквантовую криптографию. Из них около 850 000 BTC считаются утраченными, а еще 970 000 BTC связывают с Сатоши Накамото. В целом около 6,36 млн BTC находятся на адресах с раскрытыми публичными ключами.",
+   "link": "https://incrypted.com/v-river-otsynyly-rysk-dlya-182-mln-btc-dazhe-posle-perekhoda-na-postkvantovuyu-kryptohrafyyu/"
   }
  ],
  "day": "2026-12-18",
@@ -400,6 +407,7 @@
   "wsj ошибки в распознавании лиц через ии привели к аресту 16 невиновных жителей сша",
   "mistral ai выпустила две модели пятого поколения с участием nvidia",
   "глава coinbase определил агентные финансы как главное направление биржи",
-  "четыре спавших более 10 лет адреса переместили биткоины на 92 млн"
+  "четыре спавших более 10 лет адреса переместили биткоины на 92 млн",
+  "в river оцинили риск для 182 млн btc даже после перехода на постквантовую криптографию"
  ]
 }
