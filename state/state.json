@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/": 1797274455.1980767,
   "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/": 1797279088.2348454,
   "https://bits.media/tether-zamorozila-3-7-mlrd/": 1797283353.7370887,
   "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165,
@@ -98,7 +97,8 @@
   "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/": 1797609812.757711,
   "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793,
   "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892,
-  "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962
+  "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962,
+  "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205
  },
  "day_items": [
   {
@@ -268,6 +268,12 @@
    "title": "Трейдеры продают биткойн-ETF BlackRock на рекордных уровнях, поскольку его активы сократились на 30 миллиардов долларов.",
    "summary": "Трейдеры держали короткие позиции на 51,3 миллиона акций IBIT при соглашении 30 ноября, прежде чем к 17 декабря биткойн упал примерно еще на четверть. Прочтите полную историю на CryptoSlate. Узнайте, какие крипто-истории имеют значение и что смотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "У криптобиржи Coinbase украли данные клиентов",
+   "summary": "Крупнейшая криптобиржа США Coinbase сообщила об утечке персональных данных клиентов. Торговая площадка дала понять, что в инциденте виноват партнер — сервис Au10tix, через который происходит идентификация личности пользователей (KYC).",
+   "link": "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/"
   }
  ],
  "day": "2026-12-18",
@@ -438,6 +444,7 @@
   "bitget получила полную лицензию vara в дубае и создаст региональный инновационный хаб",
   "в jpmorgan зафиксировали крайне медвежье позиционирование по биткоину",
   "coinbase drops identity verification provider after customer data breach",
-  "traders are shorting blackrocks bitcoin etf at record levels as its assets shrink by 30 billion"
+  "traders are shorting blackrocks bitcoin etf at record levels as its assets shrink by 30 billion",
+  "у криптобиржи coinbase украли данные клиентов"
  ]
 }
