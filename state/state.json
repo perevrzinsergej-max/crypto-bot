@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/kyrgyzstanskie-banki-srochno-zakryvayut-scheta-kriptokompaniyam/": 1797268637.329901,
   "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/": 1797274455.1980767,
   "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/": 1797279088.2348454,
   "https://bits.media/tether-zamorozila-3-7-mlrd/": 1797283353.7370887,
@@ -97,7 +96,8 @@
   "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln": 1797605071.0360634,
   "https://incrypted.com/v-river-otsynyly-rysk-dlya-182-mln-btc-dazhe-posle-perekhoda-na-postkvantovuyu-kryptohrafyyu/": 1797607490.7588043,
   "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/": 1797609812.757711,
-  "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793
+  "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793,
+  "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892
  },
  "day_items": [
   {
@@ -255,6 +255,12 @@
    "title": "В JPMorgan зафиксировали крайне медвежье позиционирование по биткоину",
    "summary": "На фоне опасений из-за квантовой угрозы ряд индикаторов позиционирования и потоков капитала на рынке первой криптовалюты опустился в зону «крайне медвежьих» значений. Об этом со ссылкой на отчет аналитиков JPMorgan пишет The Block.",
    "link": "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Coinbase отказывается от поставщика услуг проверки личности после утечки данных клиента",
+   "summary": "Coinbase заявляет, что средства клиентов остаются в безопасности, но прекратила делиться информацией с компанией по проверке личности после того, как нарушение безопасности затронуло нераскрытое количество клиентов криптобиржи.",
+   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
   }
  ],
  "day": "2026-12-18",
@@ -423,6 +429,7 @@
   "четыре спавших более 10 лет адреса переместили биткоины на 92 млн",
   "в river оцинили риск для 182 млн btc даже после перехода на постквантовую криптографию",
   "bitget получила полную лицензию vara в дубае и создаст региональный инновационный хаб",
-  "в jpmorgan зафиксировали крайне медвежье позиционирование по биткоину"
+  "в jpmorgan зафиксировали крайне медвежье позиционирование по биткоину",
+  "coinbase drops identity verification provider after customer data breach"
  ]
 }
