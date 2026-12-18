@@ -94,7 +94,8 @@
   "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln": 1797592729.7192981,
   "https://forklog.com/news/ai/wsj-oshibki-v-raspoznavanii-lits-cherez-ii-priveli-k-arestu-16-nevinovnyh-zhitelej-ssha": 1797595451.2079818,
   "https://forklog.com/mistral-ai-vypustila-dve-modeli-pyatogo-pokoleniya-s-uchastiem-nvidia": 1797598937.3817668,
-  "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi": 1797602362.4281359
+  "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi": 1797602362.4281359,
+  "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln": 1797605071.0360634
  },
  "day_items": [
   {
@@ -228,6 +229,12 @@
    "title": "Глава Coinbase определил агентные финансы как главное направление биржи",
    "summary": "17 декабря глава Coinbase Брайан Армстронг представил новую стратегию биржи. По его словам, площадка намерена стать надежным финансовым счетом в агентной экономике. С июня пользователи могут подключать к аккаунту собственных ИИ-агентов, а в приложении работает встроенный агент. В будущем Coinbase позволит цифровым ассистентам открывать собственные аккаунты.",
    "link": "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Четыре «спавших» более 10 лет адреса переместили биткоины на $92 млн",
+   "summary": "Четыре биткоин-адреса, бездействовавшие почти десять лет, за восемь часов перевели в общей сложности 2037,79 BTC (~$91,8 млн). На это обратил внимание сервис Whale Alert.",
+   "link": "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln"
   }
  ],
  "day": "2026-12-18",
@@ -392,6 +399,7 @@
   "крупнейший корпоративный держатель sol отчитался об убытке в 548 млн",
   "wsj ошибки в распознавании лиц через ии привели к аресту 16 невиновных жителей сша",
   "mistral ai выпустила две модели пятого поколения с участием nvidia",
-  "глава coinbase определил агентные финансы как главное направление биржи"
+  "глава coinbase определил агентные финансы как главное направление биржи",
+  "четыре спавших более 10 лет адреса переместили биткоины на 92 млн"
  ]
 }
