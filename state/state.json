@@ -92,7 +92,8 @@
   "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma": 1797581668.3757985,
   "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794,
   "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/": 1797587727.730702,
-  "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/": 1797590141.7994735
+  "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/": 1797590141.7994735,
+  "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln": 1797592729.7192981
  },
  "day_items": [
   {
@@ -202,6 +203,12 @@
    "title": "В ZODL объяснили, как обновление Ironwood заложило основу для перехода Zcash на постквантовую криптографию",
    "summary": "В ZODL представили результаты разработки протокола Zcash за III квартал накануне голосования по ретроактивным грантам. Заявка охватывает 492 интегрированных запроса на внесение изменений в код в 22 репозиториях. Команда раскрыла подробности разработки конфиденциального пула Ironwood и механизма восстановления доступа к средствам в случае квантовой угрозы.",
    "link": "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Крупнейший корпоративный держатель SOL отчитался об убытке в $548 млн",
+   "summary": "По предварительным данным за 2026 финансовый год, крупнейший корпоративный держатель SOL — компания Forward Industries — сообщила о чистом убытке в размере $548 млн. При этом четвертый квартал компания завершила с прибылью в $389,7 млн. С 9 ноября по 11 декабря резервы фирмы сократились на 2,9%, до 8,48 млн SOL (около 1,4% от рыночного предложения криптовалюты).",
+   "link": "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln"
   }
  ],
  "day": "2026-12-18",
@@ -362,6 +369,7 @@
   "mercado bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
   "block джека дорси признала нарушения amlправил в cash app",
   "ethereum вырос до 1500 на фоне оптимизма инвесторов по поводу квантовой безопасности  santiment",
-  "в zodl объяснили как обновление ironwood заложило основу для перехода zcash на постквантовую криптографию"
+  "в zodl объяснили как обновление ironwood заложило основу для перехода zcash на постквантовую криптографию",
+  "крупнейший корпоративный держатель sol отчитался об убытке в 548 млн"
  ]
 }
