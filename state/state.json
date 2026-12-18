@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto": 1797288196.5592165,
   "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": 1797292445.4891903,
   "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/": 1797297363.811716,
   "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/": 1797304186.2880833,
@@ -100,7 +99,8 @@
   "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942,
   "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954,
   "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226,
-  "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/": 1797633192.0630016
+  "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/": 1797633192.0630016,
+  "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/": 1797635490.624132
  },
  "day_items": [
   {
@@ -120,6 +120,12 @@
    "title": "По оценкам Block, предполагаемое мошенничество с безработицей составило 15,4% его прибыли в биткойнах за один квартал.",
    "summary": "Сотрудник Cash App подсчитал, что подозрительные выплаты по безработице, конвертированные в биткойны для вывода, составили 15,4% прибыли Block в биткойнах во втором квартале 2020 года. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Блок признает нарушения AML в сделке Министерства юстиции США на сумму 964 миллиона долларов, поскольку документы указывают на слабый мониторинг биткойнов",
+   "summary": "Блок Джека Дорси признал уголовные нарушения ПОД и согласился на штраф в размере 964 миллионов долларов и конфискацию через Cash App.",
+   "link": "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/"
   }
  ],
  "day": "2026-12-19",
@@ -295,6 +301,7 @@
   "waymos driverless cars record 84 fewer injurycrash involvements than human drivers",
   "евросоюз собирается подавать в суд на польшу и румынию за неправильное крипторегулирование",
   "crypto thefts topped a record 10 billion in 2026with north korea behind most of it",
-  "block estimated suspected unemployment fraud accounted for 154 of its bitcoin profits in one quarter"
+  "block estimated suspected unemployment fraud accounted for 154 of its bitcoin profits in one quarter",
+  "block admits aml violations in 964m doj deal as filings flag weak bitcoin monitoring"
  ]
 }
