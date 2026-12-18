@@ -100,7 +100,8 @@
   "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954,
   "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226,
   "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/": 1797633192.0630016,
-  "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/": 1797635490.624132
+  "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/": 1797635490.624132,
+  "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/": 1797637293.7481208
  },
  "day_items": [
   {
@@ -126,6 +127,12 @@
    "title": "Блок признает нарушения AML в сделке Министерства юстиции США на сумму 964 миллиона долларов, поскольку документы указывают на слабый мониторинг биткойнов",
    "summary": "Блок Джека Дорси признал уголовные нарушения ПОД и согласился на штраф в размере 964 миллионов долларов и конфискацию через Cash App.",
    "link": "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Пользователям биткойнов могут потребоваться хранители, чтобы доказать, что их кошельки имеют квантовую защиту",
+   "summary": "Waystone сделает резервное копирование на основе хеша необязательным, поэтому один и тот же формат адреса может представлять собой различную защиту от квантовых атак. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/"
   }
  ],
  "day": "2026-12-19",
@@ -302,6 +309,7 @@
   "евросоюз собирается подавать в суд на польшу и румынию за неправильное крипторегулирование",
   "crypto thefts topped a record 10 billion in 2026with north korea behind most of it",
   "block estimated suspected unemployment fraud accounted for 154 of its bitcoin profits in one quarter",
-  "block admits aml violations in 964m doj deal as filings flag weak bitcoin monitoring"
+  "block admits aml violations in 964m doj deal as filings flag weak bitcoin monitoring",
+  "bitcoin users may need custodians to prove their wallets have quantum protection"
  ]
 }
