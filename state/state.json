@@ -90,7 +90,8 @@
   "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/": 1797571590.2770824,
   "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797574078.7191236,
   "https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000": 1797577809.697766,
-  "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma": 1797581668.3757985
+  "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma": 1797581668.3757985,
+  "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794
  },
  "day_items": [
   {
@@ -182,6 +183,12 @@
    "title": "Mercado Bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
    "summary": "17 декабря бразильская биржа Mercado Bitcoin возобновила вывод криптовалют на внешние кошельки, приостановленный после атаки 2 ноября. Пока операции доступны для 188 из 220 поддерживаемых активов. Платформа оценила ущерб от взлома в $36,3 млн и пообещала полностью возместить потери пользователей. По данным Chainalysis, хакеры похитили около $49 млн.",
    "link": "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Block Джека Дорси признала нарушения AML-правил в Cash App",
+   "summary": "Компания Block Джека Дорси признала ответственность за неэффективную AML-программу в Cash App и подписала с Минюстом США соглашение об отсрочке уголовного преследования. Об этом говорится в пресс-релизе ведомства.",
+   "link": "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app"
   }
  ],
  "day": "2026-12-18",
@@ -339,6 +346,7 @@
   "what happens to bitcoin if strategy dumps all its btc 3 ais weigh in",
   "jpmorgan says quantum fears turn bitcoin traders extremely bearish justin drake warns of a more serious cryptographic attack and more",
   "аналитик допустил затяжную консолидацию биткоина у 40 000",
-  "mercado bitcoin возобновила вывод криптовалют через полтора месяца после взлома"
+  "mercado bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
+  "block джека дорси признала нарушения amlправил в cash app"
  ]
 }
