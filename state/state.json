@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797210941.5297308,
   "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797217798.3770669,
   "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797224310.561163,
   "https://forklog.com/news/glava-bitgo-predupredil-o-riskah-postkvantovyh-podpisej-dlya-bitkoina": 1797231834.0854318,
@@ -85,7 +84,8 @@
   "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797547399.171212,
   "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474,
   "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453,
-  "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": 1797552997.2656853
+  "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": 1797552997.2656853,
+  "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": 1797557516.4469876
  },
  "day_items": [
   {
@@ -123,6 +123,12 @@
    "title": "Новый продукт Uphold по доходности XRP может заставить пользователей ждать несколько дней, чтобы вернуть свои токены",
    "summary": "Ожидание может зависеть от того, насколько быстро хранилище освободит активы и насколько быстро система Flare превратит FXRP обратно в собственный XRP. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Zcash активирует квантовую защиту своего публичного пула стоимостью 8 миллиардов долларов",
+   "summary": "ZEC вырос примерно на 11% за 24 часа, и для использования защиты владельцам необходим совместимый кошелек и новый адрес. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/"
   }
  ],
  "day": "2026-12-18",
@@ -271,6 +277,7 @@
   "solanas inflation overhaul could cut staking issuance rewards by 22 over three years",
   "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor",
   "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures",
-  "upholds new xrp yield product could leave users waiting days to recover their tokens"
+  "upholds new xrp yield product could leave users waiting days to recover their tokens",
+  "zcash activates an optin quantum defense for its 8 billion public pool"
  ]
 }
