@@ -98,7 +98,8 @@
   "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962,
   "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205,
   "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942,
-  "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954
+  "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954,
+  "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226
  },
  "day_items": [
   {
@@ -106,6 +107,12 @@
    "title": "Евросоюз собирается подавать в суд на Польшу и Румынию за неправильное крипторегулирование",
    "summary": "Европейская комиссия дала Польше и Румынии два месяца на то, чтобы «завершить перенос криптовалютного законодательства ЕС в национальное право». В противном случае главный исполнительный орган ЕС обещает подать на два государства в Суд Европейского союза.",
    "link": "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Крипто-кражи превысили рекордные 10 миллиардов долларов в 2026 году, причем большая часть из них стоит за Северной Кореей",
+   "summary": "Chainaанализ сообщает, что в этом году было украдено более 10 миллиардов долларов, что вдвое больше, чем в 2025 году, причем около 86% этой суммы принадлежит Северной Корее, а злоумышленники все чаще охотятся за самыми богатыми кошельками.",
+   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
   }
  ],
  "day": "2026-12-19",
@@ -279,6 +286,7 @@
   "traders are shorting blackrocks bitcoin etf at record levels as its assets shrink by 30 billion",
   "у криптобиржи coinbase украли данные клиентов",
   "waymos driverless cars record 84 fewer injurycrash involvements than human drivers",
-  "евросоюз собирается подавать в суд на польшу и румынию за неправильное крипторегулирование"
+  "евросоюз собирается подавать в суд на польшу и румынию за неправильное крипторегулирование",
+  "crypto thefts topped a record 10 billion in 2026with north korea behind most of it"
  ]
 }
