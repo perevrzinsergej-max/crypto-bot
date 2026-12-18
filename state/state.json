@@ -91,7 +91,8 @@
   "https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000": 1797577809.697766,
   "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma": 1797581668.3757985,
   "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794,
-  "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/": 1797587727.730702
+  "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/": 1797587727.730702,
+  "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/": 1797590141.7994735
  },
  "day_items": [
   {
@@ -195,6 +196,12 @@
    "title": "Ethereum вырос до $1500 на фоне оптимизма инвесторов по поводу квантовой безопасности — Santiment",
    "summary": "Ethereum поднялся до $1500. Соотношение позитивных и негативных комментариев об Ethereum достигло 3,04 — самого высокого уровня с июля. По данным Glassnode, около 42 млн ETH хранятся на адресах с публично раскрытыми ключами. Из этого количества 13 млн ETH находятся на биржах. Ethereum вырос до $1500 на фоне усиления оптимизма участников рынка в отношении актива.",
    "link": "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "В ZODL объяснили, как обновление Ironwood заложило основу для перехода Zcash на постквантовую криптографию",
+   "summary": "В ZODL представили результаты разработки протокола Zcash за III квартал накануне голосования по ретроактивным грантам. Заявка охватывает 492 интегрированных запроса на внесение изменений в код в 22 репозиториях. Команда раскрыла подробности разработки конфиденциального пула Ironwood и механизма восстановления доступа к средствам в случае квантовой угрозы.",
+   "link": "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/"
   }
  ],
  "day": "2026-12-18",
@@ -354,6 +361,7 @@
   "аналитик допустил затяжную консолидацию биткоина у 40 000",
   "mercado bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
   "block джека дорси признала нарушения amlправил в cash app",
-  "ethereum вырос до 1500 на фоне оптимизма инвесторов по поводу квантовой безопасности  santiment"
+  "ethereum вырос до 1500 на фоне оптимизма инвесторов по поводу квантовой безопасности  santiment",
+  "в zodl объяснили как обновление ironwood заложило основу для перехода zcash на постквантовую криптографию"
  ]
 }
