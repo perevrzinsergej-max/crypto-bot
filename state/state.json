@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/": 1797364710.9057264,
   "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/": 1797373657.9769635,
   "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/": 1797378404.9120064,
   "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/": 1797382581.0225363,
@@ -114,7 +113,8 @@
   "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": 1797700898.314001,
   "https://cryptoslate.com/trump-stablecoin-reserve-interest/": 1797702832.221472,
   "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797707568.0782866,
-  "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797709530.9725244
+  "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797709530.9725244,
+  "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": 1797711780.6959465
  },
  "day_items": [
   {
@@ -296,6 +296,12 @@
    "title": "Япония могла бы разрешить биткойн-ETF и при этом исключить их из программы роста NISA.",
    "summary": "Предложение коалиции от 18 декабря исключит закрытые криптофонды из NISA, если Япония внесет поправки в свои правила инвестиционного траста. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Еще одна ловушка для фейкового интервью в криптовалюте: что обнаружило ФБР",
+   "summary": "ФБР выявило четыре домена CITA Lab и призвало криптокомпании проверить, взаимодействовали ли сотрудники с фальшивыми рекрутерами.",
+   "link": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/"
   }
  ],
  "day": "2026-12-19",
@@ -498,6 +504,7 @@
   "eth price analysis ethereum breaks out but a heavy supply wall is waiting overhead",
   "trumplinked usd1 holders had no claim on a potential 108 million in annual reserve income",
   "gala games hacker nets 45 million in exploit that researcher links to recent fusionist attack",
-  "japan could allow bitcoin etfs and still leave them out of nisas growth allowance"
+  "japan could allow bitcoin etfs and still leave them out of nisas growth allowance",
+  "another fake interview trap hits crypto what the fbi found"
  ]
 }
