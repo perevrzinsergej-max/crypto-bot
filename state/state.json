@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov": 1797316247.591698,
   "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326,
   "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln": 1797330936.0262172,
   "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/": 1797336550.9636312,
@@ -103,7 +102,8 @@
   "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/": 1797648732.766259,
   "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322,
   "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956,
-  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976
+  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976,
+  "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025
  },
  "day_items": [
   {
@@ -171,6 +171,12 @@
    "title": "Квантовый план Биткойна «Waystone» отменяет Tripwire, старые кошельки BTC перемещают 92 миллиона долларов и многое другое",
    "summary": "В сегодняшнем информационном бюллетене разработчики Биткойна пересматривают предложение по квантовому обновлению после сопротивления сообщества; бездействующие биткойн-адреса переместились на 92 миллиона долларов за более чем десятилетие; и многое другое.",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Дольше и все еще болезненно: почему 518-дневный медвежий рынок XRP, возможно, еще не закончился",
+   "summary": "Медвежий рынок сейчас немного обмелел, но предстоящие недели могут стать ключевыми.",
+   "link": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/"
   }
  ],
  "day": "2026-12-19",
@@ -354,6 +360,7 @@
   "tether destroys 474 million in iranlinked usdt after us court authorizes liquidation",
   "взлом серверов etherscan червь aihulud в ииагентах и другие события кибербезопасности",
   "sec staffs new crypto lending position puts aave and morphos control over yields in focus",
-  "bitcoins waystone quantum plan drops tripwire old btc wallets move 92 million and more"
+  "bitcoins waystone quantum plan drops tripwire old btc wallets move 92 million and more",
+  "longer and still painful why xrps 518day bear market may not be over yet"
  ]
 }
