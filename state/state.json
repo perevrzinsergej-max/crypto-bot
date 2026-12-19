@@ -114,197 +114,18 @@
   "https://cryptoslate.com/trump-stablecoin-reserve-interest/": 1797702832.221472,
   "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797707568.0782866,
   "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797709530.9725244,
-  "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": 1797711780.6959465
+  "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": 1797711780.6959465,
+  "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/": 1797715547.8734252
  },
  "day_items": [
   {
-   "source": "Bits.media",
-   "title": "Евросоюз собирается подавать в суд на Польшу и Румынию за неправильное крипторегулирование",
-   "summary": "Европейская комиссия дала Польше и Румынии два месяца на то, чтобы «завершить перенос криптовалютного законодательства ЕС в национальное право». В противном случае главный исполнительный орган ЕС обещает подать на два государства в Суд Европейского союза.",
-   "link": "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Крипто-кражи превысили рекордные 10 миллиардов долларов в 2026 году, причем большая часть из них стоит за Северной Кореей",
-   "summary": "Chainaанализ сообщает, что в этом году было украдено более 10 миллиардов долларов, что вдвое больше, чем в 2025 году, причем около 86% этой суммы принадлежит Северной Корее, а злоумышленники все чаще охотятся за самыми богатыми кошельками.",
-   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "По оценкам Block, предполагаемое мошенничество с безработицей составило 15,4% его прибыли в биткойнах за один квартал.",
-   "summary": "Сотрудник Cash App подсчитал, что подозрительные выплаты по безработице, конвертированные в биткойны для вывода, составили 15,4% прибыли Block в биткойнах во втором квартале 2020 года. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/"
-  },
-  {
    "source": "CryptoPotato",
-   "title": "Блок признает нарушения AML в сделке Министерства юстиции США на сумму 964 миллиона долларов, поскольку документы указывают на слабый мониторинг биткойнов",
-   "summary": "Блок Джека Дорси признал уголовные нарушения ПОД и согласился на штраф в размере 964 миллионов долларов и конфискацию через Cash App.",
-   "link": "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Пользователям биткойнов могут потребоваться хранители, чтобы доказать, что их кошельки имеют квантовую защиту",
-   "summary": "Waystone сделает резервное копирование на основе хеша необязательным, поэтому один и тот же формат адреса может представлять собой различную защиту от квантовых атак. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Россия может отменить многомесячные налоговые сборы в долларах США в соответствии с новым законодательством",
-   "summary": "Соответствующие продажи могут быть освобождены от уплаты НДС до 1 сентября, как только закон будет официально опубликован, при этом любая корректировка НДС будет зависеть от сделки. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Биткоин по $72 597 и даже $104 038? Свежие смелые прогнозы",
-   "summary": "Крипторынок пытается восстановиться после резкого падения, но устойчивого разворота пока не видно. Разнообразные влиятельные аналитики называют причинами: жесткую политику Федеральной резервной системы США, опасения по поводу квантовых угроз криптографии и нестабильный спрос на биржевые криптофонды.",
-   "link": "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Tether уничтожил $474 млн в связанных с Ираном USDT после того, как суд США санкционировал ликвидацию",
-   "summary": "Почти соответствующая сумма поступила на кошелек с меткой Bitfinex через несколько минут, а платеж кредиторам по решению суда остается неподтвержденным. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Взлом серверов Etherscan, червь AI-Hulud в ИИ-агентах и другие события кибербезопасности",
-   "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
-   "link": "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Новая позиция сотрудников SEC в отношении криптокредитования привлекает внимание к контролю Aave и Morpho над доходностью",
-   "summary": "Предлагаемые Aave изменения ставок и изменение комиссий Morpho Blue демонстрируют, как администраторы пулов могут корректировать доходность после внесения депозитов пользователями. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях из мира криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/"
-  },
-  {
-   "source": "The Block",
-   "title": "Квантовый план Биткойна «Waystone» отменяет Tripwire, старые кошельки BTC перемещают 92 миллиона долларов и многое другое",
-   "summary": "В сегодняшнем информационном бюллетене разработчики Биткойна пересматривают предложение по квантовому обновлению после сопротивления сообщества; бездействующие биткойн-адреса переместились на 92 миллиона долларов за более чем десятилетие; и многое другое.",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Дольше и все еще болезненно: почему 518-дневный медвежий рынок XRP, возможно, еще не закончился",
-   "summary": "Медвежий рынок сейчас немного обмелел, но предстоящие недели могут стать ключевыми.",
-   "link": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Coinbase отказалась от услуг Au10tix после утечки данных клиентов",
-   "summary": "18 декабря Coinbase сообщила, что инцидент безопасности у провайдера верификации личности Au10tix затронул данные части клиентов биржи. Компания перестала передавать подрядчику сведения о пользователях и перевела проверки к другому поставщику.",
-   "link": "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov"
-  },
-  {
-   "source": "ForkLog",
-   "title": "ФБР раскрыло подставную криптокомпанию хакеров из КНДР",
-   "summary": "Северокорейская группировка TraderTraitor создала подставную блокчейн-компанию CITA Lab, чтобы через поддельные собеседования заражать компьютеры DevOps-специалистов криптофирм и похищать средства их работодателей. Об этом говорится предупреждении ФБР.",
-   "link": "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr"
-  },
-  {
-   "source": "Incrypted",
-   "title": "В Pantera Capital заявили о приближении крипторынка к пику страха из-за угроз со стороны ИИ",
-   "summary": "В Pantera Capital считают, что крипторынок приблизился к пику страха на фоне угроз криптографической безопасности со стороны ИИ. Аналитики назвали три основных риска для блокчейнов, связанных с развитием искусственного интеллекта и квантовых вычислений.",
-   "link": "https://incrypted.com/v-pantera-capital-zayavyly-o-pryblyzhenyy-kryptorynka-k-pyku-strakha-yz-za-uhroz-so-storony-yy/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "World Liberty Financial согласилась компенсировать Джастину Сану более $36 000 судебных расходов",
-   "summary": "World Liberty Financial согласилась компенсировать Джастину Сану и двум его компаниям $36 523,26 судебных расходов. Стороны подали совместное ходатайство о закрытии дела в федеральном суде Калифорнии. Основатель TRON ранее заявил о повторной подаче исковых требований в суд штата Калифорния.",
-   "link": "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Follow the Money: $50 млн инвестиций, ноль корпоративных сделок и слабая неделя для венчура",
-   "summary": "В период с 12 по 19 декабря 2026 года редакция Incrypted отследила всего шесть инвестиционных сделок. В трех случаях компании раскрыли суммы — общий объем составил почти $50 млн. Среди зафиксированных сделок — венчурные раунды, M&A-сделки и другие форматы привлечения капитала. Детали — в еженедельном дайджесте.",
-   "link": "https://incrypted.com/sleduy-za-denhamy-50-mln-ynvestytsyy-nol-korporatyvnykh-sdelok-y-slabaya-nedelya-dlya-venchura/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Grayscale назвала HYPE привлекательным для инвестиций после падения на фоне квантовых угроз",
-   "summary": "В Grayscale назвали оценку токена HYPE привлекательной после падения крипторынка на фоне опасений относительно квантовых угроз. Аналитики оценили текущий мультипликатор P/E актива в диапазоне от 12x до 27x в зависимости от методики расчета предложения токенов. В компании прогнозируют, что в 2027 году прибыль Hyperliquid может достичь около $1,5 млрд.",
-   "link": "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
-   "summary": "Производящие блоки узлы в Bittensor перешли на постквантовый алгоритм подписи ML-DSA-44. Кошельки по умолчанию остались на классической криптографии, но их можно перевести на ML-DSA или Falcon.",
-   "link": "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Участника операции против Мадуро признали виновным по делу о ставках на Polymarket",
-   "summary": "Присяжные федерального суда в Нью-Йорке признали мастер-сержанта спецназа армии США Гэннона Кена Ван Дайка виновным в мошенничестве с использованием электронных средств связи. По остальным четырем пунктам, в том числе по обвинению в краже непубличной государственной информации, его оправдали.",
-   "link": "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Рыночная капитализация криптовалют выросла на 100 миллиардов долларов, поскольку BTC превысил 47 тысяч долларов, а ETH прибавил 9%: обзор выходных",
-   "summary": "Такие альтернативные игроки, как SOL и DOGE, сегодня также добились огромных успехов.",
-   "link": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Пять индейских племен получат собственную платформу рынков предсказаний на базе Kalshi",
-   "summary": "Kalshi и пять индейских племен из Южной Дакоты, Калифорнии и Канзаса объявили о создании консорциума рынков предсказаний. Участники совместно будут владеть приложением и брендом сервиса, а Kalshi обеспечит его биржевую часть — клиринг, хранение активов и надзор за торгами. Доходы пойдут на жилье, образование и инфраструктуру.",
-   "link": "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Обзор Paybis 2026: комиссии и лимиты на небольшие покупки в Ethereum",
-   "summary": "Покупка небольших объемов криптовалюты не всегда была легкой, поскольку высокие комиссии за транзакции и минимальные требования к покупке могут сделать этот процесс дорогим или даже невозможным для некоторых инвесторов. Paybis предлагает решение. Он позволяет пользователям покупать Ethereum (ETH) на Paybis за относительно небольшие суммы денег. Но сколько криптовалюты на самом деле получают покупатели",
-   "link": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Биткойн уступает позиции золоту, поскольку спрос в Китае достиг многолетнего максимума",
-   "summary": "Биткоин упал на 20 000 долларов за несколько дней из-за проблем с квантовой безопасностью, в то время как золото продемонстрировало некоторый рост. Однако Citi усомнился в возможностях драгоценного металла.",
-   "link": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Является ли скачок Биткойна до 47 тысяч долларов облегчением или чем-то большим? Аналитики взвешивают",
-   "summary": "Snetiment едва отошел от недавнего 10-летнего минимума, и трейдеры по-прежнему расходятся во мнениях относительно того, что будет дальше с BTC, несмотря на сегодняшнее впечатляющее восстановление.",
-   "link": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/"
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Игра на повороте ФРС: Биткойн победит недвижимость | Леон Ванкум",
-   "summary": "▶ Журнал «Биткойн» играет роль ФРС: Биткойн победит недвижимость | Леон Ванкум Разработчик недвижимости и автор цифровой недвижимости Леон Ванкум объясняет, почему Биткойн превзойдет недвижимость, как только ФРС перейдет к снижению ставок. Этот пост Игра на повороте ФРС: Биткойн победит недвижимость | Леон Ванкум впервые появился в журнале Bitcoin Magazine, автор статьи — Патрик Грин.",
-   "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Анализ цен на ETH: Ethereum прорывается, но над головой ждет тяжелая стена предложения",
-   "summary": "Эфириум вырос до $1,57 тыс. после того, как прорвался выше нисходящего канала и преодолел недавний дневной максимум. Восстановление улучшило краткосрочную структуру: основная зона предложения и концентрация предполагаемых ликвидаций теперь находятся над головой. Анализ цен Ethereum: дневной график На дневном графике ETH резко отскочил от",
-   "link": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Держатели долларов США, связанные с Трампом, не имели права претендовать на потенциальный годовой резервный доход в размере 108 миллионов долларов США.",
-   "summary": "В конце октября в единый фонд денежного рынка Fidelity было инвестировано почти 2,8 миллиарда долларов, поддерживающих стейблкоин Дональда Трампа в размере 1 доллар США. При преобладающей процентной ставке эти инвестиции могли бы приносить 107,6 миллиона долларов в год предприятиям, стоящим за стейблкоином, в то время как люди, владеющие 1 долларом США, не имели права на эти деньги.",
-   "link": "https://cryptoslate.com/trump-stablecoin-reserve-interest/"
-  },
-  {
-   "source": "The Block",
-   "title": "Хакер Gala Games заработал 4,5 миллиона долларов на эксплойте, который исследователь связывает с недавней атакой Fusionist",
-   "summary": "Судя по всему, Гала попыталась остановить атаку, приостановив свой мост Эфириума, но злоумышленник снова включил его и истощил его.",
-   "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Япония могла бы разрешить биткойн-ETF и при этом исключить их из программы роста NISA.",
-   "summary": "Предложение коалиции от 18 декабря исключит закрытые криптофонды из NISA, если Япония внесет поправки в свои правила инвестиционного траста. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Еще одна ловушка для фейкового интервью в криптовалюте: что обнаружило ФБР",
-   "summary": "ФБР выявило четыре домена CITA Lab и призвало криптокомпании проверить, взаимодействовали ли сотрудники с фальшивыми рекрутерами.",
-   "link": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/"
+   "title": "Отчет: кражи криптовалюты достигли рекордного уровня, Северная Корея похитила 8 миллиардов долларов",
+   "summary": "На долю хакеров, связанных с Северной Кореей, пришлось почти 86% украденной криптовалюты в 2026 году, несмотря на то, что они были причастны лишь к 41 из 350 атак.",
+   "link": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/"
   }
  ],
- "day": "2026-12-19",
+ "day": "2026-12-20",
  "last_digest": "2026-12-19",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -505,6 +326,7 @@
   "trumplinked usd1 holders had no claim on a potential 108 million in annual reserve income",
   "gala games hacker nets 45 million in exploit that researcher links to recent fusionist attack",
   "japan could allow bitcoin etfs and still leave them out of nisas growth allowance",
-  "another fake interview trap hits crypto what the fbi found"
+  "another fake interview trap hits crypto what the fbi found",
+  "report crypto theft hits record high as north korea takes 8 billion"
  ]
 }
