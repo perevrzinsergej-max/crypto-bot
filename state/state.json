@@ -102,7 +102,8 @@
   "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/": 1797645656.2876875,
   "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/": 1797648732.766259,
   "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322,
-  "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956
+  "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956,
+  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976
  },
  "day_items": [
   {
@@ -164,6 +165,12 @@
    "title": "Новая позиция сотрудников SEC в отношении криптокредитования привлекает внимание к контролю Aave и Morpho над доходностью",
    "summary": "Предлагаемые Aave изменения ставок и изменение комиссий Morpho Blue демонстрируют, как администраторы пулов могут корректировать доходность после внесения депозитов пользователями. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях из мира криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/"
+  },
+  {
+   "source": "The Block",
+   "title": "Квантовый план Биткойна «Waystone» отменяет Tripwire, старые кошельки BTC перемещают 92 миллиона долларов и многое другое",
+   "summary": "В сегодняшнем информационном бюллетене разработчики Биткойна пересматривают предложение по квантовому обновлению после сопротивления сообщества; бездействующие биткойн-адреса переместились на 92 миллиона долларов за более чем десятилетие; и многое другое.",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
   }
  ],
  "day": "2026-12-19",
@@ -346,6 +353,7 @@
   "биткоин по 72 597 и даже 104 038 свежие смелые прогнозы",
   "tether destroys 474 million in iranlinked usdt after us court authorizes liquidation",
   "взлом серверов etherscan червь aihulud в ииагентах и другие события кибербезопасности",
-  "sec staffs new crypto lending position puts aave and morphos control over yields in focus"
+  "sec staffs new crypto lending position puts aave and morphos control over yields in focus",
+  "bitcoins waystone quantum plan drops tripwire old btc wallets move 92 million and more"
  ]
 }
