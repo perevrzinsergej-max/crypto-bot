@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/": 1797336550.9636312,
   "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit": 1797342733.2905016,
   "https://forklog.com/news/ai/openai-predlozhila-sozdat-federalnogo-regulyatora-iskusstvennogo-intellekta": 1797348588.2121418,
   "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag": 1797354053.9946249,
@@ -109,7 +108,8 @@
   "https://incrypted.com/sleduy-za-denhamy-50-mln-ynvestytsyy-nol-korporatyvnykh-sdelok-y-slabaya-nedelya-dlya-venchura/": 1797675365.3317494,
   "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/": 1797677839.2937577,
   "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak": 1797679568.146865,
-  "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket": 1797681436.871809
+  "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket": 1797681436.871809,
+  "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": 1797683806.0370595
  },
  "day_items": [
   {
@@ -231,6 +231,12 @@
    "title": "Участника операции против Мадуро признали виновным по делу о ставках на Polymarket",
    "summary": "Присяжные федерального суда в Нью-Йорке признали мастер-сержанта спецназа армии США Гэннона Кена Ван Дайка виновным в мошенничестве с использованием электронных средств связи. По остальным четырем пунктам, в том числе по обвинению в краже непубличной государственной информации, его оправдали.",
    "link": "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Рыночная капитализация криптовалют выросла на 100 миллиардов долларов, поскольку BTC превысил 47 тысяч долларов, а ETH прибавил 9%: обзор выходных",
+   "summary": "Такие альтернативные игроки, как SOL и DOGE, сегодня также добились огромных успехов.",
+   "link": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/"
   }
  ],
  "day": "2026-12-19",
@@ -423,6 +429,7 @@
   "follow the money 50 млн инвестиций ноль корпоративных сделок и слабая неделя для венчура",
   "grayscale назвала hype привлекательным для инвестиций после падения на фоне квантовых угроз",
   "в bittensor появился экстренный тормоз на случай квантовых атак",
-  "участника операции против мадуро признали виновным по делу о ставках на polymarket"
+  "участника операции против мадуро признали виновным по делу о ставках на polymarket",
+  "crypto market cap adds 100b as btc soars past 47k and eth gains 9 weekend watch"
  ]
 }
