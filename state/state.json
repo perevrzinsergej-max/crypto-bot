@@ -116,7 +116,8 @@
   "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797709530.9725244,
   "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": 1797711780.6959465,
   "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/": 1797715547.8734252,
-  "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797717378.9826381
+  "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797717378.9826381,
+  "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/": 1797719038.5853202
  },
  "day_items": [
   {
@@ -130,6 +131,12 @@
    "title": "Протоколы DeFi Panoptic и EVAA, прошедшие аудит, потеряли более 1,5 млн $ в результате отдельных взломов",
    "summary": "Эти атаки демонстрируют ограниченность аудитов безопасности в плане выявления новых уязвимостей в широко используемых протоколах децентрализованного финансирования.",
    "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Как Solana потеряла долю рынка, несмотря на 28-кратный рост объёма торгов токенизированными акциями",
+   "summary": "Solana лидировала по количеству адресов-холдеров, а котировки Tesla и Nvidia после закрытия торгов показали, как маршрут свопа варьировался в зависимости от токена и направления торговли. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
   }
  ],
  "day": "2026-12-20",
@@ -335,6 +342,7 @@
   "japan could allow bitcoin etfs and still leave them out of nisas growth allowance",
   "another fake interview trap hits crypto what the fbi found",
   "report crypto theft hits record high as north korea takes 8 billion",
-  "audited defi protocols panoptic and evaa lose over 15 million in separate exploits"
+  "audited defi protocols panoptic and evaa lose over 15 million in separate exploits",
+  "how solana lost market share even as its tokenized stock trading grew 28fold"
  ]
 }
