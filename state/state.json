@@ -109,7 +109,8 @@
   "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak": 1797679568.146865,
   "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket": 1797681436.871809,
   "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": 1797683806.0370595,
-  "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi": 1797686624.9216852
+  "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi": 1797686624.9216852,
+  "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/": 1797692408.841975
  },
  "day_items": [
   {
@@ -243,6 +244,12 @@
    "title": "Пять индейских племен получат собственную платформу рынков предсказаний на базе Kalshi",
    "summary": "Kalshi и пять индейских племен из Южной Дакоты, Калифорнии и Канзаса объявили о создании консорциума рынков предсказаний. Участники совместно будут владеть приложением и брендом сервиса, а Kalshi обеспечит его биржевую часть — клиринг, хранение активов и надзор за торгами. Доходы пойдут на жилье, образование и инфраструктуру.",
    "link": "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Обзор Paybis 2026: комиссии и лимиты на небольшие покупки в Ethereum",
+   "summary": "Покупка небольших объемов криптовалюты не всегда была легкой, поскольку высокие комиссии за транзакции и минимальные требования к покупке могут сделать этот процесс дорогим или даже невозможным для некоторых инвесторов. Paybis предлагает решение. Он позволяет пользователям покупать Ethereum (ETH) на Paybis за относительно небольшие суммы денег. Но сколько криптовалюты на самом деле получают покупатели",
+   "link": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/"
   }
  ],
  "day": "2026-12-19",
@@ -437,6 +444,7 @@
   "в bittensor появился экстренный тормоз на случай квантовых атак",
   "участника операции против мадуро признали виновным по делу о ставках на polymarket",
   "crypto market cap adds 100b as btc soars past 47k and eth gains 9 weekend watch",
-  "пять индейских племен получат собственную платформу рынков предсказаний на базе kalshi"
+  "пять индейских племен получат собственную платформу рынков предсказаний на базе kalshi",
+  "paybis review 2026 fees and limits for small ethereum purchases"
  ]
 }
