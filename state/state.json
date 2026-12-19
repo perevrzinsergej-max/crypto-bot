@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/": 1797310126.764191,
   "https://forklog.com/utechka-u-sluzhby-dostavki-trezor-zatronula-eshhe-bolee-114-000-klientov": 1797316247.591698,
   "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326,
   "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln": 1797330936.0262172,
@@ -102,7 +101,8 @@
   "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/": 1797642844.3635588,
   "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/": 1797645656.2876875,
   "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/": 1797648732.766259,
-  "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322
+  "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322,
+  "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956
  },
  "day_items": [
   {
@@ -158,6 +158,12 @@
    "title": "Взлом серверов Etherscan, червь AI-Hulud в ИИ-агентах и другие события кибербезопасности",
    "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
    "link": "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Новая позиция сотрудников SEC в отношении криптокредитования привлекает внимание к контролю Aave и Morpho над доходностью",
+   "summary": "Предлагаемые Aave изменения ставок и изменение комиссий Morpho Blue демонстрируют, как администраторы пулов могут корректировать доходность после внесения депозитов пользователями. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях из мира криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/"
   }
  ],
  "day": "2026-12-19",
@@ -339,6 +345,7 @@
   "russia could reverse months of usdt tax charges under new legislation",
   "биткоин по 72 597 и даже 104 038 свежие смелые прогнозы",
   "tether destroys 474 million in iranlinked usdt after us court authorizes liquidation",
-  "взлом серверов etherscan червь aihulud в ииагентах и другие события кибербезопасности"
+  "взлом серверов etherscan червь aihulud в ииагентах и другие события кибербезопасности",
+  "sec staffs new crypto lending position puts aave and morphos control over yields in focus"
  ]
 }
