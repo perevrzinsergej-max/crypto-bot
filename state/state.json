@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/openai-predlozhila-sozdat-federalnogo-regulyatora-iskusstvennogo-intellekta": 1797348588.2121418,
   "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag": 1797354053.9946249,
   "https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu": 1797359378.678099,
   "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/": 1797364710.9057264,
@@ -110,7 +109,8 @@
   "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket": 1797681436.871809,
   "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": 1797683806.0370595,
   "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi": 1797686624.9216852,
-  "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/": 1797692408.841975
+  "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/": 1797692408.841975,
+  "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/": 1797694275.5959413
  },
  "day_items": [
   {
@@ -250,6 +250,12 @@
    "title": "Обзор Paybis 2026: комиссии и лимиты на небольшие покупки в Ethereum",
    "summary": "Покупка небольших объемов криптовалюты не всегда была легкой, поскольку высокие комиссии за транзакции и минимальные требования к покупке могут сделать этот процесс дорогим или даже невозможным для некоторых инвесторов. Paybis предлагает решение. Он позволяет пользователям покупать Ethereum (ETH) на Paybis за относительно небольшие суммы денег. Но сколько криптовалюты на самом деле получают покупатели",
    "link": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Биткойн уступает позиции золоту, поскольку спрос в Китае достиг многолетнего максимума",
+   "summary": "Биткоин упал на 20 000 долларов за несколько дней из-за проблем с квантовой безопасностью, в то время как золото продемонстрировало некоторый рост. Однако Citi усомнился в возможностях драгоценного металла.",
+   "link": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/"
   }
  ],
  "day": "2026-12-19",
@@ -445,6 +451,7 @@
   "участника операции против мадуро признали виновным по делу о ставках на polymarket",
   "crypto market cap adds 100b as btc soars past 47k and eth gains 9 weekend watch",
   "пять индейских племен получат собственную платформу рынков предсказаний на базе kalshi",
-  "paybis review 2026 fees and limits for small ethereum purchases"
+  "paybis review 2026 fees and limits for small ethereum purchases",
+  "bitcoin loses ground to gold as chinese demand hits a multiyear high"
  ]
 }
