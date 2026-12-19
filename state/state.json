@@ -107,7 +107,8 @@
   "https://incrypted.com/v-pantera-capital-zayavyly-o-pryblyzhenyy-kryptorynka-k-pyku-strakha-yz-za-uhroz-so-storony-yy/": 1797670932.1361861,
   "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/": 1797673513.999458,
   "https://incrypted.com/sleduy-za-denhamy-50-mln-ynvestytsyy-nol-korporatyvnykh-sdelok-y-slabaya-nedelya-dlya-venchura/": 1797675365.3317494,
-  "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/": 1797677839.2937577
+  "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/": 1797677839.2937577,
+  "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak": 1797679568.146865
  },
  "day_items": [
   {
@@ -217,6 +218,12 @@
    "title": "Grayscale назвала HYPE привлекательным для инвестиций после падения на фоне квантовых угроз",
    "summary": "В Grayscale назвали оценку токена HYPE привлекательной после падения крипторынка на фоне опасений относительно квантовых угроз. Аналитики оценили текущий мультипликатор P/E актива в диапазоне от 12x до 27x в зависимости от методики расчета предложения токенов. В компании прогнозируют, что в 2027 году прибыль Hyperliquid может достичь около $1,5 млрд.",
    "link": "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
+   "summary": "Производящие блоки узлы в Bittensor перешли на постквантовый алгоритм подписи ML-DSA-44. Кошельки по умолчанию остались на классической криптографии, но их можно перевести на ML-DSA или Falcon.",
+   "link": "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak"
   }
  ],
  "day": "2026-12-19",
@@ -407,6 +414,7 @@
   "в pantera capital заявили о приближении крипторынка к пику страха изза угроз со стороны ии",
   "world liberty financial согласилась компенсировать джастину сану более 36 000 судебных расходов",
   "follow the money 50 млн инвестиций ноль корпоративных сделок и слабая неделя для венчура",
-  "grayscale назвала hype привлекательным для инвестиций после падения на фоне квантовых угроз"
+  "grayscale назвала hype привлекательным для инвестиций после падения на фоне квантовых угроз",
+  "в bittensor появился экстренный тормоз на случай квантовых атак"
  ]
 }
