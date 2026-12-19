@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/solana-otchytalas-o-progresse-v-perehode-na-postkvantovuju-kryptografyju/": 1797324450.8302326,
   "https://forklog.com/news/issledovateli-vychislili-po-otkrytym-podpisyam-klyuchi-ot-koshelkov-s-aktivami-na-6-6-mln": 1797330936.0262172,
   "https://bits.media/fbr-izyalo-3-mln-usdt-u-podozrevaemykh-v-svyazyakh-s-rossiey-khakerakh/": 1797336550.9636312,
   "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit": 1797342733.2905016,
@@ -105,7 +104,8 @@
   "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976,
   "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025,
   "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204,
-  "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr": 1797668571.2619712
+  "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr": 1797668571.2619712,
+  "https://incrypted.com/v-pantera-capital-zayavyly-o-pryblyzhenyy-kryptorynka-k-pyku-strakha-yz-za-uhroz-so-storony-yy/": 1797670932.1361861
  },
  "day_items": [
   {
@@ -191,6 +191,12 @@
    "title": "ФБР раскрыло подставную криптокомпанию хакеров из КНДР",
    "summary": "Северокорейская группировка TraderTraitor создала подставную блокчейн-компанию CITA Lab, чтобы через поддельные собеседования заражать компьютеры DevOps-специалистов криптофирм и похищать средства их работодателей. Об этом говорится предупреждении ФБР.",
    "link": "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr"
+  },
+  {
+   "source": "Incrypted",
+   "title": "В Pantera Capital заявили о приближении крипторынка к пику страха из-за угроз со стороны ИИ",
+   "summary": "В Pantera Capital считают, что крипторынок приблизился к пику страха на фоне угроз криптографической безопасности со стороны ИИ. Аналитики назвали три основных риска для блокчейнов, связанных с развитием искусственного интеллекта и квантовых вычислений.",
+   "link": "https://incrypted.com/v-pantera-capital-zayavyly-o-pryblyzhenyy-kryptorynka-k-pyku-strakha-yz-za-uhroz-so-storony-yy/"
   }
  ],
  "day": "2026-12-19",
@@ -377,6 +383,7 @@
   "bitcoins waystone quantum plan drops tripwire old btc wallets move 92 million and more",
   "longer and still painful why xrps 518day bear market may not be over yet",
   "coinbase отказалась от услуг au10tix после утечки данных клиентов",
-  "фбр раскрыло подставную криптокомпанию хакеров из кндр"
+  "фбр раскрыло подставную криптокомпанию хакеров из кндр",
+  "в pantera capital заявили о приближении крипторынка к пику страха изза угроз со стороны ии"
  ]
 }
