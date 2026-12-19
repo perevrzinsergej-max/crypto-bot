@@ -113,7 +113,8 @@
   "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": 1797698992.821453,
   "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": 1797700898.314001,
   "https://cryptoslate.com/trump-stablecoin-reserve-interest/": 1797702832.221472,
-  "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797707568.0782866
+  "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797707568.0782866,
+  "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797709530.9725244
  },
  "day_items": [
   {
@@ -289,6 +290,12 @@
    "title": "Хакер Gala Games заработал 4,5 миллиона долларов на эксплойте, который исследователь связывает с недавней атакой Fusionist",
    "summary": "Судя по всему, Гала попыталась остановить атаку, приостановив свой мост Эфириума, но злоумышленник снова включил его и истощил его.",
    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Япония могла бы разрешить биткойн-ETF и при этом исключить их из программы роста NISA.",
+   "summary": "Предложение коалиции от 18 декабря исключит закрытые криптофонды из NISA, если Япония внесет поправки в свои правила инвестиционного траста. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/"
   }
  ],
  "day": "2026-12-19",
@@ -490,6 +497,7 @@
   "playing the fed pivot bitcoin will beat real estate  leon wankum",
   "eth price analysis ethereum breaks out but a heavy supply wall is waiting overhead",
   "trumplinked usd1 holders had no claim on a potential 108 million in annual reserve income",
-  "gala games hacker nets 45 million in exploit that researcher links to recent fusionist attack"
+  "gala games hacker nets 45 million in exploit that researcher links to recent fusionist attack",
+  "japan could allow bitcoin etfs and still leave them out of nisas growth allowance"
  ]
 }
