@@ -101,7 +101,8 @@
   "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/": 1797637293.7481208,
   "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/": 1797642844.3635588,
   "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/": 1797645656.2876875,
-  "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/": 1797648732.766259
+  "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/": 1797648732.766259,
+  "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322
  },
  "day_items": [
   {
@@ -151,6 +152,12 @@
    "title": "Tether уничтожил $474 млн в связанных с Ираном USDT после того, как суд США санкционировал ликвидацию",
    "summary": "Почти соответствующая сумма поступила на кошелек с меткой Bitfinex через несколько минут, а платеж кредиторам по решению суда остается неподтвержденным. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Взлом серверов Etherscan, червь AI-Hulud в ИИ-агентах и другие события кибербезопасности",
+   "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
+   "link": "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti"
   }
  ],
  "day": "2026-12-19",
@@ -331,6 +338,7 @@
   "bitcoin users may need custodians to prove their wallets have quantum protection",
   "russia could reverse months of usdt tax charges under new legislation",
   "биткоин по 72 597 и даже 104 038 свежие смелые прогнозы",
-  "tether destroys 474 million in iranlinked usdt after us court authorizes liquidation"
+  "tether destroys 474 million in iranlinked usdt after us court authorizes liquidation",
+  "взлом серверов etherscan червь aihulud в ииагентах и другие события кибербезопасности"
  ]
 }
