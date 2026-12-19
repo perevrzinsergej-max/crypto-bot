@@ -106,7 +106,8 @@
   "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204,
   "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr": 1797668571.2619712,
   "https://incrypted.com/v-pantera-capital-zayavyly-o-pryblyzhenyy-kryptorynka-k-pyku-strakha-yz-za-uhroz-so-storony-yy/": 1797670932.1361861,
-  "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/": 1797673513.999458
+  "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/": 1797673513.999458,
+  "https://incrypted.com/sleduy-za-denhamy-50-mln-ynvestytsyy-nol-korporatyvnykh-sdelok-y-slabaya-nedelya-dlya-venchura/": 1797675365.3317494
  },
  "day_items": [
   {
@@ -204,6 +205,12 @@
    "title": "World Liberty Financial согласилась компенсировать Джастину Сану более $36 000 судебных расходов",
    "summary": "World Liberty Financial согласилась компенсировать Джастину Сану и двум его компаниям $36 523,26 судебных расходов. Стороны подали совместное ходатайство о закрытии дела в федеральном суде Калифорнии. Основатель TRON ранее заявил о повторной подаче исковых требований в суд штата Калифорния.",
    "link": "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Follow the Money: $50 млн инвестиций, ноль корпоративных сделок и слабая неделя для венчура",
+   "summary": "В период с 12 по 19 декабря 2026 года редакция Incrypted отследила всего шесть инвестиционных сделок. В трех случаях компании раскрыли суммы — общий объем составил почти $50 млн. Среди зафиксированных сделок — венчурные раунды, M&A-сделки и другие форматы привлечения капитала. Детали — в еженедельном дайджесте.",
+   "link": "https://incrypted.com/sleduy-za-denhamy-50-mln-ynvestytsyy-nol-korporatyvnykh-sdelok-y-slabaya-nedelya-dlya-venchura/"
   }
  ],
  "day": "2026-12-19",
@@ -392,6 +399,7 @@
   "coinbase отказалась от услуг au10tix после утечки данных клиентов",
   "фбр раскрыло подставную криптокомпанию хакеров из кндр",
   "в pantera capital заявили о приближении крипторынка к пику страха изза угроз со стороны ии",
-  "world liberty financial согласилась компенсировать джастину сану более 36 000 судебных расходов"
+  "world liberty financial согласилась компенсировать джастину сану более 36 000 судебных расходов",
+  "follow the money 50 млн инвестиций ноль корпоративных сделок и слабая неделя для венчура"
  ]
 }
