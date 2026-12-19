@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/": 1797373657.9769635,
   "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/": 1797378404.9120064,
   "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/": 1797382581.0225363,
   "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/": 1797386188.943775,
@@ -117,7 +116,8 @@
   "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": 1797711780.6959465,
   "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/": 1797715547.8734252,
   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797717378.9826381,
-  "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/": 1797719038.5853202
+  "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/": 1797719038.5853202,
+  "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/": 1797720940.7163615
  },
  "day_items": [
   {
@@ -137,6 +137,12 @@
    "title": "Как Solana потеряла долю рынка, несмотря на 28-кратный рост объёма торгов токенизированными акциями",
    "summary": "Solana лидировала по количеству адресов-холдеров, а котировки Tesla и Nvidia после закрытия торгов показали, как маршрут свопа варьировался в зависимости от токена и направления торговли. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Имена, адреса электронной почты и данные о заказах: Ledger предупреждает клиентов о еще одном инциденте, связанном с безопасностью",
+   "summary": "Это заявление компании появилось сразу после очередного предупреждения, сделанного неделю назад.",
+   "link": "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/"
   }
  ],
  "day": "2026-12-20",
@@ -343,6 +349,7 @@
   "another fake interview trap hits crypto what the fbi found",
   "report crypto theft hits record high as north korea takes 8 billion",
   "audited defi protocols panoptic and evaa lose over 15 million in separate exploits",
-  "how solana lost market share even as its tokenized stock trading grew 28fold"
+  "how solana lost market share even as its tokenized stock trading grew 28fold",
+  "names emails and order details ledger warns customers of another security incident"
  ]
 }
