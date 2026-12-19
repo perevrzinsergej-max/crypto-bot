@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/euroclear-i-bank-frantsii-zapustili-infrastrukturu-dlya-tokenizatsii-kommercheskih-bumag": 1797354053.9946249,
   "https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu": 1797359378.678099,
   "https://bits.media/rossiyskie-operatory-kripomikserov-pytayutsya-osporit-ekstraditsiyu-v-ssha/": 1797364710.9057264,
   "https://bits.media/vyvesti-efir-iz-steykinga-teper-mozhno-ne-ranshe-budushchego-goda/": 1797373657.9769635,
@@ -112,7 +111,8 @@
   "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/": 1797692408.841975,
   "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/": 1797694275.5959413,
   "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/": 1797696753.973644,
-  "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": 1797698992.821453
+  "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": 1797698992.821453,
+  "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": 1797700898.314001
  },
  "day_items": [
   {
@@ -270,6 +270,12 @@
    "title": "Игра на повороте ФРС: Биткойн победит недвижимость | Леон Ванкум",
    "summary": "▶ Журнал «Биткойн» играет роль ФРС: Биткойн победит недвижимость | Леон Ванкум Разработчик недвижимости и автор цифровой недвижимости Леон Ванкум объясняет, почему Биткойн превзойдет недвижимость, как только ФРС перейдет к снижению ставок. Этот пост Игра на повороте ФРС: Биткойн победит недвижимость | Леон Ванкум впервые появился в журнале Bitcoin Magazine, автор статьи — Патрик Грин.",
    "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Анализ цен на ETH: Ethereum прорывается, но над головой ждет тяжелая стена предложения",
+   "summary": "Эфириум вырос до $1,57 тыс. после того, как прорвался выше нисходящего канала и преодолел недавний дневной максимум. Восстановление улучшило краткосрочную структуру: основная зона предложения и концентрация предполагаемых ликвидаций теперь находятся над головой. Анализ цен Ethereum: дневной график На дневном графике ETH резко отскочил от",
+   "link": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/"
   }
  ],
  "day": "2026-12-19",
@@ -468,6 +474,7 @@
   "paybis review 2026 fees and limits for small ethereum purchases",
   "bitcoin loses ground to gold as chinese demand hits a multiyear high",
   "is bitcoins jump to 47k a relief bounce or something bigger analysts weigh in",
-  "playing the fed pivot bitcoin will beat real estate  leon wankum"
+  "playing the fed pivot bitcoin will beat real estate  leon wankum",
+  "eth price analysis ethereum breaks out but a heavy supply wall is waiting overhead"
  ]
 }
