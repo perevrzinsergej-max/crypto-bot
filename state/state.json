@@ -100,7 +100,8 @@
   "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226,
   "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/": 1797633192.0630016,
   "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/": 1797635490.624132,
-  "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/": 1797637293.7481208
+  "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/": 1797637293.7481208,
+  "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/": 1797642844.3635588
  },
  "day_items": [
   {
@@ -132,6 +133,12 @@
    "title": "Пользователям биткойнов могут потребоваться хранители, чтобы доказать, что их кошельки имеют квантовую защиту",
    "summary": "Waystone сделает резервное копирование на основе хеша необязательным, поэтому один и тот же формат адреса может представлять собой различную защиту от квантовых атак. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Россия может отменить многомесячные налоговые сборы в долларах США в соответствии с новым законодательством",
+   "summary": "Соответствующие продажи могут быть освобождены от уплаты НДС до 1 сентября, как только закон будет официально опубликован, при этом любая корректировка НДС будет зависеть от сделки. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/"
   }
  ],
  "day": "2026-12-19",
@@ -309,6 +316,7 @@
   "crypto thefts topped a record 10 billion in 2026with north korea behind most of it",
   "block estimated suspected unemployment fraud accounted for 154 of its bitcoin profits in one quarter",
   "block admits aml violations in 964m doj deal as filings flag weak bitcoin monitoring",
-  "bitcoin users may need custodians to prove their wallets have quantum protection"
+  "bitcoin users may need custodians to prove their wallets have quantum protection",
+  "russia could reverse months of usdt tax charges under new legislation"
  ]
 }
