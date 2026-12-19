@@ -108,7 +108,8 @@
   "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/": 1797673513.999458,
   "https://incrypted.com/sleduy-za-denhamy-50-mln-ynvestytsyy-nol-korporatyvnykh-sdelok-y-slabaya-nedelya-dlya-venchura/": 1797675365.3317494,
   "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/": 1797677839.2937577,
-  "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak": 1797679568.146865
+  "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak": 1797679568.146865,
+  "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket": 1797681436.871809
  },
  "day_items": [
   {
@@ -224,6 +225,12 @@
    "title": "В Bittensor появился экстренный «тормоз» на случай квантовых атак",
    "summary": "Производящие блоки узлы в Bittensor перешли на постквантовый алгоритм подписи ML-DSA-44. Кошельки по умолчанию остались на классической криптографии, но их можно перевести на ML-DSA или Falcon.",
    "link": "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Участника операции против Мадуро признали виновным по делу о ставках на Polymarket",
+   "summary": "Присяжные федерального суда в Нью-Йорке признали мастер-сержанта спецназа армии США Гэннона Кена Ван Дайка виновным в мошенничестве с использованием электронных средств связи. По остальным четырем пунктам, в том числе по обвинению в краже непубличной государственной информации, его оправдали.",
+   "link": "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket"
   }
  ],
  "day": "2026-12-19",
@@ -415,6 +422,7 @@
   "world liberty financial согласилась компенсировать джастину сану более 36 000 судебных расходов",
   "follow the money 50 млн инвестиций ноль корпоративных сделок и слабая неделя для венчура",
   "grayscale назвала hype привлекательным для инвестиций после падения на фоне квантовых угроз",
-  "в bittensor появился экстренный тормоз на случай квантовых атак"
+  "в bittensor появился экстренный тормоз на случай квантовых атак",
+  "участника операции против мадуро признали виновным по делу о ставках на polymarket"
  ]
 }
