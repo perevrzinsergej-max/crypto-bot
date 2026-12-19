@@ -103,7 +103,8 @@
   "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322,
   "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956,
   "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976,
-  "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025
+  "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025,
+  "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204
  },
  "day_items": [
   {
@@ -177,6 +178,12 @@
    "title": "Дольше и все еще болезненно: почему 518-дневный медвежий рынок XRP, возможно, еще не закончился",
    "summary": "Медвежий рынок сейчас немного обмелел, но предстоящие недели могут стать ключевыми.",
    "link": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Coinbase отказалась от услуг Au10tix после утечки данных клиентов",
+   "summary": "18 декабря Coinbase сообщила, что инцидент безопасности у провайдера верификации личности Au10tix затронул данные части клиентов биржи. Компания перестала передавать подрядчику сведения о пользователях и перевела проверки к другому поставщику.",
+   "link": "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov"
   }
  ],
  "day": "2026-12-19",
@@ -361,6 +368,7 @@
   "взлом серверов etherscan червь aihulud в ииагентах и другие события кибербезопасности",
   "sec staffs new crypto lending position puts aave and morphos control over yields in focus",
   "bitcoins waystone quantum plan drops tripwire old btc wallets move 92 million and more",
-  "longer and still painful why xrps 518day bear market may not be over yet"
+  "longer and still painful why xrps 518day bear market may not be over yet",
+  "coinbase отказалась от услуг au10tix после утечки данных клиентов"
  ]
 }
