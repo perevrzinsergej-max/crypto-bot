@@ -109,7 +109,8 @@
   "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/": 1797677839.2937577,
   "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak": 1797679568.146865,
   "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket": 1797681436.871809,
-  "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": 1797683806.0370595
+  "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": 1797683806.0370595,
+  "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi": 1797686624.9216852
  },
  "day_items": [
   {
@@ -237,6 +238,12 @@
    "title": "Рыночная капитализация криптовалют выросла на 100 миллиардов долларов, поскольку BTC превысил 47 тысяч долларов, а ETH прибавил 9%: обзор выходных",
    "summary": "Такие альтернативные игроки, как SOL и DOGE, сегодня также добились огромных успехов.",
    "link": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Пять индейских племен получат собственную платформу рынков предсказаний на базе Kalshi",
+   "summary": "Kalshi и пять индейских племен из Южной Дакоты, Калифорнии и Канзаса объявили о создании консорциума рынков предсказаний. Участники совместно будут владеть приложением и брендом сервиса, а Kalshi обеспечит его биржевую часть — клиринг, хранение активов и надзор за торгами. Доходы пойдут на жилье, образование и инфраструктуру.",
+   "link": "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi"
   }
  ],
  "day": "2026-12-19",
@@ -430,6 +437,7 @@
   "grayscale назвала hype привлекательным для инвестиций после падения на фоне квантовых угроз",
   "в bittensor появился экстренный тормоз на случай квантовых атак",
   "участника операции против мадуро признали виновным по делу о ставках на polymarket",
-  "crypto market cap adds 100b as btc soars past 47k and eth gains 9 weekend watch"
+  "crypto market cap adds 100b as btc soars past 47k and eth gains 9 weekend watch",
+  "пять индейских племен получат собственную платформу рынков предсказаний на базе kalshi"
  ]
 }
