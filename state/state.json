@@ -112,7 +112,8 @@
   "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/": 1797694275.5959413,
   "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/": 1797696753.973644,
   "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": 1797698992.821453,
-  "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": 1797700898.314001
+  "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": 1797700898.314001,
+  "https://cryptoslate.com/trump-stablecoin-reserve-interest/": 1797702832.221472
  },
  "day_items": [
   {
@@ -276,6 +277,12 @@
    "title": "Анализ цен на ETH: Ethereum прорывается, но над головой ждет тяжелая стена предложения",
    "summary": "Эфириум вырос до $1,57 тыс. после того, как прорвался выше нисходящего канала и преодолел недавний дневной максимум. Восстановление улучшило краткосрочную структуру: основная зона предложения и концентрация предполагаемых ликвидаций теперь находятся над головой. Анализ цен Ethereum: дневной график На дневном графике ETH резко отскочил от",
    "link": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Держатели долларов США, связанные с Трампом, не имели права претендовать на потенциальный годовой резервный доход в размере 108 миллионов долларов США.",
+   "summary": "В конце октября в единый фонд денежного рынка Fidelity было инвестировано почти 2,8 миллиарда долларов, поддерживающих стейблкоин Дональда Трампа в размере 1 доллар США. При преобладающей процентной ставке эти инвестиции могли бы приносить 107,6 миллиона долларов в год предприятиям, стоящим за стейблкоином, в то время как люди, владеющие 1 долларом США, не имели права на эти деньги.",
+   "link": "https://cryptoslate.com/trump-stablecoin-reserve-interest/"
   }
  ],
  "day": "2026-12-19",
@@ -475,6 +482,7 @@
   "bitcoin loses ground to gold as chinese demand hits a multiyear high",
   "is bitcoins jump to 47k a relief bounce or something bigger analysts weigh in",
   "playing the fed pivot bitcoin will beat real estate  leon wankum",
-  "eth price analysis ethereum breaks out but a heavy supply wall is waiting overhead"
+  "eth price analysis ethereum breaks out but a heavy supply wall is waiting overhead",
+  "trumplinked usd1 holders had no claim on a potential 108 million in annual reserve income"
  ]
 }
