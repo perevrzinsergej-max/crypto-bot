@@ -104,7 +104,8 @@
   "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956,
   "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976,
   "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025,
-  "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204
+  "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204,
+  "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr": 1797668571.2619712
  },
  "day_items": [
   {
@@ -184,6 +185,12 @@
    "title": "Coinbase отказалась от услуг Au10tix после утечки данных клиентов",
    "summary": "18 декабря Coinbase сообщила, что инцидент безопасности у провайдера верификации личности Au10tix затронул данные части клиентов биржи. Компания перестала передавать подрядчику сведения о пользователях и перевела проверки к другому поставщику.",
    "link": "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov"
+  },
+  {
+   "source": "ForkLog",
+   "title": "ФБР раскрыло подставную криптокомпанию хакеров из КНДР",
+   "summary": "Северокорейская группировка TraderTraitor создала подставную блокчейн-компанию CITA Lab, чтобы через поддельные собеседования заражать компьютеры DevOps-специалистов криптофирм и похищать средства их работодателей. Об этом говорится предупреждении ФБР.",
+   "link": "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr"
   }
  ],
  "day": "2026-12-19",
@@ -369,6 +376,7 @@
   "sec staffs new crypto lending position puts aave and morphos control over yields in focus",
   "bitcoins waystone quantum plan drops tripwire old btc wallets move 92 million and more",
   "longer and still painful why xrps 518day bear market may not be over yet",
-  "coinbase отказалась от услуг au10tix после утечки данных клиентов"
+  "coinbase отказалась от услуг au10tix после утечки данных клиентов",
+  "фбр раскрыло подставную криптокомпанию хакеров из кндр"
  ]
 }
