@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/": 1797423190.9731915,
   "https://incrypted.com/v-turtsyy-arestovaly-devjat-chelovek-po-delu-o-rynkah-predskazanyj/": 1797426822.479921,
   "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/": 1797430162.955198,
   "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak": 1797433085.462603,
@@ -114,7 +113,8 @@
   "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522,
   "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/": 1797763347.6219556,
   "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt": 1797765180.7167776,
-  "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/": 1797767106.186329
+  "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/": 1797767106.186329,
+  "https://incrypted.com/shy-nachnet-sozdavat-sobstvennykh-preemnykov-prohnoz-ot-delphi-digital-na-2027-hod/": 1797768955.0639784
  },
  "day_items": [
   {
@@ -206,6 +206,12 @@
    "title": "Биткойн наконец-то поворачивает за угол? Сантимент подчеркивает серьезный сдвиг",
    "summary": "Квантовая паника стала предметом разговоров в мире криптовалют, и почти 70% разговоров были связаны с ней. Как ситуация меняется сейчас?",
    "link": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "ШИ начнет создавать собственных преемников — прогноз от Delphi Digital на 2027 год",
+   "summary": "Delphi Digital ожидает появления в 2027 году ИИ-модели, способной самостоятельно определять направления исследований и разрабатывать следующее поколение ИИ. Аналитики прогнозируют усиление конкуренции за вычислительные мощности и ограничение публичного доступа к самым мощным моделям.",
+   "link": "https://incrypted.com/shy-nachnet-sozdavat-sobstvennykh-preemnykov-prohnoz-ot-delphi-digital-na-2027-hod/"
   }
  ],
  "day": "2026-12-20",
@@ -424,6 +430,7 @@
   "microsoft ускорит переход на постквантовую криптографию изза прогресса ии",
   "биткоинetf потеряли 902 млн тогда как фонды ethereum вернулись к притоку капитала",
   "биткоинмайнеры обеспечили себе в техасе доступ к энергомощностям на 97 гвт",
-  "is bitcoin finally turning the corner santiment highlights a major shift"
+  "is bitcoin finally turning the corner santiment highlights a major shift",
+  "ши начнет создавать собственных преемников  прогноз от delphi digital на 2027 год"
  ]
 }
