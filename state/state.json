@@ -112,7 +112,8 @@
   "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/": 1797745454.4886322,
   "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811,
   "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072,
-  "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546
+  "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546,
+  "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106
  },
  "day_items": [
   {
@@ -174,6 +175,12 @@
    "title": "Anthropic ограничит возможности Claude в разработке ИИ из-за риска потери человеческого контроля",
    "summary": "Anthropic ограничит использование следующей модели Claude Opus для исследований и предварительного обучения больших языковых моделей. Компания стремится сдержать распространение алгоритмов, способных ускорить разработку более мощных систем ИИ без увеличения вычислительных ресурсов.",
    "link": "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "OpenAI представила доказательство ранговой части одной из задач тысячелетия",
+   "summary": "OpenAI опубликовала препринт, в котором заявила о доказательстве ранговой части гипотезы Берча — Свиннертона-Дайера. Это одна из семи математических задач тысячелетия, за решение каждой из которых Институт Клэя обещает премию в $1 млн.",
+   "link": "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya"
   }
  ],
  "day": "2026-12-20",
@@ -387,6 +394,7 @@
   "why rlusd meets dubais new difc rule and usdts september reserves would fall short",
   "bnb price is more tied to binance flows than at any point since 2019",
   "ни один запущенный в 2026 году мемтокен не достиг капитализации 1 млрд",
-  "anthropic ограничит возможности claude в разработке ии изза риска потери человеческого контроля"
+  "anthropic ограничит возможности claude в разработке ии изза риска потери человеческого контроля",
+  "openai представила доказательство ранговой части одной из задач тысячелетия"
  ]
 }
