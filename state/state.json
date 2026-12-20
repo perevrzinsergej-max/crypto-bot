@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868,
   "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
   "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814,
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377,
@@ -114,7 +113,8 @@
   "https://incrypted.com/near-predstavyla-hlavnye-dostyzhenyya-ekosystemy-za-2026-hod/": 1797776532.187323,
   "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi": 1797779380.4887488,
   "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458,
-  "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913
+  "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913,
+  "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797788654.3417737
  },
  "day_items": [
   {
@@ -242,6 +242,12 @@
    "title": "Лучший способ запустить токен в 2027 году",
    "summary": "Мой совет по запуску токена в 2027 году — размещать его на меньшем количестве бирж и поддерживать каждую из них должным образом. По моему опыту, две или три хорошо обслуживаемые площадки часто служат трейдерам лучше, чем десять площадок с низкой торговлей. Многие основатели по-прежнему хотят запустить как можно более широкую деятельность.",
    "link": "https://cryptoslate.com/token-launch-2027-fewer-exchanges/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Что дешевле обменять XRP на RLUSD на Base или XRP Ledger?",
+   "summary": "Моделирование пула из 5000 токенов дало обернутому XRP on Base преимущество в 5,24 RLUSD над XRP Ledger без учета затрат на сеть и доступ. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/"
   }
  ],
  "day": "2026-12-20",
@@ -466,6 +472,7 @@
   "near представила главные достижения экосистемы за 2026 год",
   "итоги недели крипторынок кыргызстана попал под санкции ес россия пересматривает налоги",
   "crypto presales will come back when buying early pays again",
-  "the best way to launch a token in 2027"
+  "the best way to launch a token in 2027",
+  "is it cheaper to swap xrp for rlusd on base or the xrp ledger"
  ]
 }
