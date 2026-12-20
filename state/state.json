@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377,
   "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525,
   "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/": 1797453417.8712697,
   "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/": 1797456104.3711133,
@@ -114,7 +113,8 @@
   "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913,
   "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797788654.3417737,
   "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797791413.6234648,
-  "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": 1797794323.033524
+  "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": 1797794323.033524,
+  "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/": 1797796683.4154103
  },
  "day_items": [
   {
@@ -260,6 +260,12 @@
    "title": "Дайджест Ходлера 2026: апокалипсис ИИ, цикл биткойнов оправдан, Трамп превосходит все",
    "summary": "Это был год больших ожиданий и разбитых мечтаний, когда индустрия биткойнов и криптовалют теперь боролась за само свое существование. Обзор Ходлера за 2026 год.",
    "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Швейцарский банк Swissquote подписывает транзакции Arc Mainnet с пост-квантовым алгоритмом NIST",
+   "summary": "Компания Taurus сохранила ключи в аппаратных модулях Thales, заявив, что версии SLH-DSA для MPC все еще находятся на ранней стадии исследований.",
+   "link": "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/"
   }
  ],
  "day": "2026-12-20",
@@ -487,6 +493,7 @@
   "the best way to launch a token in 2027",
   "is it cheaper to swap xrp for rlusd on base or the xrp ledger",
   "when can frances tax rules block a bitcoin withdrawal",
-  "hodlers digest 2026 ai apocalypse bitcoin cycle vindicated trump trumps everything"
+  "hodlers digest 2026 ai apocalypse bitcoin cycle vindicated trump trumps everything",
+  "swiss bank swissquote signs arc mainnet transactions with nist postquantum algorithm"
  ]
 }
