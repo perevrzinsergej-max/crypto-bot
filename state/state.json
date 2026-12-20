@@ -113,7 +113,8 @@
   "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458,
   "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913,
   "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797788654.3417737,
-  "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797791413.6234648
+  "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797791413.6234648,
+  "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": 1797794323.033524
  },
  "day_items": [
   {
@@ -253,6 +254,12 @@
    "title": "Когда налоговые правила Франции могут заблокировать вывод биткойнов?",
    "summary": "Крайний срок 1 января применяется к декларациям существующих клиентов, а два напоминания и 60-дневный период определяют, когда застрахованный поставщик должен заблокировать транзакции. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Дайджест Ходлера 2026: апокалипсис ИИ, цикл биткойнов оправдан, Трамп превосходит все",
+   "summary": "Это был год больших ожиданий и разбитых мечтаний, когда индустрия биткойнов и криптовалют теперь боролась за само свое существование. Обзор Ходлера за 2026 год.",
+   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything"
   }
  ],
  "day": "2026-12-20",
@@ -479,6 +486,7 @@
   "crypto presales will come back when buying early pays again",
   "the best way to launch a token in 2027",
   "is it cheaper to swap xrp for rlusd on base or the xrp ledger",
-  "when can frances tax rules block a bitcoin withdrawal"
+  "when can frances tax rules block a bitcoin withdrawal",
+  "hodlers digest 2026 ai apocalypse bitcoin cycle vindicated trump trumps everything"
  ]
 }
