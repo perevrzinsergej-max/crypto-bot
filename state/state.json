@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
   "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814,
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": 1797448978.9712377,
   "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525,
@@ -114,7 +113,8 @@
   "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi": 1797779380.4887488,
   "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458,
   "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913,
-  "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797788654.3417737
+  "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797788654.3417737,
+  "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797791413.6234648
  },
  "day_items": [
   {
@@ -248,6 +248,12 @@
    "title": "Что дешевле обменять XRP на RLUSD на Base или XRP Ledger?",
    "summary": "Моделирование пула из 5000 токенов дало обернутому XRP on Base преимущество в 5,24 RLUSD над XRP Ledger без учета затрат на сеть и доступ. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Когда налоговые правила Франции могут заблокировать вывод биткойнов?",
+   "summary": "Крайний срок 1 января применяется к декларациям существующих клиентов, а два напоминания и 60-дневный период определяют, когда застрахованный поставщик должен заблокировать транзакции. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/"
   }
  ],
  "day": "2026-12-20",
@@ -473,6 +479,7 @@
   "итоги недели крипторынок кыргызстана попал под санкции ес россия пересматривает налоги",
   "crypto presales will come back when buying early pays again",
   "the best way to launch a token in 2027",
-  "is it cheaper to swap xrp for rlusd on base or the xrp ledger"
+  "is it cheaper to swap xrp for rlusd on base or the xrp ledger",
+  "when can frances tax rules block a bitcoin withdrawal"
  ]
 }
