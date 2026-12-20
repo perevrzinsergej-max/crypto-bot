@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki": 1797410118.09152,
   "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu": 1797413685.5478423,
   "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln": 1797417038.5684695,
   "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/": 1797420464.407171,
@@ -112,7 +111,8 @@
   "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404,
   "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/": 1797745454.4886322,
   "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811,
-  "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072
+  "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072,
+  "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546
  },
  "day_items": [
   {
@@ -168,6 +168,12 @@
    "title": "Ни один запущенный в 2026 году мем-токен не достиг капитализации $1 млрд",
    "summary": "В 2026 году ни один новый мем-токен не смог достичь рыночной капитализации $1 млрд. Для сравнения: среди запущенных в 2025 году таких монет было четыре, а в 2024 — 10. Статистику опубликовала DWF Labs. При этом недостатка в новых токенах нет: на лаунчпадах Solana ежемесячно создается около миллиона монет.",
    "link": "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Anthropic ограничит возможности Claude в разработке ИИ из-за риска потери человеческого контроля",
+   "summary": "Anthropic ограничит использование следующей модели Claude Opus для исследований и предварительного обучения больших языковых моделей. Компания стремится сдержать распространение алгоритмов, способных ускорить разработку более мощных систем ИИ без увеличения вычислительных ресурсов.",
+   "link": "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/"
   }
  ],
  "day": "2026-12-20",
@@ -380,6 +386,7 @@
   "terras do kwon resurfaces as prison clip goes viral and sentencing typo sparks buzz",
   "why rlusd meets dubais new difc rule and usdts september reserves would fall short",
   "bnb price is more tied to binance flows than at any point since 2019",
-  "ни один запущенный в 2026 году мемтокен не достиг капитализации 1 млрд"
+  "ни один запущенный в 2026 году мемтокен не достиг капитализации 1 млрд",
+  "anthropic ограничит возможности claude в разработке ии изза риска потери человеческого контроля"
  ]
 }
