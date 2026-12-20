@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu": 1797413685.5478423,
   "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln": 1797417038.5684695,
   "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/": 1797420464.407171,
   "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/": 1797423190.9731915,
@@ -113,7 +112,8 @@
   "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811,
   "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072,
   "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546,
-  "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106
+  "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106,
+  "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522
  },
  "day_items": [
   {
@@ -181,6 +181,12 @@
    "title": "OpenAI представила доказательство ранговой части одной из задач тысячелетия",
    "summary": "OpenAI опубликовала препринт, в котором заявила о доказательстве ранговой части гипотезы Берча — Свиннертона-Дайера. Это одна из семи математических задач тысячелетия, за решение каждой из которых Институт Клэя обещает премию в $1 млн.",
    "link": "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Microsoft ускорит переход на постквантовую криптографию из-за прогресса ИИ",
+   "summary": "Microsoft намерена перевести критически важные продукты и сервисы на гибридную криптографию к концу 2027 года — на два года раньше первоначального плана. Об этом сообщил технический директор Microsoft Azure Марк Руссинович. Решение связано с новыми рисками: передовые ИИ-модели научились находить способы атаковать математические основы современной криптографии.",
+   "link": "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii"
   }
  ],
  "day": "2026-12-20",
@@ -395,6 +401,7 @@
   "bnb price is more tied to binance flows than at any point since 2019",
   "ни один запущенный в 2026 году мемтокен не достиг капитализации 1 млрд",
   "anthropic ограничит возможности claude в разработке ии изза риска потери человеческого контроля",
-  "openai представила доказательство ранговой части одной из задач тысячелетия"
+  "openai представила доказательство ранговой части одной из задач тысячелетия",
+  "microsoft ускорит переход на постквантовую криптографию изза прогресса ии"
  ]
 }
