@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/": 1797435464.1691968,
   "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565,
   "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868,
   "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
@@ -114,7 +113,8 @@
   "https://incrypted.com/shy-nachnet-sozdavat-sobstvennykh-preemnykov-prohnoz-ot-delphi-digital-na-2027-hod/": 1797768955.0639784,
   "https://incrypted.com/weekly-novyj-paket-sanktsyj-podschety-vzlomov-povyshennoe-vnymanye-k-nvidia-y-prognozy-ekspertov/": 1797772832.9969587,
   "https://incrypted.com/near-predstavyla-hlavnye-dostyzhenyya-ekosystemy-za-2026-hod/": 1797776532.187323,
-  "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi": 1797779380.4887488
+  "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi": 1797779380.4887488,
+  "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458
  },
  "day_items": [
   {
@@ -230,6 +230,12 @@
    "title": "Итоги недели: крипторынок Кыргызстана попал под санкции ЕС, Россия пересматривает налоги",
    "summary": "Биткоин удержался примерно на $47 000, ЕС ввел санкции против криптосектора Кыргызстана, Россия расширила налоговые обязанности участников рынка и другие события уходящей недели.",
    "link": "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi"
+  },
+  {
+   "source": "NewsBTC",
+   "title": "Предпродажа криптовалюты вернется при повторной покупке ранних платежей",
+   "summary": "Распределение монад в 100 долларов когда-то стоило 195 долларов. Затем цена упала до 24 долларов. Следующая команда, которая попросит покупателей прийти пораньше, должна объяснить, что они получат за такой риск.",
+   "link": "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/"
   }
  ],
  "day": "2026-12-20",
@@ -452,6 +458,7 @@
   "ши начнет создавать собственных преемников  прогноз от delphi digital на 2027 год",
   "weekly новый пакет санкций подсчеты взломов повышенное внимание к nvidia и прогнозы экспертов",
   "near представила главные достижения экосистемы за 2026 год",
-  "итоги недели крипторынок кыргызстана попал под санкции ес россия пересматривает налоги"
+  "итоги недели крипторынок кыргызстана попал под санкции ес россия пересматривает налоги",
+  "crypto presales will come back when buying early pays again"
  ]
 }
