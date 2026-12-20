@@ -113,7 +113,8 @@
   "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546,
   "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106,
   "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522,
-  "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/": 1797763347.6219556
+  "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/": 1797763347.6219556,
+  "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt": 1797765180.7167776
  },
  "day_items": [
   {
@@ -193,6 +194,12 @@
    "title": "Биткоин-ETF потеряли $902 млн, тогда как фонды Ethereum вернулись к притоку капитала",
    "summary": "Спотовые биткоин-ETF в США потеряли $902,33 млн, из которых $433,22 млн пришлись на IBIT от BlackRock. Ethereum-ETF привлекли $47,83 млн, а приток в ETHA достиг $100,39 млн. Среди альткоин-фондов больше всего средств получили HYPE-ETF — $9,84 млн.",
    "link": "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Биткоин-майнеры обеспечили себе в Техасе доступ к энергомощностям на 9,7 ГВт",
+   "summary": "Действующие и бывшие биткоин-майнинговые компании получили подтверждение статуса базовой нагрузки (Base Load) для проектов общей мощностью около 9,7 ГВт в Техасе. Это произошло в рамках первой масштабной проверки заявок на подключение крупных потребителей электроэнергии, сообщает TheEnergyMag.",
+   "link": "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt"
   }
  ],
  "day": "2026-12-20",
@@ -409,6 +416,7 @@
   "anthropic ограничит возможности claude в разработке ии изза риска потери человеческого контроля",
   "openai представила доказательство ранговой части одной из задач тысячелетия",
   "microsoft ускорит переход на постквантовую криптографию изза прогресса ии",
-  "биткоинetf потеряли 902 млн тогда как фонды ethereum вернулись к притоку капитала"
+  "биткоинetf потеряли 902 млн тогда как фонды ethereum вернулись к притоку капитала",
+  "биткоинмайнеры обеспечили себе в техасе доступ к энергомощностям на 97 гвт"
  ]
 }
