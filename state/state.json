@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/": 1797430162.955198,
   "https://forklog.com/news/certik-prizvala-zashhitit-bitkoiny-ot-kvantovyh-atak": 1797433085.462603,
   "https://incrypted.com/mayner-hut-8-peremestyl-bytkoyny-na-213-mln-yz-kredytnoho-zaloha-chto-yzvestno/": 1797435464.1691968,
   "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565,
@@ -114,7 +113,8 @@
   "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt": 1797765180.7167776,
   "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/": 1797767106.186329,
   "https://incrypted.com/shy-nachnet-sozdavat-sobstvennykh-preemnykov-prohnoz-ot-delphi-digital-na-2027-hod/": 1797768955.0639784,
-  "https://incrypted.com/weekly-novyj-paket-sanktsyj-podschety-vzlomov-povyshennoe-vnymanye-k-nvidia-y-prognozy-ekspertov/": 1797772832.9969587
+  "https://incrypted.com/weekly-novyj-paket-sanktsyj-podschety-vzlomov-povyshennoe-vnymanye-k-nvidia-y-prognozy-ekspertov/": 1797772832.9969587,
+  "https://incrypted.com/near-predstavyla-hlavnye-dostyzhenyya-ekosystemy-za-2026-hod/": 1797776532.187323
  },
  "day_items": [
   {
@@ -218,6 +218,12 @@
    "title": "Weekly: новый пакет санкций, подсчеты взломов, повышенное внимание к NVIDIA и прогнозы экспертов",
    "summary": "Редакция Incrypted подготовила для вас новый выпуск еженедельного дайджеста о ключевых событиях в сфере Web3 и ИИ. На этой неделе некоторые эксперты уже подвели промежуточные итоги 2026-го года, поделились своим мнением касательно ситуации на рынке и сделали определенные прогнозы.",
    "link": "https://incrypted.com/weekly-novyj-paket-sanktsyj-podschety-vzlomov-povyshennoe-vnymanye-k-nvidia-y-prognozy-ekspertov/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "NEAR представила главные достижения экосистемы за 2026 год",
+   "summary": "Совокупный объем операций через NEAR Intents превысил $45 млрд, а доход NEAR от комиссий достиг $14 млн. NEAR AI Cloud обрабатывает сотни миллиардов токенов ИИ-моделей в сутки. Сообщество NEAR одобрило постепенное сокращение максимальной годовой эмиссии токена с 2,5% до 1,6%. На I квартал 2027 года команда запланировала внедрение гибридной постквантовой защиты консенсуса.",
+   "link": "https://incrypted.com/near-predstavyla-hlavnye-dostyzhenyya-ekosystemy-za-2026-hod/"
   }
  ],
  "day": "2026-12-20",
@@ -438,6 +444,7 @@
   "биткоинмайнеры обеспечили себе в техасе доступ к энергомощностям на 97 гвт",
   "is bitcoin finally turning the corner santiment highlights a major shift",
   "ши начнет создавать собственных преемников  прогноз от delphi digital на 2027 год",
-  "weekly новый пакет санкций подсчеты взломов повышенное внимание к nvidia и прогнозы экспертов"
+  "weekly новый пакет санкций подсчеты взломов повышенное внимание к nvidia и прогнозы экспертов",
+  "near представила главные достижения экосистемы за 2026 год"
  ]
 }
