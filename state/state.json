@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://bits.media/ukhod-bitkoina-s-birzh-postavil-rekord-goda/": 1797451113.5636525,
-  "https://bits.media/u-spryatavshego-fermu-na-svoem-uchastke-maynera-otobrali-asic-i-dengi/": 1797453417.8712697,
   "https://bits.media/v-gruzii-snizhayut-nalog-dlya-izbrannykh-kriptokompaniy/": 1797456104.3711133,
   "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797458783.009802,
   "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866": 1797461057.76003,
@@ -114,7 +112,8 @@
   "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797788654.3417737,
   "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797791413.6234648,
   "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": 1797794323.033524,
-  "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/": 1797796683.4154103
+  "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/": 1797796683.4154103,
+  "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/": 1797799623.1411877
  },
  "day_items": [
   {
@@ -266,6 +265,12 @@
    "title": "Швейцарский банк Swissquote подписывает транзакции Arc Mainnet с пост-квантовым алгоритмом NIST",
    "summary": "Компания Taurus сохранила ключи в аппаратных модулях Thales, заявив, что версии SLH-DSA для MPC все еще находятся на ранней стадии исследований.",
    "link": "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "БЕНДЖИ Франклина Темплтона может переехать в Рождество. Могут ли инвесторы вывести деньги?",
+   "summary": "Сделка tZERO расширит доступ для соответствующих критериям клиентов-партнеров, а выплаты наличными будут осуществляться в соответствии с графиком работы фонда и промежуточными ограничениями. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/"
   }
  ],
  "day": "2026-12-20",
@@ -494,6 +499,7 @@
   "is it cheaper to swap xrp for rlusd on base or the xrp ledger",
   "when can frances tax rules block a bitcoin withdrawal",
   "hodlers digest 2026 ai apocalypse bitcoin cycle vindicated trump trumps everything",
-  "swiss bank swissquote signs arc mainnet transactions with nist postquantum algorithm"
+  "swiss bank swissquote signs arc mainnet transactions with nist postquantum algorithm",
+  "franklin templetons benji can move on christmas day can investors cash out"
  ]
 }
