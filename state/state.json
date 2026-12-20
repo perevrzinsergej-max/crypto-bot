@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude": 1797406327.6505408,
   "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki": 1797410118.09152,
   "https://forklog.com/news/strahovshhiki-otsenyat-kvantovye-riski-pri-prodlenii-polisov-kriptobiznesu": 1797413685.5478423,
   "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln": 1797417038.5684695,
@@ -112,7 +111,8 @@
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797722444.1374426,
   "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404,
   "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/": 1797745454.4886322,
-  "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811
+  "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811,
+  "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072
  },
  "day_items": [
   {
@@ -162,6 +162,12 @@
    "title": "Цена BNB более привязана к потокам Binance, чем когда-либо с 2019 года",
    "summary": "Связь BNB с потоками Binance достигла рекордного значения 0,81 18 декабря. Биржевые потоки остаются отрицательными, хотя отслеживаемые биткойн-активы Binance близки к своему пику.",
    "link": "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Ни один запущенный в 2026 году мем-токен не достиг капитализации $1 млрд",
+   "summary": "В 2026 году ни один новый мем-токен не смог достичь рыночной капитализации $1 млрд. Для сравнения: среди запущенных в 2025 году таких монет было четыре, а в 2024 — 10. Статистику опубликовала DWF Labs. При этом недостатка в новых токенах нет: на лаунчпадах Solana ежемесячно создается около миллиона монет.",
+   "link": "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd"
   }
  ],
  "day": "2026-12-20",
@@ -373,6 +379,7 @@
   "canton network activates postquantum signatures 11 days after fasttracking rollout",
   "terras do kwon resurfaces as prison clip goes viral and sentencing typo sparks buzz",
   "why rlusd meets dubais new difc rule and usdts september reserves would fall short",
-  "bnb price is more tied to binance flows than at any point since 2019"
+  "bnb price is more tied to binance flows than at any point since 2019",
+  "ни один запущенный в 2026 году мемтокен не достиг капитализации 1 млрд"
  ]
 }
