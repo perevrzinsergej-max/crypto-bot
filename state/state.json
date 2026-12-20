@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/": 1797420464.407171,
   "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/": 1797423190.9731915,
   "https://incrypted.com/v-turtsyy-arestovaly-devjat-chelovek-po-delu-o-rynkah-predskazanyj/": 1797426822.479921,
   "https://incrypted.com/pentahon-zaprosyl-50-mlrd-na-vychyslytelnye-moshchnosty-dlya-yy/": 1797430162.955198,
@@ -114,7 +113,8 @@
   "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106,
   "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522,
   "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/": 1797763347.6219556,
-  "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt": 1797765180.7167776
+  "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt": 1797765180.7167776,
+  "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/": 1797767106.186329
  },
  "day_items": [
   {
@@ -200,6 +200,12 @@
    "title": "Биткоин-майнеры обеспечили себе в Техасе доступ к энергомощностям на 9,7 ГВт",
    "summary": "Действующие и бывшие биткоин-майнинговые компании получили подтверждение статуса базовой нагрузки (Base Load) для проектов общей мощностью около 9,7 ГВт в Техасе. Это произошло в рамках первой масштабной проверки заявок на подключение крупных потребителей электроэнергии, сообщает TheEnergyMag.",
    "link": "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Биткойн наконец-то поворачивает за угол? Сантимент подчеркивает серьезный сдвиг",
+   "summary": "Квантовая паника стала предметом разговоров в мире криптовалют, и почти 70% разговоров были связаны с ней. Как ситуация меняется сейчас?",
+   "link": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/"
   }
  ],
  "day": "2026-12-20",
@@ -417,6 +423,7 @@
   "openai представила доказательство ранговой части одной из задач тысячелетия",
   "microsoft ускорит переход на постквантовую криптографию изза прогресса ии",
   "биткоинetf потеряли 902 млн тогда как фонды ethereum вернулись к притоку капитала",
-  "биткоинмайнеры обеспечили себе в техасе доступ к энергомощностям на 97 гвт"
+  "биткоинмайнеры обеспечили себе в техасе доступ к энергомощностям на 97 гвт",
+  "is bitcoin finally turning the corner santiment highlights a major shift"
  ]
 }
