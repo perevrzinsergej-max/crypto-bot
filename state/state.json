@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": 1797458783.009802,
   "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866": 1797461057.76003,
   "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/": 1797464912.578704,
   "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration": 1797471570.0231822,
@@ -113,7 +112,8 @@
   "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": 1797794323.033524,
   "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/": 1797796683.4154103,
   "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/": 1797799623.1411877,
-  "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797802551.9323637
+  "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797802551.9323637,
+  "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797805365.4245093
  },
  "day_items": [
   {
@@ -121,6 +121,12 @@
    "title": "Злоумышленник отчеканил два септиллиона фальшивых DOGE на мосту doge.gay и скрылся с 5 миллионами долларов",
    "summary": "Этот эксплойт присоединяется к недавней череде атак на мосты, в ходе которых злоумышленники чеканили огромное количество необеспеченных токенов и продавали их за настоящую криптовалюту.",
    "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+  },
+  {
+   "source": "The Block",
+   "title": "Акции ONDO упали на 14%, поскольку мать покойного основателя выиграла решение Делавэра в борьбе за контроль над фирмой по токенизации: WSJ",
+   "summary": "Цена токена Ondo упала почти на 14% за последние 24 часа, поскольку рынок реагирует на решение суда штата Делавэр.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
   }
  ],
  "day": "2026-12-21",
@@ -351,6 +357,7 @@
   "hodlers digest 2026 ai apocalypse bitcoin cycle vindicated trump trumps everything",
   "swiss bank swissquote signs arc mainnet transactions with nist postquantum algorithm",
   "franklin templetons benji can move on christmas day can investors cash out",
-  "attacker mints two septillion fake doge on dogegay bridge walks off with 5 million"
+  "attacker mints two septillion fake doge on dogegay bridge walks off with 5 million",
+  "ondo drops 14 as late founders mother wins delaware ruling in fight for control of tokenization firm wsj"
  ]
 }
