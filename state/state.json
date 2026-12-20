@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap/": 1797399240.2144163,
   "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/": 1797402147.4876757,
   "https://forklog.com/news/ai/anthropic-obnaruzhila-sluchai-sokrytiya-oshibok-modelyami-claude": 1797406327.6505408,
   "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki": 1797410118.09152,
@@ -112,7 +111,8 @@
   "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/": 1797719038.5853202,
   "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/": 1797720940.7163615,
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797722444.1374426,
-  "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404
+  "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404,
+  "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/": 1797745454.4886322
  },
  "day_items": [
   {
@@ -150,6 +150,12 @@
    "title": "До Квон из Terra снова всплывает, поскольку тюремный клип становится вирусным, а опечатка в приговоре вызывает ажиотаж",
    "summary": "Согласно федеральным данным, основатель Терры будет освобожден в 2031 году. Но вот его жизнь в тюрьме сейчас.",
    "link": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Почему RLUSD соответствует новому правилу DIFC Дубая, а сентябрьские резервы USDT окажутся недостаточными",
+   "summary": "RLUSD сохраняет свой существующий статус, поскольку DIFC проводит проверку резервов в определении, используемом для определенных платежей в стабильных монетах и ​​торговых расчетов. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/"
   }
  ],
  "day": "2026-12-20",
@@ -359,6 +365,7 @@
   "how solana lost market share even as its tokenized stock trading grew 28fold",
   "names emails and order details ledger warns customers of another security incident",
   "canton network activates postquantum signatures 11 days after fasttracking rollout",
-  "terras do kwon resurfaces as prison clip goes viral and sentencing typo sparks buzz"
+  "terras do kwon resurfaces as prison clip goes viral and sentencing typo sparks buzz",
+  "why rlusd meets dubais new difc rule and usdts september reserves would fall short"
  ]
 }
