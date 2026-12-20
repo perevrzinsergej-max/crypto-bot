@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln": 1797417038.5684695,
   "https://incrypted.com/gemini-dopustyla-prodazhu-bytkoynov-dlja-vypolnenyja-objazatelstv-pered-ynvestoramy/": 1797420464.407171,
   "https://incrypted.com/anthropic-openai-y-meta-raskryly-skhemu-verbovky-ynostrantsev-v-armyyu-rf-dlya-voyny-protyv-ukrayny-s-pomoshchyu-yy/": 1797423190.9731915,
   "https://incrypted.com/v-turtsyy-arestovaly-devjat-chelovek-po-delu-o-rynkah-predskazanyj/": 1797426822.479921,
@@ -113,7 +112,8 @@
   "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072,
   "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546,
   "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106,
-  "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522
+  "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522,
+  "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/": 1797763347.6219556
  },
  "day_items": [
   {
@@ -187,6 +187,12 @@
    "title": "Microsoft ускорит переход на постквантовую криптографию из-за прогресса ИИ",
    "summary": "Microsoft намерена перевести критически важные продукты и сервисы на гибридную криптографию к концу 2027 года — на два года раньше первоначального плана. Об этом сообщил технический директор Microsoft Azure Марк Руссинович. Решение связано с новыми рисками: передовые ИИ-модели научились находить способы атаковать математические основы современной криптографии.",
    "link": "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Биткоин-ETF потеряли $902 млн, тогда как фонды Ethereum вернулись к притоку капитала",
+   "summary": "Спотовые биткоин-ETF в США потеряли $902,33 млн, из которых $433,22 млн пришлись на IBIT от BlackRock. Ethereum-ETF привлекли $47,83 млн, а приток в ETHA достиг $100,39 млн. Среди альткоин-фондов больше всего средств получили HYPE-ETF — $9,84 млн.",
+   "link": "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/"
   }
  ],
  "day": "2026-12-20",
@@ -402,6 +408,7 @@
   "ни один запущенный в 2026 году мемтокен не достиг капитализации 1 млрд",
   "anthropic ограничит возможности claude в разработке ии изза риска потери человеческого контроля",
   "openai представила доказательство ранговой части одной из задач тысячелетия",
-  "microsoft ускорит переход на постквантовую криптографию изза прогресса ии"
+  "microsoft ускорит переход на постквантовую криптографию изза прогресса ии",
+  "биткоинetf потеряли 902 млн тогда как фонды ethereum вернулись к притоку капитала"
  ]
 }
