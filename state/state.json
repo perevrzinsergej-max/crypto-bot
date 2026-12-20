@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa": 1797437797.3055565,
   "https://incrypted.com/chetyre-shtata-ssha-podaly-ysk-protyv-openai-y-drugyh-yy-kompanyj/": 1797441136.2019868,
   "https://bits.media/ubytki-strategy-ot-vlozheniy-v-bitkoin-prevysili-kapitalizatsiyu-kompanii/": 1797443178.3437614,
   "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw": 1797445881.0494814,
@@ -114,7 +113,8 @@
   "https://incrypted.com/weekly-novyj-paket-sanktsyj-podschety-vzlomov-povyshennoe-vnymanye-k-nvidia-y-prognozy-ekspertov/": 1797772832.9969587,
   "https://incrypted.com/near-predstavyla-hlavnye-dostyzhenyya-ekosystemy-za-2026-hod/": 1797776532.187323,
   "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi": 1797779380.4887488,
-  "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458
+  "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458,
+  "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913
  },
  "day_items": [
   {
@@ -236,6 +236,12 @@
    "title": "Предпродажа криптовалюты вернется при повторной покупке ранних платежей",
    "summary": "Распределение монад в 100 долларов когда-то стоило 195 долларов. Затем цена упала до 24 долларов. Следующая команда, которая попросит покупателей прийти пораньше, должна объяснить, что они получат за такой риск.",
    "link": "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Лучший способ запустить токен в 2027 году",
+   "summary": "Мой совет по запуску токена в 2027 году — размещать его на меньшем количестве бирж и поддерживать каждую из них должным образом. По моему опыту, две или три хорошо обслуживаемые площадки часто служат трейдерам лучше, чем десять площадок с низкой торговлей. Многие основатели по-прежнему хотят запустить как можно более широкую деятельность.",
+   "link": "https://cryptoslate.com/token-launch-2027-fewer-exchanges/"
   }
  ],
  "day": "2026-12-20",
@@ -459,6 +465,7 @@
   "weekly новый пакет санкций подсчеты взломов повышенное внимание к nvidia и прогнозы экспертов",
   "near представила главные достижения экосистемы за 2026 год",
   "итоги недели крипторынок кыргызстана попал под санкции ес россия пересматривает налоги",
-  "crypto presales will come back when buying early pays again"
+  "crypto presales will come back when buying early pays again",
+  "the best way to launch a token in 2027"
  ]
 }
