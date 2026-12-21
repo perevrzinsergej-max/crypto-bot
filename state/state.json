@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918,
   "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917,
   "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/": 1797542943.483135,
   "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824,
@@ -109,7 +108,8 @@
   "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276,
   "https://cointelegraph-ru.com/news/crypto-news-21-dec": 1797878118.9021742,
   "https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/": 1797881264.7623155,
-  "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/": 1797883748.891436
+  "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/": 1797883748.891436,
+  "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797886297.4821708
  },
  "day_items": [
   {
@@ -237,6 +237,12 @@
    "title": "Кийосаки объяснил свои покупки-продажи биткоина рекомендациями ютуберов",
    "summary": "Автор книги «Богатый папа, бедный папа» Роберт Кийосаки (Robert Kiyosaki) рассказал, как тратит время и деньги на образование, слушая рекомендации ютуб-блогеров, «которых уважает». Продавший все свои криптоактивы две недели назад, когда биткоин торговался около $46 500, писатель-инвестор заверил, что не разорился на этих сделках.",
    "link": "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "JPMorgan расширяет услуги по депозитам на блокчейне для японских банков",
+   "summary": "Этот шаг расширяет доступ к Kinexys в Японии, где JPMorgan ранее уже предлагал корпоративным клиентам платежи на основе блокчейна.",
+   "link": "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders"
   }
  ],
  "day": "2026-12-21",
@@ -487,6 +493,7 @@
   "что будет если сатоши переместит 50 млрд в биткоинах адам бэк дал прогноз",
   "что произошло сегодня в криптоиндустрии",
   "россиянка познакомилась с криптоинвестором и потеряла 14 млн рублей",
-  "кийосаки объяснил свои покупкипродажи биткоина рекомендациями ютуберов"
+  "кийосаки объяснил свои покупкипродажи биткоина рекомендациями ютуберов",
+  "jpmorgan расширяет услуги по депозитам на блокчейне для японских банков"
  ]
 }
