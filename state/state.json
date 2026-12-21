@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/v-es-predupredili-o-roste-chisla-avtonomnyh-ii-atak": 1797512417.2472315,
   "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/": 1797515777.2352953,
   "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln": 1797518449.6808414,
   "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/": 1797521071.215992,
@@ -110,7 +109,8 @@
   "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov": 1797845592.3545508,
   "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/": 1797849134.4520552,
   "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/": 1797852547.7010398,
-  "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911
+  "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
+  "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244
  },
  "day_items": [
   {
@@ -184,6 +184,12 @@
    "title": "Квантовая угроза биткоину ослабевает: аналитики рассказали, сколько BTC находится в зоне риска",
    "summary": "Доля биткоинов, потенциально уязвимых для квантовых атак, впервые за несколько лет опустилась ниже 30%. Редакция Cointelegraph RU разбирается, почему держатели перемещают BTC, как это снижает квантовые риски и какую роль в этом сыграли крупнейшие криптобиржи.",
    "link": "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny"
+  },
+  {
+   "source": "Incrypted",
+   "title": "СМИ узнали о сокращении расходов KuCoin на фоне санкций ЕС",
+   "summary": "По данным Wu Blockchain, KuCoin отменила годовые премии для всех сотрудников. Вознаграждение топ-менеджмента биржи сократят на 30%. Решение связано с включением компании в 22-й пакет санкций ЕС против России. Последние данные о резервах KuCoin свидетельствуют о покрытии обязательств перед клиентами по четырем основным активам.",
+   "link": "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/"
   }
  ],
  "day": "2026-12-21",
@@ -425,6 +431,7 @@
   "майкл сэйлор выступил против принудительной квантовой миграции биткоинов",
   "топ10 за неделю starknet и venice token возглавили рейтинги роста криптовалют за 7 дней",
   "биткоин остается в боковике а ethereum привлек капитал в etf  трейдер оценил сценарии движения рынка",
-  "квантовая угроза биткоину ослабевает аналитики рассказали сколько btc находится в зоне риска"
+  "квантовая угроза биткоину ослабевает аналитики рассказали сколько btc находится в зоне риска",
+  "сми узнали о сокращении расходов kucoin на фоне санкций ес"
  ]
 }
