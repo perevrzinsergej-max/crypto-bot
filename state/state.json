@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/uchenyy-sumel-atakovat-blokcheyn-bitkoina-pri-pomoshchi-chatgpt-bez-kvantovogo-kompyutera/": 1797487765.259222,
   "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939,
   "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747,
   "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671,
@@ -112,7 +111,8 @@
   "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/": 1797808049.3865087,
   "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797819005.2738838,
   "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797828761.4323359,
-  "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej": 1797832354.058183
+  "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej": 1797832354.058183,
+  "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln": 1797836526.7371123
  },
  "day_items": [
   {
@@ -150,6 +150,12 @@
    "title": "WSJ: мать покойного основателя Ondo выиграла суд за контроль над компанией",
    "summary": "По данным Wall Street Journal, 18 декабря Канцлерский суд Делавэра постановил, что Кэтлин Оллман, мать покойного основателя Ondo Finance Натана Оллмана, правомерно назначила себя CEO и сформировала совет директоров. Согласно решению, Иэн де Боде, который возглавил фирму после смерти основателя в мае, лишился всех постов в Ondo.",
    "link": "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Хакер выпустил 2 септиллиона поддельных DOGE и похитил $5 млн",
+   "summary": "20 декабря неизвестный выпустил септиллион (единица с 24 нулями) поддельных токенов DOGE через кроссчейн-мост doge.gay. Совокупный ущерб составил около $4,9 млн, подсчитали в The Block.",
+   "link": "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln"
   }
  ],
  "day": "2026-12-21",
@@ -385,6 +391,7 @@
   "armstrong says coinbase is no longer just a crypto company and bets on ai agents",
   "microsoft ceo warns ai risks tipping the scales in favor of hackers",
   "michael saylor sees no case for forcing bitcoin holders to migrate",
-  "wsj мать покойного основателя ondo выиграла суд за контроль над компанией"
+  "wsj мать покойного основателя ondo выиграла суд за контроль над компанией",
+  "хакер выпустил 2 септиллиона поддельных doge и похитил 5 млн"
  ]
 }
