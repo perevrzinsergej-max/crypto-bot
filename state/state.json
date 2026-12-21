@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797547399.171212,
   "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474,
   "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453,
   "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": 1797552997.2656853,
@@ -108,7 +107,8 @@
   "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/": 1797883748.891436,
   "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797886297.4821708,
   "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797888619.9415064,
-  "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797891314.510836
+  "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797891314.510836,
+  "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/": 1797893705.6235185
  },
  "day_items": [
   {
@@ -122,6 +122,12 @@
    "title": "Конгресс США принял закон о запрете ставок на войну и смерть на рынках прогнозов",
    "summary": "Двухпартийный закон DEATH BETS направляется на подпись президенту Дональду Трампу, а игровые группы предупреждают, что он может подорвать полномочия штатов и племен в сфере ставок на спорт.",
    "link": "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "KuCoin Chaos: отсутствие бонусов по итогам года и сокращение заработной платы руководителей на 30% (отчет)",
+   "summary": "Сотрудники KuCoin потеряют бонусы по итогам 2026 года, поскольку биржа вводит меры по сокращению расходов в сложной операционной среде.",
+   "link": "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/"
   }
  ],
  "day": "2026-12-22",
@@ -375,6 +381,7 @@
   "кийосаки объяснил свои покупкипродажи биткоина рекомендациями ютуберов",
   "jpmorgan расширяет услуги по депозитам на блокчейне для японских банков",
   "модели ии сомневаются что агентские платежи получат распространение в 2027 году",
-  "конгресс сша принял закон о запрете ставок на войну и смерть на рынках прогнозов"
+  "конгресс сша принял закон о запрете ставок на войну и смерть на рынках прогнозов",
+  "kucoin chaos no yearend bonuses and 30 pay cut for executives report"
  ]
 }
