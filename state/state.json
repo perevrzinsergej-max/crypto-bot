@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824,
   "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797547399.171212,
   "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474,
   "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453,
@@ -108,7 +107,8 @@
   "https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/": 1797881264.7623155,
   "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/": 1797883748.891436,
   "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797886297.4821708,
-  "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797888619.9415064
+  "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797888619.9415064,
+  "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797891314.510836
  },
  "day_items": [
   {
@@ -116,6 +116,12 @@
    "title": "Модели ИИ сомневаются, что агентские платежи получат распространение в 2027 году",
    "summary": "Исследование HashKey и ученых из Гонконга указывает на неопределенность в отношении спроса со стороны бизнеса, регулярного использования и экономии средств благодаря автономным платежам.",
    "link": "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Конгресс США принял закон о запрете ставок на войну и смерть на рынках прогнозов",
+   "summary": "Двухпартийный закон DEATH BETS направляется на подпись президенту Дональду Трампу, а игровые группы предупреждают, что он может подорвать полномочия штатов и племен в сфере ставок на спорт.",
+   "link": "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death"
   }
  ],
  "day": "2026-12-22",
@@ -368,6 +374,7 @@
   "россиянка познакомилась с криптоинвестором и потеряла 14 млн рублей",
   "кийосаки объяснил свои покупкипродажи биткоина рекомендациями ютуберов",
   "jpmorgan расширяет услуги по депозитам на блокчейне для японских банков",
-  "модели ии сомневаются что агентские платежи получат распространение в 2027 году"
+  "модели ии сомневаются что агентские платежи получат распространение в 2027 году",
+  "конгресс сша принял закон о запрете ставок на войну и смерть на рынках прогнозов"
  ]
 }
