@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": 1797536174.513838,
   "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918,
   "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917,
@@ -109,7 +108,8 @@
   "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
   "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665,
   "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276,
-  "https://cointelegraph-ru.com/news/crypto-news-21-dec": 1797878118.9021742
+  "https://cointelegraph-ru.com/news/crypto-news-21-dec": 1797878118.9021742,
+  "https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/": 1797881264.7623155
  },
  "day_items": [
   {
@@ -225,6 +225,12 @@
    "title": "Что произошло сегодня в криптоиндустрии",
    "summary": "Биткоин опустился ниже $46 000, доля потенциально уязвимых для квантовых атак монет сократилась до 27,9%, а Майкл Сэйлор выступил против принудительной миграции BTC. Редакция Cointelegraph RU собрала главные события криптоиндустрии за 21 декабря 2026 года.",
    "link": "https://cointelegraph-ru.com/news/crypto-news-21-dec"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Россиянка познакомилась с криптоинвестором и потеряла 1,4 млн рублей",
+   "summary": "Безработная жительница Нижнего Новгорода два года назад познакомилась с мужчиной. Он назвался криптоинвестором и уговорил россиянку заняться криптоинвестициями. Женщина потеряла на этом около 1,4 млн рублей.",
+   "link": "https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/"
   }
  ],
  "day": "2026-12-21",
@@ -473,6 +479,7 @@
   "bitmine достигла цели по накоплению 5 от предложения ethereum",
   "биткоинразработчик предложил еще один план квантовой защиты",
   "что будет если сатоши переместит 50 млрд в биткоинах адам бэк дал прогноз",
-  "что произошло сегодня в криптоиндустрии"
+  "что произошло сегодня в криптоиндустрии",
+  "россиянка познакомилась с криптоинвестором и потеряла 14 млн рублей"
  ]
 }
