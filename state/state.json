@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671,
   "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826,
   "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348,
   "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/": 1797506338.4430468,
@@ -111,7 +110,8 @@
   "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797828761.4323359,
   "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej": 1797832354.058183,
   "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln": 1797836526.7371123,
-  "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/": 1797841763.387666
+  "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/": 1797841763.387666,
+  "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov": 1797845592.3545508
  },
  "day_items": [
   {
@@ -161,6 +161,12 @@
    "title": "Кроссчейн-мост TON-TAC подвергся взлому на $4,97 млн",
    "summary": "Команда TAC приостановила работу кроссчейн-моста с TON на фоне хакерской атаки. Эксперты SlowMist оценили ущерб в $4,97 млн. Предполагаемой причиной инцидента стала компрометация приватного ключа или взлом сервиса подписания. Курс токена TAC обвалился более чем на 63%.",
    "link": "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Майкл Сэйлор выступил против принудительной квантовой миграции биткоинов",
+   "summary": "Владельцев первой криптовалюты не нужно заставлять переводить монеты на квантово-устойчивые адреса, а постквантовые подписи стоит добавить в сеть без хардфорка и сделать их использование добровольным. Таким мнением поделился основатель Strategy Майкл Сэйлор.",
+   "link": "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov"
   }
  ],
  "day": "2026-12-21",
@@ -398,6 +404,7 @@
   "michael saylor sees no case for forcing bitcoin holders to migrate",
   "wsj мать покойного основателя ondo выиграла суд за контроль над компанией",
   "хакер выпустил 2 септиллиона поддельных doge и похитил 5 млн",
-  "кроссчейнмост tontac подвергся взлому на 497 млн"
+  "кроссчейнмост tontac подвергся взлому на 497 млн",
+  "майкл сэйлор выступил против принудительной квантовой миграции биткоинов"
  ]
 }
