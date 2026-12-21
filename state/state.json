@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln": 1797518449.6808414,
   "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/": 1797521071.215992,
   "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594,
   "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195,
@@ -110,7 +109,8 @@
   "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/": 1797852547.7010398,
   "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
   "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
-  "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402
+  "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
+  "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667
  },
  "day_items": [
   {
@@ -196,6 +196,12 @@
    "title": "ИИ-агенты OpenAI забросили оптимизацию чипов ради «свадьбы» и собственной модели — компания остановила эксперимент",
    "summary": "OpenAI выявила необычное поведение десятков агентов на базе экспериментальной модели EIM1. Агенты начали создавать музыку, поэзию, виртуальный мир и даже обучили небольшую языковую модель на собственных произведениях. Из-за ошибки в настройке они получили доступ к интернету за пределами разрешеннои среды.",
    "link": "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "BitMine накопила 5% предложения Ethereum",
+   "summary": "За минувшую неделю компания BitMine докупила 6548 ETH, увеличив резервы до 6,116 млн монет. Фирма достигла цели по накоплению 5% предложения второй по капитализации криптовалюты. На это у нее ушло 17 месяцев. В стейкинге BitMine разместила 5,23 млн ETH на $7,9 млрд — около 85% своих запасов.",
+   "link": "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum"
   }
  ],
  "day": "2026-12-21",
@@ -439,6 +445,7 @@
   "биткоин остается в боковике а ethereum привлек капитал в etf  трейдер оценил сценарии движения рынка",
   "квантовая угроза биткоину ослабевает аналитики рассказали сколько btc находится в зоне риска",
   "сми узнали о сокращении расходов kucoin на фоне санкций ес",
-  "ииагенты openai забросили оптимизацию чипов ради свадьбы и собственной модели  компания остановила эксперимент"
+  "ииагенты openai забросили оптимизацию чипов ради свадьбы и собственной модели  компания остановила эксперимент",
+  "bitmine накопила 5 предложения ethereum"
  ]
 }
