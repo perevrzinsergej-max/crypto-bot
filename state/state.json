@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361,
   "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626,
   "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": 1797536174.513838,
@@ -109,7 +108,8 @@
   "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
   "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
   "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
-  "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665
+  "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665,
+  "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276
  },
  "day_items": [
   {
@@ -213,6 +213,12 @@
    "title": "Биткоин-разработчик предложил еще один план квантовой защиты",
    "summary": "Разработчик Bitcoin Core Джеймс О’Бирн представил Hashstone — альтернативный вариант постквантового обновления сети первой криптовалюты. Инициатива позволит сохранить привычный способ подписания транзакций даже после перехода на новые адреса.",
    "link": "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Что будет, если Сатоши переместит $50 млрд в биткоинах? Адам Бэк дал прогноз",
+   "summary": "Глава Blockstream Адам Бэк допустил, что создатель биткоина Сатоши Накамото однажды переведет свои монеты, которые не трогал с первых лет существования сети. Редакция Cointelegraph RU разбирается, почему криптограф не верит в версию о потере доступа к кошелькам Накамото и как возможное перемещение его BTC может повлиять на рынок.",
+   "link": "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi"
   }
  ],
  "day": "2026-12-21",
@@ -459,6 +465,7 @@
   "ииагенты openai забросили оптимизацию чипов ради свадьбы и собственной модели  компания остановила эксперимент",
   "bitmine накопила 5 предложения ethereum",
   "bitmine достигла цели по накоплению 5 от предложения ethereum",
-  "биткоинразработчик предложил еще один план квантовой защиты"
+  "биткоинразработчик предложил еще один план квантовой защиты",
+  "что будет если сатоши переместит 50 млрд в биткоинах адам бэк дал прогноз"
  ]
 }
