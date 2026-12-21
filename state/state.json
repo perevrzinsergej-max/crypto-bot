@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626,
   "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": 1797536174.513838,
   "https://bits.media/kucoin-obzhaluet-sanktsii-evrosoyuza/": 1797538504.090918,
@@ -109,7 +108,8 @@
   "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
   "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
   "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665,
-  "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276
+  "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276,
+  "https://cointelegraph-ru.com/news/crypto-news-21-dec": 1797878118.9021742
  },
  "day_items": [
   {
@@ -219,6 +219,12 @@
    "title": "Что будет, если Сатоши переместит $50 млрд в биткоинах? Адам Бэк дал прогноз",
    "summary": "Глава Blockstream Адам Бэк допустил, что создатель биткоина Сатоши Накамото однажды переведет свои монеты, которые не трогал с первых лет существования сети. Редакция Cointelegraph RU разбирается, почему криптограф не верит в версию о потере доступа к кошелькам Накамото и как возможное перемещение его BTC может повлиять на рынок.",
    "link": "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Что произошло сегодня в криптоиндустрии",
+   "summary": "Биткоин опустился ниже $46 000, доля потенциально уязвимых для квантовых атак монет сократилась до 27,9%, а Майкл Сэйлор выступил против принудительной миграции BTC. Редакция Cointelegraph RU собрала главные события криптоиндустрии за 21 декабря 2026 года.",
+   "link": "https://cointelegraph-ru.com/news/crypto-news-21-dec"
   }
  ],
  "day": "2026-12-21",
@@ -466,6 +472,7 @@
   "bitmine накопила 5 предложения ethereum",
   "bitmine достигла цели по накоплению 5 от предложения ethereum",
   "биткоинразработчик предложил еще один план квантовой защиты",
-  "что будет если сатоши переместит 50 млрд в биткоинах адам бэк дал прогноз"
+  "что будет если сатоши переместит 50 млрд в биткоинах адам бэк дал прогноз",
+  "что произошло сегодня в криптоиндустрии"
  ]
 }
