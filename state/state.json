@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797540935.4762917,
-  "https://bits.media/nazvan-razmer-bitkoin-rezervov-tether-/": 1797542943.483135,
   "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797545179.21824,
   "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797547399.171212,
   "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797549232.5500474,
@@ -109,143 +107,18 @@
   "https://cointelegraph-ru.com/news/crypto-news-21-dec": 1797878118.9021742,
   "https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/": 1797881264.7623155,
   "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/": 1797883748.891436,
-  "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797886297.4821708
+  "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797886297.4821708,
+  "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797888619.9415064
  },
  "day_items": [
   {
-   "source": "The Block",
-   "title": "Злоумышленник отчеканил два септиллиона фальшивых DOGE на мосту doge.gay и скрылся с 5 миллионами долларов",
-   "summary": "Этот эксплойт присоединяется к недавней череде атак на мосты, в ходе которых злоумышленники чеканили огромное количество необеспеченных токенов и продавали их за настоящую криптовалюту.",
-   "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
-  },
-  {
-   "source": "The Block",
-   "title": "Акции ONDO упали на 14%, поскольку мать покойного основателя выиграла решение Делавэра в борьбе за контроль над фирмой по токенизации: WSJ",
-   "summary": "Цена токена Ondo упала почти на 14% за последние 24 часа, поскольку рынок реагирует на решение суда штата Делавэр.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Армстронг говорит, что Coinbase «больше не просто криптовалютная компания» и делает ставку на агентов искусственного интеллекта",
-   "summary": "Станет ли Coinbase «доверенным финансовым счетом для агентской экономики»?",
-   "link": "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Генеральный директор Microsoft предупреждает, что ИИ рискует склонить чашу весов в пользу хакеров",
-   "summary": "Сатья Наделла предупредил, что предприятия могут быть вынуждены тратить больше средств на кибербезопасность каждый раз, когда лаборатория искусственного интеллекта выпускает более мощную модель.",
-   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Майкл Сейлор не видит «никаких оснований» для принуждения держателей биткоина к миграции",
-   "summary": "Сейлор заявил, что до квантовой атаки на Биткоин еще далеко, и у биткоин-энтузиастов будет достаточно времени, чтобы добровольно перевести свои средства.",
-   "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate"
-  },
-  {
-   "source": "ForkLog",
-   "title": "WSJ: мать покойного основателя Ondo выиграла суд за контроль над компанией",
-   "summary": "По данным Wall Street Journal, 18 декабря Канцлерский суд Делавэра постановил, что Кэтлин Оллман, мать покойного основателя Ondo Finance Натана Оллмана, правомерно назначила себя CEO и сформировала совет директоров. Согласно решению, Иэн де Боде, который возглавил фирму после смерти основателя в мае, лишился всех постов в Ondo.",
-   "link": "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Хакер выпустил 2 септиллиона поддельных DOGE и похитил $5 млн",
-   "summary": "20 декабря неизвестный выпустил септиллион (единица с 24 нулями) поддельных токенов DOGE через кроссчейн-мост doge.gay. Совокупный ущерб составил около $4,9 млн, подсчитали в The Block.",
-   "link": "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Кроссчейн-мост TON-TAC подвергся взлому на $4,97 млн",
-   "summary": "Команда TAC приостановила работу кроссчейн-моста с TON на фоне хакерской атаки. Эксперты SlowMist оценили ущерб в $4,97 млн. Предполагаемой причиной инцидента стала компрометация приватного ключа или взлом сервиса подписания. Курс токена TAC обвалился более чем на 63%.",
-   "link": "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Майкл Сэйлор выступил против принудительной квантовой миграции биткоинов",
-   "summary": "Владельцев первой криптовалюты не нужно заставлять переводить монеты на квантово-устойчивые адреса, а постквантовые подписи стоит добавить в сеть без хардфорка и сделать их использование добровольным. Таким мнением поделился основатель Strategy Майкл Сэйлор.",
-   "link": "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Топ-10 за неделю: Starknet и Venice Token возглавили рейтинги роста криптовалют за 7 дней",
-   "summary": "По данным CoinMarketCap, лидером недельного роста стал Starknet, который прибавил 31,13%. CoinGecko поставил на первое место Venice Token с приростом 27,7%. В оба рейтинга вошли MORPHO, ENA, LIT, WLD, TAO и PUMP. За последние семь дней некоторые активы крипторынка показали уверенный рост.",
-   "link": "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Биткоин остается в боковике, а Ethereum привлек капитал в ETF — трейдер оценил сценарии движения рынка",
-   "summary": "Биткоин продолжает торговаться в боковом диапазоне, а отток из спотовых ETF за неделю достиг $902 млн. Открытый интерес по биткоину вырос до 113 800 контрактов, указывая на накопление позиций с кредитным плечом. Спотовые Ethereum-ETF впервые за 12 недель зафиксировали приток капитала. Индекс доллара обновил максимум на 106,650, сохранив восходящую структуру.",
-   "link": "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/"
-  },
-  {
    "source": "Cointelegraph RU",
-   "title": "Квантовая угроза биткоину ослабевает: аналитики рассказали, сколько BTC находится в зоне риска",
-   "summary": "Доля биткоинов, потенциально уязвимых для квантовых атак, впервые за несколько лет опустилась ниже 30%. Редакция Cointelegraph RU разбирается, почему держатели перемещают BTC, как это снижает квантовые риски и какую роль в этом сыграли крупнейшие криптобиржи.",
-   "link": "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny"
-  },
-  {
-   "source": "Incrypted",
-   "title": "СМИ узнали о сокращении расходов KuCoin на фоне санкций ЕС",
-   "summary": "По данным Wu Blockchain, KuCoin отменила годовые премии для всех сотрудников. Вознаграждение топ-менеджмента биржи сократят на 30%. Решение связано с включением компании в 22-й пакет санкций ЕС против России. Последние данные о резервах KuCoin свидетельствуют о покрытии обязательств перед клиентами по четырем основным активам.",
-   "link": "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "ИИ-агенты OpenAI забросили оптимизацию чипов ради «свадьбы» и собственной модели — компания остановила эксперимент",
-   "summary": "OpenAI выявила необычное поведение десятков агентов на базе экспериментальной модели EIM1. Агенты начали создавать музыку, поэзию, виртуальный мир и даже обучили небольшую языковую модель на собственных произведениях. Из-за ошибки в настройке они получили доступ к интернету за пределами разрешеннои среды.",
-   "link": "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "BitMine накопила 5% предложения Ethereum",
-   "summary": "За минувшую неделю компания BitMine докупила 6548 ETH, увеличив резервы до 6,116 млн монет. Фирма достигла цели по накоплению 5% предложения второй по капитализации криптовалюты. На это у нее ушло 17 месяцев. В стейкинге BitMine разместила 5,23 млн ETH на $7,9 млрд — около 85% своих запасов.",
-   "link": "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum"
-  },
-  {
-   "source": "Incrypted",
-   "title": "BitMine достигла цели по накоплению 5% от предложения Ethereum",
-   "summary": "BitMine приобрела еще 6548 ETH за неделю. Компания достигла цели по накоплению 5% от общего предложения Ethereum за 17 месяцев. Совокупная стоимость активов организации достигла $9,8 млрд. Том Ли указал на перспективы Ethereum на фоне развития агентного ИИ и токенизации.",
-   "link": "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Биткоин-разработчик предложил еще один план квантовой защиты",
-   "summary": "Разработчик Bitcoin Core Джеймс О’Бирн представил Hashstone — альтернативный вариант постквантового обновления сети первой криптовалюты. Инициатива позволит сохранить привычный способ подписания транзакций даже после перехода на новые адреса.",
-   "link": "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Что будет, если Сатоши переместит $50 млрд в биткоинах? Адам Бэк дал прогноз",
-   "summary": "Глава Blockstream Адам Бэк допустил, что создатель биткоина Сатоши Накамото однажды переведет свои монеты, которые не трогал с первых лет существования сети. Редакция Cointelegraph RU разбирается, почему криптограф не верит в версию о потере доступа к кошелькам Накамото и как возможное перемещение его BTC может повлиять на рынок.",
-   "link": "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Что произошло сегодня в криптоиндустрии",
-   "summary": "Биткоин опустился ниже $46 000, доля потенциально уязвимых для квантовых атак монет сократилась до 27,9%, а Майкл Сэйлор выступил против принудительной миграции BTC. Редакция Cointelegraph RU собрала главные события криптоиндустрии за 21 декабря 2026 года.",
-   "link": "https://cointelegraph-ru.com/news/crypto-news-21-dec"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Россиянка познакомилась с криптоинвестором и потеряла 1,4 млн рублей",
-   "summary": "Безработная жительница Нижнего Новгорода два года назад познакомилась с мужчиной. Он назвался криптоинвестором и уговорил россиянку заняться криптоинвестициями. Женщина потеряла на этом около 1,4 млн рублей.",
-   "link": "https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Кийосаки объяснил свои покупки-продажи биткоина рекомендациями ютуберов",
-   "summary": "Автор книги «Богатый папа, бедный папа» Роберт Кийосаки (Robert Kiyosaki) рассказал, как тратит время и деньги на образование, слушая рекомендации ютуб-блогеров, «которых уважает». Продавший все свои криптоактивы две недели назад, когда биткоин торговался около $46 500, писатель-инвестор заверил, что не разорился на этих сделках.",
-   "link": "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "JPMorgan расширяет услуги по депозитам на блокчейне для японских банков",
-   "summary": "Этот шаг расширяет доступ к Kinexys в Японии, где JPMorgan ранее уже предлагал корпоративным клиентам платежи на основе блокчейна.",
-   "link": "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders"
+   "title": "Модели ИИ сомневаются, что агентские платежи получат распространение в 2027 году",
+   "summary": "Исследование HashKey и ученых из Гонконга указывает на неопределенность в отношении спроса со стороны бизнеса, регулярного использования и экономии средств благодаря автономным платежам.",
+   "link": "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027"
   }
  ],
- "day": "2026-12-21",
+ "day": "2026-12-22",
  "last_digest": "2026-12-21",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -494,6 +367,7 @@
   "что произошло сегодня в криптоиндустрии",
   "россиянка познакомилась с криптоинвестором и потеряла 14 млн рублей",
   "кийосаки объяснил свои покупкипродажи биткоина рекомендациями ютуберов",
-  "jpmorgan расширяет услуги по депозитам на блокчейне для японских банков"
+  "jpmorgan расширяет услуги по депозитам на блокчейне для японских банков",
+  "модели ии сомневаются что агентские платежи получат распространение в 2027 году"
  ]
 }
