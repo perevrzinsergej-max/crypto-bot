@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826,
   "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348,
   "https://incrypted.com/derstar-uchastvuem-v-testnete-opcionnoj-birzhi/": 1797506338.4430468,
   "https://incrypted.com/ponad-7-mlrd-vidtoku-z-bitkoyn-etf-i-obval-na-50-u-2026-rotsi-holovni-vysnovky-bloomberg/": 1797509034.9931579,
@@ -111,7 +110,8 @@
   "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej": 1797832354.058183,
   "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln": 1797836526.7371123,
   "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/": 1797841763.387666,
-  "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov": 1797845592.3545508
+  "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov": 1797845592.3545508,
+  "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/": 1797849134.4520552
  },
  "day_items": [
   {
@@ -167,6 +167,12 @@
    "title": "Майкл Сэйлор выступил против принудительной квантовой миграции биткоинов",
    "summary": "Владельцев первой криптовалюты не нужно заставлять переводить монеты на квантово-устойчивые адреса, а постквантовые подписи стоит добавить в сеть без хардфорка и сделать их использование добровольным. Таким мнением поделился основатель Strategy Майкл Сэйлор.",
    "link": "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Топ-10 за неделю: Starknet и Venice Token возглавили рейтинги роста криптовалют за 7 дней",
+   "summary": "По данным CoinMarketCap, лидером недельного роста стал Starknet, который прибавил 31,13%. CoinGecko поставил на первое место Venice Token с приростом 27,7%. В оба рейтинга вошли MORPHO, ENA, LIT, WLD, TAO и PUMP. За последние семь дней некоторые активы крипторынка показали уверенный рост.",
+   "link": "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/"
   }
  ],
  "day": "2026-12-21",
@@ -405,6 +411,7 @@
   "wsj мать покойного основателя ondo выиграла суд за контроль над компанией",
   "хакер выпустил 2 септиллиона поддельных doge и похитил 5 млн",
   "кроссчейнмост tontac подвергся взлому на 497 млн",
-  "майкл сэйлор выступил против принудительной квантовой миграции биткоинов"
+  "майкл сэйлор выступил против принудительной квантовой миграции биткоинов",
+  "топ10 за неделю starknet и venice token возглавили рейтинги роста криптовалют за 7 дней"
  ]
 }
