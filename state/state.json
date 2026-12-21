@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/": 1797521071.215992,
-  "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594,
   "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195,
   "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361,
   "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626,
@@ -110,7 +108,8 @@
   "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
   "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
   "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
-  "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667
+  "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
+  "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218
  },
  "day_items": [
   {
@@ -202,6 +201,12 @@
    "title": "BitMine накопила 5% предложения Ethereum",
    "summary": "За минувшую неделю компания BitMine докупила 6548 ETH, увеличив резервы до 6,116 млн монет. Фирма достигла цели по накоплению 5% предложения второй по капитализации криптовалюты. На это у нее ушло 17 месяцев. В стейкинге BitMine разместила 5,23 млн ETH на $7,9 млрд — около 85% своих запасов.",
    "link": "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum"
+  },
+  {
+   "source": "Incrypted",
+   "title": "BitMine достигла цели по накоплению 5% от предложения Ethereum",
+   "summary": "BitMine приобрела еще 6548 ETH за неделю. Компания достигла цели по накоплению 5% от общего предложения Ethereum за 17 месяцев. Совокупная стоимость активов организации достигла $9,8 млрд. Том Ли указал на перспективы Ethereum на фоне развития агентного ИИ и токенизации.",
+   "link": "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/"
   }
  ],
  "day": "2026-12-21",
@@ -446,6 +451,7 @@
   "квантовая угроза биткоину ослабевает аналитики рассказали сколько btc находится в зоне риска",
   "сми узнали о сокращении расходов kucoin на фоне санкций ес",
   "ииагенты openai забросили оптимизацию чипов ради свадьбы и собственной модели  компания остановила эксперимент",
-  "bitmine накопила 5 предложения ethereum"
+  "bitmine накопила 5 предложения ethereum",
+  "bitmine достигла цели по накоплению 5 от предложения ethereum"
  ]
 }
