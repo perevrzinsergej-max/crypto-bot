@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/": 1797515777.2352953,
   "https://forklog.com/sud-odobril-prodazhu-platformy-character-ai-za-25-mln": 1797518449.6808414,
   "https://incrypted.com/demokraty-ssha-predstavyly-byll-o-pravakh-v-sfere-yy/": 1797521071.215992,
   "https://incrypted.com/ceo-strategy-dopustyl-perehod-bytkoyna-na-postkvantovuju-kryptografyju-v-nachale-2027-goda/": 1797523593.1396594,
@@ -110,7 +109,8 @@
   "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/": 1797849134.4520552,
   "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/": 1797852547.7010398,
   "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
-  "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244
+  "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
+  "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402
  },
  "day_items": [
   {
@@ -190,6 +190,12 @@
    "title": "СМИ узнали о сокращении расходов KuCoin на фоне санкций ЕС",
    "summary": "По данным Wu Blockchain, KuCoin отменила годовые премии для всех сотрудников. Вознаграждение топ-менеджмента биржи сократят на 30%. Решение связано с включением компании в 22-й пакет санкций ЕС против России. Последние данные о резервах KuCoin свидетельствуют о покрытии обязательств перед клиентами по четырем основным активам.",
    "link": "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "ИИ-агенты OpenAI забросили оптимизацию чипов ради «свадьбы» и собственной модели — компания остановила эксперимент",
+   "summary": "OpenAI выявила необычное поведение десятков агентов на базе экспериментальной модели EIM1. Агенты начали создавать музыку, поэзию, виртуальный мир и даже обучили небольшую языковую модель на собственных произведениях. Из-за ошибки в настройке они получили доступ к интернету за пределами разрешеннои среды.",
+   "link": "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/"
   }
  ],
  "day": "2026-12-21",
@@ -432,6 +438,7 @@
   "топ10 за неделю starknet и venice token возглавили рейтинги роста криптовалют за 7 дней",
   "биткоин остается в боковике а ethereum привлек капитал в etf  трейдер оценил сценарии движения рынка",
   "квантовая угроза биткоину ослабевает аналитики рассказали сколько btc находится в зоне риска",
-  "сми узнали о сокращении расходов kucoin на фоне санкций ес"
+  "сми узнали о сокращении расходов kucoin на фоне санкций ес",
+  "ииагенты openai забросили оптимизацию чипов ради свадьбы и собственной модели  компания остановила эксперимент"
  ]
 }
