@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797482213.0761442,
   "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/": 1797485127.791279,
   "https://bits.media/uchenyy-sumel-atakovat-blokcheyn-bitkoina-pri-pomoshchi-chatgpt-bez-kvantovogo-kompyutera/": 1797487765.259222,
   "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939,
@@ -112,7 +111,8 @@
   "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797802551.9323637,
   "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797805365.4245093,
   "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/": 1797808049.3865087,
-  "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797819005.2738838
+  "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797819005.2738838,
+  "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797828761.4323359
  },
  "day_items": [
   {
@@ -138,6 +138,12 @@
    "title": "Генеральный директор Microsoft предупреждает, что ИИ рискует склонить чашу весов в пользу хакеров",
    "summary": "Сатья Наделла предупредил, что предприятия могут быть вынуждены тратить больше средств на кибербезопасность каждый раз, когда лаборатория искусственного интеллекта выпускает более мощную модель.",
    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Майкл Сейлор не видит «никаких оснований» для принуждения держателей биткоина к миграции",
+   "summary": "Сейлор заявил, что до квантовой атаки на Биткоин еще далеко, и у биткоин-энтузиастов будет достаточно времени, чтобы добровольно перевести свои средства.",
+   "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate"
   }
  ],
  "day": "2026-12-21",
@@ -371,6 +377,7 @@
   "attacker mints two septillion fake doge on dogegay bridge walks off with 5 million",
   "ondo drops 14 as late founders mother wins delaware ruling in fight for control of tokenization firm wsj",
   "armstrong says coinbase is no longer just a crypto company and bets on ai agents",
-  "microsoft ceo warns ai risks tipping the scales in favor of hackers"
+  "microsoft ceo warns ai risks tipping the scales in favor of hackers",
+  "michael saylor sees no case for forcing bitcoin holders to migrate"
  ]
 }
