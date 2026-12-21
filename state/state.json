@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/fbr-hakery-poluchili-dostup-k-zakrytym-kvantovym-issledovaniyam": 1797526344.046195,
   "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p": 1797528435.6014361,
   "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/": 1797530504.1049626,
   "https://bits.media/muzhchina-poteryal-0-5-mln-pensionnykh-nakopleniy-na-kriptoinvestitsiyakh/": 1797533651.9464395,
@@ -109,7 +108,8 @@
   "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
   "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
   "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
-  "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218
+  "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
+  "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665
  },
  "day_items": [
   {
@@ -207,6 +207,12 @@
    "title": "BitMine достигла цели по накоплению 5% от предложения Ethereum",
    "summary": "BitMine приобрела еще 6548 ETH за неделю. Компания достигла цели по накоплению 5% от общего предложения Ethereum за 17 месяцев. Совокупная стоимость активов организации достигла $9,8 млрд. Том Ли указал на перспективы Ethereum на фоне развития агентного ИИ и токенизации.",
    "link": "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Биткоин-разработчик предложил еще один план квантовой защиты",
+   "summary": "Разработчик Bitcoin Core Джеймс О’Бирн представил Hashstone — альтернативный вариант постквантового обновления сети первой криптовалюты. Инициатива позволит сохранить привычный способ подписания транзакций даже после перехода на новые адреса.",
+   "link": "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity"
   }
  ],
  "day": "2026-12-21",
@@ -452,6 +458,7 @@
   "сми узнали о сокращении расходов kucoin на фоне санкций ес",
   "ииагенты openai забросили оптимизацию чипов ради свадьбы и собственной модели  компания остановила эксперимент",
   "bitmine накопила 5 предложения ethereum",
-  "bitmine достигла цели по накоплению 5 от предложения ethereum"
+  "bitmine достигла цели по накоплению 5 от предложения ethereum",
+  "биткоинразработчик предложил еще один план квантовой защиты"
  ]
 }
