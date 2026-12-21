@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah": 1797491352.7259939,
-  "https://incrypted.com/analytyky-otsenyly-perspektyvy-bytkoyna-pered-khalvynhom-2028-hoda/": 1797494873.763747,
   "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva": 1797497958.4671,
   "https://incrypted.com/zcash-vnedryla-ustoychyvye-k-kvantovym-atakam-prozrachnye-adresa-v-ramkakh-obnovlenyya-nu8/": 1797500774.7041826,
   "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/": 1797503693.6392348,
@@ -112,7 +110,8 @@
   "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797819005.2738838,
   "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797828761.4323359,
   "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej": 1797832354.058183,
-  "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln": 1797836526.7371123
+  "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln": 1797836526.7371123,
+  "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/": 1797841763.387666
  },
  "day_items": [
   {
@@ -156,6 +155,12 @@
    "title": "Хакер выпустил 2 септиллиона поддельных DOGE и похитил $5 млн",
    "summary": "20 декабря неизвестный выпустил септиллион (единица с 24 нулями) поддельных токенов DOGE через кроссчейн-мост doge.gay. Совокупный ущерб составил около $4,9 млн, подсчитали в The Block.",
    "link": "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Кроссчейн-мост TON-TAC подвергся взлому на $4,97 млн",
+   "summary": "Команда TAC приостановила работу кроссчейн-моста с TON на фоне хакерской атаки. Эксперты SlowMist оценили ущерб в $4,97 млн. Предполагаемой причиной инцидента стала компрометация приватного ключа или взлом сервиса подписания. Курс токена TAC обвалился более чем на 63%.",
+   "link": "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/"
   }
  ],
  "day": "2026-12-21",
@@ -392,6 +397,7 @@
   "microsoft ceo warns ai risks tipping the scales in favor of hackers",
   "michael saylor sees no case for forcing bitcoin holders to migrate",
   "wsj мать покойного основателя ondo выиграла суд за контроль над компанией",
-  "хакер выпустил 2 септиллиона поддельных doge и похитил 5 млн"
+  "хакер выпустил 2 септиллиона поддельных doge и похитил 5 млн",
+  "кроссчейнмост tontac подвергся взлому на 497 млн"
  ]
 }
