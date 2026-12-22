@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/": 1797637293.7481208,
   "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/": 1797642844.3635588,
   "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/": 1797645656.2876875,
   "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/": 1797648732.766259,
@@ -104,7 +103,8 @@
   "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797971224.0521815,
   "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness": 1797976211.9179783,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": 1797978641.5151486,
-  "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981351.2191715
+  "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981351.2191715,
+  "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797983944.0796087
  },
  "day_items": [
   {
@@ -124,6 +124,12 @@
    "title": "Криптобиржа Paribu приостановила вывод средств после инцидента с горячим кошельком",
    "summary": "Основатель Paribu Ясин Орал заявил, что средства клиентов находятся в безопасности, а большинство активов хранится в холодных кошельках.",
    "link": "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Stripe переносит свой бизнес по производству стейблкоинов в банк с правилами о том, кто может обналичивать их",
+   "summary": "OCC разрешил Bridge перемещать резервы и обязательства, тогда как доступ к долларам зависит от условий эмитента и использования держателями услуг вывода средств. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/"
   }
  ],
  "day": "2026-12-23",
@@ -405,6 +411,7 @@
   "разговоры о продаже coindesk появились спустя три года после приобретения bullish",
   "alloc init releases epoque witness encryption for postquantum bitcoin privacy",
   "bitcoin price soars past 48000 as traders point to anthropics claude notes on quantum defenses",
-  "криптобиржа paribu приостановила вывод средств после инцидента с горячим кошельком"
+  "криптобиржа paribu приостановила вывод средств после инцидента с горячим кошельком",
+  "stripe is moving its stablecoin business into a bank with rules on who can cash out"
  ]
 }
