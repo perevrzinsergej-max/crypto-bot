@@ -105,7 +105,8 @@
   "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/": 1797953372.6836958,
   "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij": 1797956562.3998005,
   "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka": 1797959720.4221838,
-  "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": 1797962277.6724622
+  "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": 1797962277.6724622,
+  "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/": 1797964939.9842591
  },
  "day_items": [
   {
@@ -251,6 +252,12 @@
    "title": "Торговля биткоином в период Рождества: что 5-летние данные говорят инвесторам",
    "summary": "Низкое количество депозитов не всегда является хорошей новостью для быков. Это может означать лишь то, что во время праздников меньше людей торгуют.",
    "link": "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Бутерин предложил способ управлять средствами одновременно в нескольких кошельках",
+   "summary": "Сооснователь Эфириума Виталик Бутерин предложил способ управлять средствами в нескольких кошельках и протоколах конфиденциальности через единый набор правил, не раскрывающий связь между этими кошельками и хранящимися там средствами.",
+   "link": "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/"
   }
  ],
  "day": "2026-12-22",
@@ -526,6 +533,7 @@
   "японская daiwa securities планирует запустить торговлю криптоактивами для институциональных клиентов в 2027 году",
   "гонконг ужесточил требования к безопасности криптокомпаний",
   "fda ускорит проверку иивакцины от рака",
-  "bitcoin christmas trading what 5 years of data tell investors"
+  "bitcoin christmas trading what 5 years of data tell investors",
+  "бутерин предложил способ управлять средствами одновременно в нескольких кошельках"
  ]
 }
