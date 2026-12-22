@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797551107.022453,
   "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": 1797552997.2656853,
   "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": 1797557516.4469876,
   "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797560671.3707862,
@@ -108,7 +107,8 @@
   "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797888619.9415064,
   "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797891314.510836,
   "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/": 1797893705.6235185,
-  "https://cointelegraph-ru.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797895626.7511356
+  "https://cointelegraph-ru.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797895626.7511356,
+  "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/": 1797897631.456932
  },
  "day_items": [
   {
@@ -134,6 +134,12 @@
    "title": "Число киберинцидентов в европейских банках удвоилось — ЕЦБ предупреждает о рисках ИИ и криптовалют",
    "summary": "Представитель ЕЦБ предупредила, что достижения в области ИИ делают кибератаки более изощренными, и призвала создать специализированный общеевропейский орган по кибербезопасности.",
    "link": "https://cointelegraph-ru.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Как токенизированные субстандартные автокредиты на сумму 200 миллионов долларов стали поддержкой облигаций с рейтингом АА",
+   "summary": "Agora использовала рынок онлайн-кредитования Fig для краткосрочного финансирования, в то время как автотраст выпускал векселя, обеспеченные кредитами на сумму около 200 миллионов долларов. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/"
   }
  ],
  "day": "2026-12-22",
@@ -389,6 +395,7 @@
   "модели ии сомневаются что агентские платежи получат распространение в 2027 году",
   "конгресс сша принял закон о запрете ставок на войну и смерть на рынках прогнозов",
   "kucoin chaos no yearend bonuses and 30 pay cut for executives report",
-  "число киберинцидентов в европейских банках удвоилось  ецб предупреждает о рисках ии и криптовалют"
+  "число киберинцидентов в европейских банках удвоилось  ецб предупреждает о рисках ии и криптовалют",
+  "how 200 million in tokenized subprime auto loans came to back aarated bonds"
  ]
 }
