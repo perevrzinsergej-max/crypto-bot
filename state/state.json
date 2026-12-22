@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/": 1797633192.0630016,
-  "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/": 1797635490.624132,
   "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/": 1797637293.7481208,
   "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/": 1797642844.3635588,
   "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/": 1797645656.2876875,
@@ -105,7 +103,8 @@
   "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968006.2967741,
   "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797971224.0521815,
   "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness": 1797976211.9179783,
-  "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": 1797978641.5151486
+  "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": 1797978641.5151486,
+  "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981351.2191715
  },
  "day_items": [
   {
@@ -119,6 +118,12 @@
    "title": "Цена биткойнов взлетела выше $48 000, поскольку трейдеры указывают на заметки Клода Anthropic о квантовой защите",
    "summary": "Журнал «Биткойн» Цена биткойнов взлетела выше 48 000 долларов, поскольку трейдеры указывают на заметки Клода Anthropic о квантовой защите. Цена биткойнов выросла с 45 502,09 долларов в 15:24. по восточноевропейскому времени до более чем 48 000 долларов в 17:00. ET, поскольку трейдеры связали ралли с криптографическими заметками Anthropic, написанными Клодом.",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Криптобиржа Paribu приостановила вывод средств после инцидента с горячим кошельком",
+   "summary": "Основатель Paribu Ясин Орал заявил, что средства клиентов находятся в безопасности, а большинство активов хранится в холодных кошельках.",
+   "link": "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
   }
  ],
  "day": "2026-12-23",
@@ -399,6 +404,7 @@
   "vaneck вступает в гонку за резервы стейблкоинов накануне запуска genius act",
   "разговоры о продаже coindesk появились спустя три года после приобретения bullish",
   "alloc init releases epoque witness encryption for postquantum bitcoin privacy",
-  "bitcoin price soars past 48000 as traders point to anthropics claude notes on quantum defenses"
+  "bitcoin price soars past 48000 as traders point to anthropics claude notes on quantum defenses",
+  "криптобиржа paribu приостановила вывод средств после инцидента с горячим кошельком"
  ]
 }
