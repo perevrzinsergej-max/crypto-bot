@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": 1797557516.4469876,
   "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797560671.3707862,
   "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": 1797563601.1732244,
   "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/": 1797566325.1108859,
@@ -108,7 +107,8 @@
   "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/": 1797893705.6235185,
   "https://cointelegraph-ru.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797895626.7511356,
   "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/": 1797897631.456932,
-  "https://cointelegraph-ru.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797901038.070119
+  "https://cointelegraph-ru.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": 1797901038.070119,
+  "https://cointelegraph-ru.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears": 1797904545.4773726
  },
  "day_items": [
   {
@@ -146,6 +146,12 @@
    "title": "Поставщик биткоин-кошельков Casa предупреждает о фишинге после утечки данных клиентов",
    "summary": "В число раскрытых данных вошли адреса электронной почты и сведения о подписках, но не конфиденциальная персональная информация, такая как номера телефонов и адреса.",
    "link": "https://cointelegraph-ru.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Банки Бангладеш начинают восстанавливать онлайн-сервисы после опасений кибератак",
+   "summary": "Десятки кредиторов приостановили или ограничили цифровые банковские услуги в качестве меры предосторожности, однако центральный банк заявил, что о крупных кибератаках или финансовых потерях не сообщалось.",
+   "link": "https://cointelegraph-ru.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears"
   }
  ],
  "day": "2026-12-22",
@@ -403,6 +409,7 @@
   "kucoin chaos no yearend bonuses and 30 pay cut for executives report",
   "число киберинцидентов в европейских банках удвоилось  ецб предупреждает о рисках ии и криптовалют",
   "how 200 million in tokenized subprime auto loans came to back aarated bonds",
-  "поставщик биткоинкошельков casa предупреждает о фишинге после утечки данных клиентов"
+  "поставщик биткоинкошельков casa предупреждает о фишинге после утечки данных клиентов",
+  "банки бангладеш начинают восстанавливать онлайнсервисы после опасений кибератак"
  ]
 }
