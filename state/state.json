@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/mercado-bitcoin-vozobnovila-vyvod-kriptovalyut-cherez-poltora-mesyatsa-posle-vzloma": 1797581668.3757985,
   "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794,
   "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/": 1797587727.730702,
   "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/": 1797590141.7994735,
@@ -106,7 +105,8 @@
   "https://cointelegraph-ru.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797913860.8141015,
   "https://cryptopotato.com/xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling/": 1797917415.4470367,
   "https://bits.media/investory-bitkoin-etf-nashli-prichinu-prodat-pai-s-ubytkom/": 1797920418.9433382,
-  "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov": 1797925234.363332
+  "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov": 1797925234.363332,
+  "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/": 1797928418.5195956
  },
  "day_items": [
   {
@@ -180,6 +180,12 @@
    "title": "Где искать аирдропы: сервисы, критерии отбора и как не попасть на мошенников",
    "summary": "Аирдропы остаются одним из немногих способов получить криптовалюту, не покупая ее. Конец года – горячий сезон: проекты закрывают кампании и спешат раздать токены до 2027 года. Но времена, когда монеты сыпались на всех подряд, прошли: требования ужесточились, а мошенников стало больше.",
    "link": "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Роберт Кийосаки пояснил продажу биткоина на пике и назвал его «деньгами людей»",
+   "summary": "Роберт Кийосаки заявил, что продал биткоин на пике рынка и избежал потерь во время последующего обвала. Он назвал криптовалюту «деньгами людей», а золото и серебро — «деньгами Бога». По словам инвестора, финансовая свобода зависит не от размера капитала, а от дохода, который покрывает расходы на жизнь.",
+   "link": "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/"
   }
  ],
  "day": "2026-12-22",
@@ -443,6 +449,7 @@
   "bitgo выиграла дело на 100 млн у galaxy digital изза сорвавшегося слияния",
   "xrp whales go quiet on binance but does it mean less selling",
   "инвесторы биткоинetf нашли причину продать паи с убытком",
-  "где искать аирдропы сервисы критерии отбора и как не попасть на мошенников"
+  "где искать аирдропы сервисы критерии отбора и как не попасть на мошенников",
+  "роберт кийосаки пояснил продажу биткоина на пике и назвал его деньгами людей"
  ]
 }
