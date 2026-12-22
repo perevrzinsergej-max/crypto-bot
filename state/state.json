@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/": 1797609812.757711,
   "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793,
   "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892,
   "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962,
@@ -105,7 +104,8 @@
   "https://cointelegraph-ru.com/magazine/sam-altman-bunker": 1797943378.172059,
   "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning": 1797947091.0882785,
   "https://incrypted.com/kvantovaya-kapitulyaciya/": 1797949951.9412007,
-  "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/": 1797953372.6836958
+  "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/": 1797953372.6836958,
+  "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij": 1797956562.3998005
  },
  "day_items": [
   {
@@ -233,6 +233,12 @@
    "title": "Японская Daiwa Securities планирует запустить торговлю криптоактивами для институциональных клиентов в 2027 году",
    "summary": "Daiwa Securities Group планирует выйти на рынок торговли криптоактивами для институциональных инвесторов в 2027 году. Компания готовит инфраструктуру с прицелом на возможный запуск спотовых крипто-ETF в Японии в 2028 году. В январе 2027 года Daiwa Securities планирует присоединиться к отраслевой ассоциации и начать процедуру регистрации у регулятора.",
    "link": "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Гонконг ужесточил требования к безопасности криптокомпаний",
+   "summary": "Комиссия по ценным бумагам и фьючерсам Гонконга (SFC) потребовала прекратить предоставление услуг по выводу криптовалют от компаний, неспособных гарантировать безопасность средств клиентов на всех этапах операции. Поводом стала серия взломов криптоброкеров, повлекших потерю клиентских активов.",
+   "link": "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij"
   }
  ],
  "day": "2026-12-22",
@@ -505,6 +511,7 @@
   "развлечения для богатых сэм альтман потратил 30 млн на ранчо с возможным бункером",
   "госдума рф одобрила уголовное наказание за незаконный майнинг",
   "квантовая капитуляция",
-  "японская daiwa securities планирует запустить торговлю криптоактивами для институциональных клиентов в 2027 году"
+  "японская daiwa securities планирует запустить торговлю криптоактивами для институциональных клиентов в 2027 году",
+  "гонконг ужесточил требования к безопасности криптокомпаний"
  ]
 }
