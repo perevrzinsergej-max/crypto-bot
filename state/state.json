@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/": 1797590141.7994735,
   "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln": 1797592729.7192981,
   "https://forklog.com/news/ai/wsj-oshibki-v-raspoznavanii-lits-cherez-ii-priveli-k-arestu-16-nevinovnyh-zhitelej-ssha": 1797595451.2079818,
   "https://forklog.com/mistral-ai-vypustila-dve-modeli-pyatogo-pokoleniya-s-uchastiem-nvidia": 1797598937.3817668,
@@ -106,7 +105,8 @@
   "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov": 1797925234.363332,
   "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/": 1797928418.5195956,
   "https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/": 1797931781.2380667,
-  "https://cointelegraph-ru.com/news/online-schkola-chatgpt": 1797934845.87345
+  "https://cointelegraph-ru.com/news/online-schkola-chatgpt": 1797934845.87345,
+  "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln": 1797937858.83942
  },
  "day_items": [
   {
@@ -198,6 +198,12 @@
    "title": "ChatGPT вместо преподавателя: онлайн-школу обязали выплатить клиентке почти 100 тысяч рублей",
    "summary": "Жительница Ростовской области купила курс по созданию контента с персональной поддержкой наставника, но вместо специалиста получала ответы от ChatGPT. Суд признал информацию об услуге недостоверной и обязал владелицу московской онлайн-школы выплатить клиентке почти 99 тысяч рублей.",
    "link": "https://cointelegraph-ru.com/news/online-schkola-chatgpt"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Суд обязал Galaxy Digital выплатить BitGo $100 млн",
+   "summary": "Канцлерский суд штата Делавэр признал неправомерным расторжение сделки по покупке криптокастодиана BitGo за $1,2 млрд в 2022 году. Galaxy Digital ссылалась на несоответствие финансовой отчетности условиям договора. Суд отклонил этот аргумент и присудил BitGo $100 млн компенсации с начислением процентов с 12 августа 2022 года.",
+   "link": "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln"
   }
  ],
  "day": "2026-12-22",
@@ -464,6 +470,7 @@
   "где искать аирдропы сервисы критерии отбора и как не попасть на мошенников",
   "роберт кийосаки пояснил продажу биткоина на пике и назвал его деньгами людей",
   "blockchain forum 2027 объединит криптоиндустрию банки и регуляторов",
-  "chatgpt вместо преподавателя онлайншколу обязали выплатить клиентке почти 100 тысяч рублей"
+  "chatgpt вместо преподавателя онлайншколу обязали выплатить клиентке почти 100 тысяч рублей",
+  "суд обязал galaxy digital выплатить bitgo 100 млн"
  ]
 }
