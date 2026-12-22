@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi": 1797602362.4281359,
   "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln": 1797605071.0360634,
   "https://incrypted.com/v-river-otsynyly-rysk-dlya-182-mln-btc-dazhe-posle-perekhoda-na-postkvantovuyu-kryptohrafyyu/": 1797607490.7588043,
   "https://incrypted.com/bitget-poluchyla-polnuju-lytsenzyju-vara-v-dubae-y-sozdast-regyonalnyj-ynnovatsyonnyj-hab/": 1797609812.757711,
@@ -106,7 +105,8 @@
   "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln": 1797937858.83942,
   "https://cointelegraph-ru.com/news/rossia-zakon-o-maininge": 1797940428.916758,
   "https://cointelegraph-ru.com/magazine/sam-altman-bunker": 1797943378.172059,
-  "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning": 1797947091.0882785
+  "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning": 1797947091.0882785,
+  "https://incrypted.com/kvantovaya-kapitulyaciya/": 1797949951.9412007
  },
  "day_items": [
   {
@@ -222,6 +222,12 @@
    "title": "Госдума РФ одобрила уголовное наказание за незаконный майнинг",
    "summary": "Депутаты приняли во втором и третьем чтениях законопроект об уголовной ответственности за незаконную добычу криптовалют и деятельность операторов майнинговой инфраструктуры. Ответственность предусмотрена при причинении крупного ущерба или получении дохода в крупном размере. При отягчающих обстоятельствах максимальное наказание составит пять лет лишения свободы.",
    "link": "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Квантовая капитуляция",
+   "summary": "«Криптотвиттер» — удивительное место. Там обитают самые образованные и всесторонне развитые люди в мире. Они безупречно разбираются в эпидемиологии, геополитике, военном деле, геймдеве и, как выяснилось совсем недавно, в криптографии.",
+   "link": "https://incrypted.com/kvantovaya-kapitulyaciya/"
   }
  ],
  "day": "2026-12-22",
@@ -492,6 +498,7 @@
   "суд обязал galaxy digital выплатить bitgo 100 млн",
   "госдума россии одобрила уголовные сроки и штрафы за нелегальный майнинг что дальше",
   "развлечения для богатых сэм альтман потратил 30 млн на ранчо с возможным бункером",
-  "госдума рф одобрила уголовное наказание за незаконный майнинг"
+  "госдума рф одобрила уголовное наказание за незаконный майнинг",
+  "квантовая капитуляция"
  ]
 }
