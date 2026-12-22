@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/block-dzheka-dorsi-priznala-narusheniya-aml-pravil-v-cash-app": 1797584587.748794,
   "https://incrypted.com/ethereum-vyros-do-1500-na-fone-optimizma-investorov-po-povodu-kvantovoj-bezopasnosti-santiment/": 1797587727.730702,
   "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/": 1797590141.7994735,
   "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln": 1797592729.7192981,
@@ -106,7 +105,8 @@
   "https://cryptopotato.com/xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling/": 1797917415.4470367,
   "https://bits.media/investory-bitkoin-etf-nashli-prichinu-prodat-pai-s-ubytkom/": 1797920418.9433382,
   "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov": 1797925234.363332,
-  "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/": 1797928418.5195956
+  "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/": 1797928418.5195956,
+  "https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/": 1797931781.2380667
  },
  "day_items": [
   {
@@ -186,6 +186,12 @@
    "title": "Роберт Кийосаки пояснил продажу биткоина на пике и назвал его «деньгами людей»",
    "summary": "Роберт Кийосаки заявил, что продал биткоин на пике рынка и избежал потерь во время последующего обвала. Он назвал криптовалюту «деньгами людей», а золото и серебро — «деньгами Бога». По словам инвестора, финансовая свобода зависит не от размера капитала, а от дохода, который покрывает расходы на жизнь.",
    "link": "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Blockchain Forum 2027 объединит криптоиндустрию, банки и регуляторов",
+   "summary": "28 и 29 апреля 2027 года в Москве состоится Blockchain Forum 2027, крупнейшее в России и одно из крупнейших в мире событий в сфере криптовалют, Web3, майнинга и цифровых активов.",
+   "link": "https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/"
   }
  ],
  "day": "2026-12-22",
@@ -450,6 +456,7 @@
   "xrp whales go quiet on binance but does it mean less selling",
   "инвесторы биткоинetf нашли причину продать паи с убытком",
   "где искать аирдропы сервисы критерии отбора и как не попасть на мошенников",
-  "роберт кийосаки пояснил продажу биткоина на пике и назвал его деньгами людей"
+  "роберт кийосаки пояснил продажу биткоина на пике и назвал его деньгами людей",
+  "blockchain forum 2027 объединит криптоиндустрию банки и регуляторов"
  ]
 }
