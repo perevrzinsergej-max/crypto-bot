@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu": 1797612383.9569793,
   "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797616755.2528892,
   "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962,
   "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205,
@@ -105,7 +104,8 @@
   "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning": 1797947091.0882785,
   "https://incrypted.com/kvantovaya-kapitulyaciya/": 1797949951.9412007,
   "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/": 1797953372.6836958,
-  "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij": 1797956562.3998005
+  "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij": 1797956562.3998005,
+  "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka": 1797959720.4221838
  },
  "day_items": [
   {
@@ -239,6 +239,12 @@
    "title": "Гонконг ужесточил требования к безопасности криптокомпаний",
    "summary": "Комиссия по ценным бумагам и фьючерсам Гонконга (SFC) потребовала прекратить предоставление услуг по выводу криптовалют от компаний, неспособных гарантировать безопасность средств клиентов на всех этапах операции. Поводом стала серия взломов криптоброкеров, повлекших потерю клиентских активов.",
    "link": "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij"
+  },
+  {
+   "source": "ForkLog",
+   "title": "FDA ускорит проверку ИИ-вакцины от рака",
+   "summary": "22 декабря фармкомпания Merck и разработчик мРНК-препаратов Moderna сообщили, что FDA рассмотрит их вакцину от меланомы, агрессивного рака кожи, в ускоренном порядке. Решение ждут до 28 июня 2027 года: на такую процедуру отвели шесть месяцев вместо обычных десяти.",
+   "link": "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka"
   }
  ],
  "day": "2026-12-22",
@@ -512,6 +518,7 @@
   "госдума рф одобрила уголовное наказание за незаконный майнинг",
   "квантовая капитуляция",
   "японская daiwa securities планирует запустить торговлю криптоактивами для институциональных клиентов в 2027 году",
-  "гонконг ужесточил требования к безопасности криптокомпаний"
+  "гонконг ужесточил требования к безопасности криптокомпаний",
+  "fda ускорит проверку иивакцины от рака"
  ]
 }
