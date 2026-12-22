@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/wsj-oshibki-v-raspoznavanii-lits-cherez-ii-priveli-k-arestu-16-nevinovnyh-zhitelej-ssha": 1797595451.2079818,
   "https://forklog.com/mistral-ai-vypustila-dve-modeli-pyatogo-pokoleniya-s-uchastiem-nvidia": 1797598937.3817668,
   "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi": 1797602362.4281359,
   "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln": 1797605071.0360634,
@@ -106,7 +105,8 @@
   "https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/": 1797931781.2380667,
   "https://cointelegraph-ru.com/news/online-schkola-chatgpt": 1797934845.87345,
   "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln": 1797937858.83942,
-  "https://cointelegraph-ru.com/news/rossia-zakon-o-maininge": 1797940428.916758
+  "https://cointelegraph-ru.com/news/rossia-zakon-o-maininge": 1797940428.916758,
+  "https://cointelegraph-ru.com/magazine/sam-altman-bunker": 1797943378.172059
  },
  "day_items": [
   {
@@ -210,6 +210,12 @@
    "title": "Госдума России одобрила уголовные сроки и штрафы за нелегальный майнинг. Что дальше",
    "summary": "Госдума приняла во втором и третьем чтениях закон об уголовной ответственности за незаконный майнинг криптовалют и оказание услуг майнинговой инфраструктуры без регистрации. Редакция Cointelegraph RU рассказывает, какие наказания предусмотрены для нарушителей и что изменится для майнеров в России.",
    "link": "https://cointelegraph-ru.com/news/rossia-zakon-o-maininge"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Развлечения для богатых: Сэм Альтман потратил $30 млн на ранчо с возможным бункером",
+   "summary": "Глава OpenAI Сэм Альтман вложил не менее $30 млн в ранчо в калифорнийской долине Напа, где, судя по аэрофотоснимкам, может находиться подземное убежище. Редакция Cointelegraph RU рассказывает, как выглядит загородная резиденция на случай апокалипсиса и почему ее энергетической системы, по оценке эксперта, хватило бы на целый район.",
+   "link": "https://cointelegraph-ru.com/magazine/sam-altman-bunker"
   }
  ],
  "day": "2026-12-22",
@@ -478,6 +484,7 @@
   "blockchain forum 2027 объединит криптоиндустрию банки и регуляторов",
   "chatgpt вместо преподавателя онлайншколу обязали выплатить клиентке почти 100 тысяч рублей",
   "суд обязал galaxy digital выплатить bitgo 100 млн",
-  "госдума россии одобрила уголовные сроки и штрафы за нелегальный майнинг что дальше"
+  "госдума россии одобрила уголовные сроки и штрафы за нелегальный майнинг что дальше",
+  "развлечения для богатых сэм альтман потратил 30 млн на ранчо с возможным бункером"
  ]
 }
