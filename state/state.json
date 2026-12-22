@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942,
-  "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954,
   "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226,
   "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/": 1797633192.0630016,
   "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/": 1797635490.624132,
@@ -106,173 +104,18 @@
   "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": 1797962277.6724622,
   "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/": 1797964939.9842591,
   "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968006.2967741,
-  "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797971224.0521815
+  "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797971224.0521815,
+  "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness": 1797976211.9179783
  },
  "day_items": [
   {
-   "source": "Cointelegraph RU",
-   "title": "Модели ИИ сомневаются, что агентские платежи получат распространение в 2027 году",
-   "summary": "Исследование HashKey и ученых из Гонконга указывает на неопределенность в отношении спроса со стороны бизнеса, регулярного использования и экономии средств благодаря автономным платежам.",
-   "link": "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Конгресс США принял закон о запрете ставок на войну и смерть на рынках прогнозов",
-   "summary": "Двухпартийный закон DEATH BETS направляется на подпись президенту Дональду Трампу, а игровые группы предупреждают, что он может подорвать полномочия штатов и племен в сфере ставок на спорт.",
-   "link": "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "KuCoin Chaos: отсутствие бонусов по итогам года и сокращение заработной платы руководителей на 30% (отчет)",
-   "summary": "Сотрудники KuCoin потеряют бонусы по итогам 2026 года, поскольку биржа вводит меры по сокращению расходов в сложной операционной среде.",
-   "link": "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Число киберинцидентов в европейских банках удвоилось — ЕЦБ предупреждает о рисках ИИ и криптовалют",
-   "summary": "Представитель ЕЦБ предупредила, что достижения в области ИИ делают кибератаки более изощренными, и призвала создать специализированный общеевропейский орган по кибербезопасности.",
-   "link": "https://cointelegraph-ru.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Как токенизированные субстандартные автокредиты на сумму 200 миллионов долларов стали поддержкой облигаций с рейтингом АА",
-   "summary": "Agora использовала рынок онлайн-кредитования Fig для краткосрочного финансирования, в то время как автотраст выпускал векселя, обеспеченные кредитами на сумму около 200 миллионов долларов. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Поставщик биткоин-кошельков Casa предупреждает о фишинге после утечки данных клиентов",
-   "summary": "В число раскрытых данных вошли адреса электронной почты и сведения о подписках, но не конфиденциальная персональная информация, такая как номера телефонов и адреса.",
-   "link": "https://cointelegraph-ru.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Банки Бангладеш начинают восстанавливать онлайн-сервисы после опасений кибератак",
-   "summary": "Десятки кредиторов приостановили или ограничили цифровые банковские услуги в качестве меры предосторожности, однако центральный банк заявил, что о крупных кибератаках или финансовых потерях не сообщалось.",
-   "link": "https://cointelegraph-ru.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Владельцы биткойнов перевели 1,6 миллиона BTC с адресов с открытыми открытыми ключами",
-   "summary": "Glassnode заявляет, что сдвиг вышел за рамки бирж, а Coinbase отдельно сообщила, что 92% хранящихся биткойнов соответствуют критериям безопасности ее кошелька. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "BitGo выиграла дело на $100 млн у Galaxy Digital из-за сорвавшегося слияния",
-   "summary": "Судья Делавэра отклонил довод Galaxy о том, что финансовая отчетность BitGo не соответствовала рекомендациям SEC по бухгалтерскому учету.",
-   "link": "https://cointelegraph-ru.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "XRP-киты замолкают на Binance, но означает ли это снижение продаж?",
-   "summary": "Приток китов на Binance однажды превысил 1 миллиард XRP за 30 дней; последнее общее число составляет около 159 миллионов, при этом некоторые ежедневные показатели равны нулю.",
-   "link": "https://cryptopotato.com/xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Инвесторы биткоин-ETF нашли причину продать паи с убытком",
-   "summary": "На цену биткоина начали давить американские инвесторы, стремящиеся до 31 декабря зафиксировать убытки, заявили аналитики сингапурской компании 10x Research. Инвесторы из самой большой экономики мира стремятся таким образом снизить налоговую нагрузку, объяснили криптоэксперты.",
-   "link": "https://bits.media/investory-bitkoin-etf-nashli-prichinu-prodat-pai-s-ubytkom/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Где искать аирдропы: сервисы, критерии отбора и как не попасть на мошенников",
-   "summary": "Аирдропы остаются одним из немногих способов получить криптовалюту, не покупая ее. Конец года – горячий сезон: проекты закрывают кампании и спешат раздать токены до 2027 года. Но времена, когда монеты сыпались на всех подряд, прошли: требования ужесточились, а мошенников стало больше.",
-   "link": "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Роберт Кийосаки пояснил продажу биткоина на пике и назвал его «деньгами людей»",
-   "summary": "Роберт Кийосаки заявил, что продал биткоин на пике рынка и избежал потерь во время последующего обвала. Он назвал криптовалюту «деньгами людей», а золото и серебро — «деньгами Бога». По словам инвестора, финансовая свобода зависит не от размера капитала, а от дохода, который покрывает расходы на жизнь.",
-   "link": "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Blockchain Forum 2027 объединит криптоиндустрию, банки и регуляторов",
-   "summary": "28 и 29 апреля 2027 года в Москве состоится Blockchain Forum 2027, крупнейшее в России и одно из крупнейших в мире событий в сфере криптовалют, Web3, майнинга и цифровых активов.",
-   "link": "https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "ChatGPT вместо преподавателя: онлайн-школу обязали выплатить клиентке почти 100 тысяч рублей",
-   "summary": "Жительница Ростовской области купила курс по созданию контента с персональной поддержкой наставника, но вместо специалиста получала ответы от ChatGPT. Суд признал информацию об услуге недостоверной и обязал владелицу московской онлайн-школы выплатить клиентке почти 99 тысяч рублей.",
-   "link": "https://cointelegraph-ru.com/news/online-schkola-chatgpt"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Суд обязал Galaxy Digital выплатить BitGo $100 млн",
-   "summary": "Канцлерский суд штата Делавэр признал неправомерным расторжение сделки по покупке криптокастодиана BitGo за $1,2 млрд в 2022 году. Galaxy Digital ссылалась на несоответствие финансовой отчетности условиям договора. Суд отклонил этот аргумент и присудил BitGo $100 млн компенсации с начислением процентов с 12 августа 2022 года.",
-   "link": "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Госдума России одобрила уголовные сроки и штрафы за нелегальный майнинг. Что дальше",
-   "summary": "Госдума приняла во втором и третьем чтениях закон об уголовной ответственности за незаконный майнинг криптовалют и оказание услуг майнинговой инфраструктуры без регистрации. Редакция Cointelegraph RU рассказывает, какие наказания предусмотрены для нарушителей и что изменится для майнеров в России.",
-   "link": "https://cointelegraph-ru.com/news/rossia-zakon-o-maininge"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Развлечения для богатых: Сэм Альтман потратил $30 млн на ранчо с возможным бункером",
-   "summary": "Глава OpenAI Сэм Альтман вложил не менее $30 млн в ранчо в калифорнийской долине Напа, где, судя по аэрофотоснимкам, может находиться подземное убежище. Редакция Cointelegraph RU рассказывает, как выглядит загородная резиденция на случай апокалипсиса и почему ее энергетической системы, по оценке эксперта, хватило бы на целый район.",
-   "link": "https://cointelegraph-ru.com/magazine/sam-altman-bunker"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Госдума РФ одобрила уголовное наказание за незаконный майнинг",
-   "summary": "Депутаты приняли во втором и третьем чтениях законопроект об уголовной ответственности за незаконную добычу криптовалют и деятельность операторов майнинговой инфраструктуры. Ответственность предусмотрена при причинении крупного ущерба или получении дохода в крупном размере. При отягчающих обстоятельствах максимальное наказание составит пять лет лишения свободы.",
-   "link": "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Квантовая капитуляция",
-   "summary": "«Криптотвиттер» — удивительное место. Там обитают самые образованные и всесторонне развитые люди в мире. Они безупречно разбираются в эпидемиологии, геополитике, военном деле, геймдеве и, как выяснилось совсем недавно, в криптографии.",
-   "link": "https://incrypted.com/kvantovaya-kapitulyaciya/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Японская Daiwa Securities планирует запустить торговлю криптоактивами для институциональных клиентов в 2027 году",
-   "summary": "Daiwa Securities Group планирует выйти на рынок торговли криптоактивами для институциональных инвесторов в 2027 году. Компания готовит инфраструктуру с прицелом на возможный запуск спотовых крипто-ETF в Японии в 2028 году. В январе 2027 года Daiwa Securities планирует присоединиться к отраслевой ассоциации и начать процедуру регистрации у регулятора.",
-   "link": "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Гонконг ужесточил требования к безопасности криптокомпаний",
-   "summary": "Комиссия по ценным бумагам и фьючерсам Гонконга (SFC) потребовала прекратить предоставление услуг по выводу криптовалют от компаний, неспособных гарантировать безопасность средств клиентов на всех этапах операции. Поводом стала серия взломов криптоброкеров, повлекших потерю клиентских активов.",
-   "link": "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij"
-  },
-  {
-   "source": "ForkLog",
-   "title": "FDA ускорит проверку ИИ-вакцины от рака",
-   "summary": "22 декабря фармкомпания Merck и разработчик мРНК-препаратов Moderna сообщили, что FDA рассмотрит их вакцину от меланомы, агрессивного рака кожи, в ускоренном порядке. Решение ждут до 28 июня 2027 года: на такую процедуру отвели шесть месяцев вместо обычных десяти.",
-   "link": "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Торговля биткоином в период Рождества: что 5-летние данные говорят инвесторам",
-   "summary": "Низкое количество депозитов не всегда является хорошей новостью для быков. Это может означать лишь то, что во время праздников меньше людей торгуют.",
-   "link": "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Бутерин предложил способ управлять средствами одновременно в нескольких кошельках",
-   "summary": "Сооснователь Эфириума Виталик Бутерин предложил способ управлять средствами в нескольких кошельках и протоколах конфиденциальности через единый набор правил, не раскрывающий связь между этими кошельками и хранящимися там средствами.",
-   "link": "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "VanEck вступает в гонку за резервы стейблкоинов накануне запуска GENIUS Act",
-   "summary": "Фонд денежного рынка ориентирован на эмитентов стейблкоинов и ограничивает свои активы инструментами, соответствующими новым требованиям США к резервам.",
-   "link": "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Разговоры о продаже CoinDesk появились спустя три года после приобретения Bullish",
-   "summary": "Криптовалютное новостное издание сократило штат и рассматривает платные подписки, пока Bullish продвигается к приобретению Equiniti за $4,2 млрд, увеличивая свой дополнительный долг более чем на $1,8 млрд.",
-   "link": "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
+   "source": "Bitcoin Magazine",
+   "title": "Alloc Init выпускает EPOQUE — систему шифрования с открытым ключом для обеспечения конфиденциальности биткоина в постквантовую эпоху",
+   "summary": "Bitcoin Magazine Компания Alloc Init выпустила схему шифрования с открытым ключом EPOQUE Компания Alloc Init выпустила схему шифрования с открытым ключом EPOQUE, которая сокращает предполагаемый размер зашифрованного текста с 338 терабайт до 0,80 терабайта и предназначена для обеспечения конфиденциальности транзакций в сети Биткоина в постквантовую эпоху.",
+   "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness"
   }
  ],
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "last_digest": "2026-12-22",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -548,6 +391,7 @@
   "bitcoin christmas trading what 5 years of data tell investors",
   "бутерин предложил способ управлять средствами одновременно в нескольких кошельках",
   "vaneck вступает в гонку за резервы стейблкоинов накануне запуска genius act",
-  "разговоры о продаже coindesk появились спустя три года после приобретения bullish"
+  "разговоры о продаже coindesk появились спустя три года после приобретения bullish",
+  "alloc init releases epoque witness encryption for postquantum bitcoin privacy"
  ]
 }
