@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797619392.232962,
-  "https://bits.media/u-kriptobirzhi-coinbase-ukrali-dannye-klientov/": 1797622132.2379205,
   "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797626767.6357942,
   "https://bits.media/evrosoyuz-sobiraetsya-podavat-v-sud-na-polshu-i-rumyniyu-za-nepravilnoe-kriptoregulirovanie/": 1797629179.4168954,
   "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1797631205.8874226,
@@ -106,7 +104,8 @@
   "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij": 1797956562.3998005,
   "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka": 1797959720.4221838,
   "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": 1797962277.6724622,
-  "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/": 1797964939.9842591
+  "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/": 1797964939.9842591,
+  "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968006.2967741
  },
  "day_items": [
   {
@@ -258,6 +257,12 @@
    "title": "Бутерин предложил способ управлять средствами одновременно в нескольких кошельках",
    "summary": "Сооснователь Эфириума Виталик Бутерин предложил способ управлять средствами в нескольких кошельках и протоколах конфиденциальности через единый набор правил, не раскрывающий связь между этими кошельками и хранящимися там средствами.",
    "link": "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "VanEck вступает в гонку за резервы стейблкоинов накануне запуска GENIUS Act",
+   "summary": "Фонд денежного рынка ориентирован на эмитентов стейблкоинов и ограничивает свои активы инструментами, соответствующими новым требованиям США к резервам.",
+   "link": "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
   }
  ],
  "day": "2026-12-22",
@@ -534,6 +539,7 @@
   "гонконг ужесточил требования к безопасности криптокомпаний",
   "fda ускорит проверку иивакцины от рака",
   "bitcoin christmas trading what 5 years of data tell investors",
-  "бутерин предложил способ управлять средствами одновременно в нескольких кошельках"
+  "бутерин предложил способ управлять средствами одновременно в нескольких кошельках",
+  "vaneck вступает в гонку за резервы стейблкоинов накануне запуска genius act"
  ]
 }
