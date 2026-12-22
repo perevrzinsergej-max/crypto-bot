@@ -105,7 +105,8 @@
   "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka": 1797959720.4221838,
   "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": 1797962277.6724622,
   "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/": 1797964939.9842591,
-  "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968006.2967741
+  "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968006.2967741,
+  "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797971224.0521815
  },
  "day_items": [
   {
@@ -263,6 +264,12 @@
    "title": "VanEck вступает в гонку за резервы стейблкоинов накануне запуска GENIUS Act",
    "summary": "Фонд денежного рынка ориентирован на эмитентов стейблкоинов и ограничивает свои активы инструментами, соответствующими новым требованиям США к резервам.",
    "link": "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Разговоры о продаже CoinDesk появились спустя три года после приобретения Bullish",
+   "summary": "Криптовалютное новостное издание сократило штат и рассматривает платные подписки, пока Bullish продвигается к приобретению Equiniti за $4,2 млрд, увеличивая свой дополнительный долг более чем на $1,8 млрд.",
+   "link": "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
   }
  ],
  "day": "2026-12-22",
@@ -540,6 +547,7 @@
   "fda ускорит проверку иивакцины от рака",
   "bitcoin christmas trading what 5 years of data tell investors",
   "бутерин предложил способ управлять средствами одновременно в нескольких кошельках",
-  "vaneck вступает в гонку за резервы стейблкоинов накануне запуска genius act"
+  "vaneck вступает в гонку за резервы стейблкоинов накануне запуска genius act",
+  "разговоры о продаже coindesk появились спустя три года после приобретения bullish"
  ]
 }
