@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956,
   "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976,
   "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025,
   "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204,
@@ -104,7 +103,8 @@
   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797987347.7321105,
   "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/": 1797990832.2735598,
   "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/": 1797993744.112865,
-  "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798000361.3821907
+  "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798000361.3821907,
+  "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/": 1798003827.973758
  },
  "day_items": [
   {
@@ -154,6 +154,12 @@
    "title": "Правительства отключают сервисы из-за опасений кибератак с использованием ИИ на Рождество",
    "summary": "Власти Австралии, Швейцарии и Японии ограничивают доступ к онлайн-сервисам, опасаясь, что хакеры могут воспользоваться сокращением штата сотрудников в праздничный период.",
    "link": "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Сигналы Биткойна в цепочке указывают на важное дно, но есть подвох",
+   "summary": "Оценка внутри цепочки и долгосрочное убеждение держателей указывают на исторически привлекательную зону накопления, но позиционирование деривативов предполагает, что кредитное плечо не было полностью очищено.",
+   "link": "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/"
   }
  ],
  "day": "2026-12-23",
@@ -440,6 +446,7 @@
   "crypto exchange paribu halts withdrawals after hot wallet incident",
   "blackrock investors pour 101 million into ethereum as its bitcoin etf loses 119 million",
   "ecuador moves to open its multibilliondollar remittance market to stablecoins",
-  "правительства отключают сервисы изза опасений кибератак с использованием ии на рождество"
+  "правительства отключают сервисы изза опасений кибератак с использованием ии на рождество",
+  "bitcoins onchain signals are flashing a major bottom but theres a catch"
  ]
 }
