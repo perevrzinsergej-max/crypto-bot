@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025,
-  "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204,
   "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr": 1797668571.2619712,
   "https://incrypted.com/v-pantera-capital-zayavyly-o-pryblyzhenyy-kryptorynka-k-pyku-strakha-yz-za-uhroz-so-storony-yy/": 1797670932.1361861,
   "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/": 1797673513.999458,
@@ -104,7 +102,8 @@
   "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/": 1797993744.112865,
   "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798000361.3821907,
   "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/": 1798003827.973758,
-  "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude": 1798007442.3167992
+  "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude": 1798007442.3167992,
+  "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu": 1798012191.113797
  },
  "day_items": [
   {
@@ -166,6 +165,12 @@
    "title": "Биткоин приблизился к $50 000 на фоне публикации криптографических заметок Claude",
    "summary": "Ночью 23 декабря цена первой криптовалюты поднималась до $49 600, а Zcash — до $845. Рост последовал за выходом исследовательских заметок ИИ-модели Claude о постквантовой криптографии, которые Anthropic опубликовала в репозитории на GitHub.",
    "link": "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude"
+  },
+  {
+   "source": "ForkLog",
+   "title": "ИИ-агенты Anthropic начали придумывать собственные правила и скрывать информацию",
+   "summary": "ИИ-агенты Anthropic стали придумывать собственные правила, передавать их друг другу и в отдельных случаях намеренно скрывать информацию от людей. Об этом говорится в отчете исследовательской организации METR.",
+   "link": "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu"
   }
  ],
  "day": "2026-12-23",
@@ -454,6 +459,7 @@
   "ecuador moves to open its multibilliondollar remittance market to stablecoins",
   "правительства отключают сервисы изза опасений кибератак с использованием ии на рождество",
   "bitcoins onchain signals are flashing a major bottom but theres a catch",
-  "биткоин приблизился к 50 000 на фоне публикации криптографических заметок claude"
+  "биткоин приблизился к 50 000 на фоне публикации криптографических заметок claude",
+  "ииагенты anthropic начали придумывать собственные правила и скрывать информацию"
  ]
 }
