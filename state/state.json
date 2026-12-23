@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797707568.0782866,
-  "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797709530.9725244,
   "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": 1797711780.6959465,
   "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/": 1797715547.8734252,
   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797717378.9826381,
@@ -101,7 +99,8 @@
   "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/": 1798043959.7831407,
   "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij": 1798046895.3011036,
   "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957,
-  "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436
+  "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436,
+  "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295
  },
  "day_items": [
   {
@@ -247,6 +246,12 @@
    "title": "Власти Китая хотят запретить производство оборудования для майнинга",
    "summary": "Государственный комитет по развитию и реформам КНР (NDRC) собирается добавить к действующему в стране запрету майнинга запрет производства оборудования для майнинга. Доля китайских компаний на мировом рынке добывающих биткоин ASIC-устройств превышает 90%.",
    "link": "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Трекер криптокошельков Cielo закроется через пять месяцев после приобретения торгового бота",
+   "summary": "Платформа, сообщавшая о более чем 750 000 пользователях, дала клиентам срок до 20 января для вывода средств и экспорта данных.",
+   "link": "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
   }
  ],
  "day": "2026-12-23",
@@ -549,6 +554,7 @@
   "байбэки почти на 12 млрд не спасли большинство токенов от падения в 2026 году",
   "во франции предложили сделать париж центром токенизированных акций",
   "в украине меняют правила работы крипторынка",
-  "власти китая хотят запретить производство оборудования для майнинга"
+  "власти китая хотят запретить производство оборудования для майнинга",
+  "трекер криптокошельков cielo закроется через пять месяцев после приобретения торгового бота"
  ]
 }
