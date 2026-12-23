@@ -100,167 +100,18 @@
   "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957,
   "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436,
   "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295,
-  "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/": 1798057777.4025984
+  "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/": 1798057777.4025984,
+  "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/": 1798060346.8131013
  },
  "day_items": [
   {
-   "source": "Bitcoin Magazine",
-   "title": "Alloc Init выпускает EPOQUE — систему шифрования с открытым ключом для обеспечения конфиденциальности биткоина в постквантовую эпоху",
-   "summary": "Bitcoin Magazine Компания Alloc Init выпустила схему шифрования с открытым ключом EPOQUE Компания Alloc Init выпустила схему шифрования с открытым ключом EPOQUE, которая сокращает предполагаемый размер зашифрованного текста с 338 терабайт до 0,80 терабайта и предназначена для обеспечения конфиденциальности транзакций в сети Биткоина в постквантовую эпоху.",
-   "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness"
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Цена биткойнов взлетела выше $48 000, поскольку трейдеры указывают на заметки Клода Anthropic о квантовой защите",
-   "summary": "Журнал «Биткойн» Цена биткойнов взлетела выше 48 000 долларов, поскольку трейдеры указывают на заметки Клода Anthropic о квантовой защите. Цена биткойнов выросла с 45 502,09 долларов в 15:24. по восточноевропейскому времени до более чем 48 000 долларов в 17:00. ET, поскольку трейдеры связали ралли с криптографическими заметками Anthropic, написанными Клодом.",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Криптобиржа Paribu приостановила вывод средств после инцидента с горячим кошельком",
-   "summary": "Основатель Paribu Ясин Орал заявил, что средства клиентов находятся в безопасности, а большинство активов хранится в холодных кошельках.",
-   "link": "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
-  },
-  {
    "source": "CryptoSlate",
-   "title": "Stripe переносит свой бизнес по производству стейблкоинов в банк с правилами о том, кто может обналичивать их",
-   "summary": "OCC разрешил Bridge перемещать резервы и обязательства, тогда как доступ к долларам зависит от условий эмитента и использования держателями услуг вывода средств. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Криптовалютная биржа Paribu прекращает вывод средств после инцидента с горячим кошельком",
-   "summary": "Основатель Paribu Ясин Орал заявил, что средства клиентов в безопасности, и большая часть его активов хранится в холодных кошельках.",
-   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Инвесторы BlackRock вложили 101 млн $ в Ethereum, в то время как ETF на биткоин потерял 119 млн $",
-   "summary": "Американские биржевые фонды (ETF), инвестирующие в спотовый эфириум, зафиксировали самую длинную серию притоков с сентября, поскольку инвесторы возобновили вывод капитала из биткоин-фондов. По данным Farside Investors, 21 декабря в ETF на эфириум было привлечено 26,6 млн долларов США, что стало третьей подряд сессией чистого притока средств, в результате чего общий объем подписок за этот период составил примерно 119 млн долларов США.",
-   "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Эквадор готовится открыть свой многомиллиардный рынок денежных переводов для стейблкоинов",
-   "summary": "Ассамблея одобрила законопроект, который позволит использовать соответствующие стейблкоины для осуществления денежных переводов с окончательным расчетом в долларах США на территории Эквадора. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Правительства отключают сервисы из-за опасений кибератак с использованием ИИ на Рождество",
-   "summary": "Власти Австралии, Швейцарии и Японии ограничивают доступ к онлайн-сервисам, опасаясь, что хакеры могут воспользоваться сокращением штата сотрудников в праздничный период.",
-   "link": "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Сигналы Биткойна в цепочке указывают на важное дно, но есть подвох",
-   "summary": "Оценка внутри цепочки и долгосрочное убеждение держателей указывают на исторически привлекательную зону накопления, но позиционирование деривативов предполагает, что кредитное плечо не было полностью очищено.",
-   "link": "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Биткоин приблизился к $50 000 на фоне публикации криптографических заметок Claude",
-   "summary": "Ночью 23 декабря цена первой криптовалюты поднималась до $49 600, а Zcash — до $845. Рост последовал за выходом исследовательских заметок ИИ-модели Claude о постквантовой криптографии, которые Anthropic опубликовала в репозитории на GitHub.",
-   "link": "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude"
-  },
-  {
-   "source": "ForkLog",
-   "title": "ИИ-агенты Anthropic начали придумывать собственные правила и скрывать информацию",
-   "summary": "ИИ-агенты Anthropic стали придумывать собственные правила, передавать их друг другу и в отдельных случаях намеренно скрывать информацию от людей. Об этом говорится в отчете исследовательской организации METR.",
-   "link": "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Paribu объяснила, как остановила атаку на горячие кошельки: биржа пообещала компенсировать потери клиентам",
-   "summary": "CEO Paribu рассказал, что систему подозрительных транзакций заблокировал механизм политик Paribu Custody. Большинство активов биржа хранит в холодных кошельках, изолированных от сети и защищенных HSM. Торговля на платформе продолжается, депозиты возобновили, но вывод активов остается приостановленным. Paribu пообещала полностью компенсировать убытки.",
-   "link": "https://incrypted.com/paribu-objasnyla-kak-ostanovyla-ataku-na-gorjachye-koshelky-byrzha-poobeshchala-kompensyrovat-potery-klyentam/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Разработчики Ethereum согласовали ускоренный переход к постквантовому консенсусу",
-   "summary": "22 декабря разработчики Ethereum договорились сделать переходную схему постквантовой защиты консенсуса PQ-Orbit ключевым компонентом обновления Izar. Решение позволит ускорить отказ от уязвимой для квантовых компьютеров криптографии, но ограничит участие небольших валидаторов в финализации блоков.",
-   "link": "https://forklog.com/news/razrabotchiki-ethereum-soglasovali-uskorennyj-perehod-k-postkvantovomu-konsensusu"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Президент подписал закон о регулировании крипторынка в Украине",
-   "summary": "Президент Владимир Зеленский подписал закон о регулировании оборота виртуальных активов в Украине. Документ устанавливает правила налогообложения операций с криптоактивами и работы профильных компаний. Регуляторные полномочия распределят между НБУ и НКЦБФР. 23 декабря 2026 года президент Украины Владимир Зеленский подписал закон о регулировании оборота виртуальных активов.",
-   "link": "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В Украине подписали закон о регулировании криптовалют",
-   "summary": "23 декабря закон № 5085-IX о регулировании оборота виртуальных активов в Украине получил статус подписанного. Основные положения документа вступят в силу 1 июля 2027 года. Закон предусматривает обязательную авторизацию криптосервисов и требования к защите клиентских активов.",
-   "link": "https://forklog.com/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut"
-  },
-  {
-   "source": "Incrypted",
-   "title": "СМИ: Intel планирует поставить ИИ-чипы китайским компаниям на сумму до $22 млрд",
-   "summary": "Китайские технологические гиганты заинтересованы в покупке более 2 млн ИИ-чипов Intel. Компания намерена воспользоваться приостановкой поставок продукции NVIDIA в Китай. Потенциальным препятствием для Intel может стать ужесточение экспортного контроля США.",
-   "link": "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Российские стейблкоины пока не получат отдельного регулирования: что это значит для пользователей",
-   "summary": "Банк России подвел итоги обсуждения регулирования российских стейблкоинов: большинство участников рынка не поддержали введение специальных правил для их выпуска и не увидели необходимости использовать такие активы внутри страны.",
-   "link": "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Boba Network объявила о закрытии L2-сети",
-   "summary": "22 декабря команда Boba Network сообщила о сворачивании своего L2-решения на базе Ethereum. Выпуск блоков планируют прекратить 21 февраля 2027 года, до этого срока пользователям нужно забрать активы из стейкинга и вывести их в основную сеть. Технологию гибридных вычислений Hybrid Compute разработчики перенесут в другие экосистемы, начиная с Base.",
-   "link": "https://forklog.com/boba-network-obyavila-o-zakrytii-l2-seti"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В Glassnode оценили перспективы восстановления биткоина после обвала",
-   "summary": "Биткоин может остаться в диапазоне $41 000–51 000 на протяжении новогодних праздников. Несмотря на стабилизацию цены, историческая статистика и отток капитала указывают на риск продолжения медвежьего тренда, считают аналитики Glassnode.",
-   "link": "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Ethereum Foundation запустила EthBench для проверки способности ИИ-моделей совершенствовать сеть",
-   "summary": "Ethereum Foundation представила EthBench. Платформа нацелена на оценку способности ИИ-моделей работать с протоколом Ethereum. Исследователи протестировали 17 моделей на 195 заданиях. Первое место заняла GPT-6.3 Astra от OpenAI.",
-   "link": "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Байбэки почти на $1,2 млрд не спасли большинство токенов от падения в 2026 году",
-   "summary": "Десять крупнейших криптопроектов по объему байбэков потратили $1,17 млрд на выкуп собственных токенов в 2026 году. На Hyperliquid и pump.fun пришлось 79% общего объема обратных выкупов. Лишь четыре токена из десяти продемонстрировали рост, однако все опередили биткоин по ценовой динамике.",
-   "link": "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Во Франции предложили сделать Париж центром токенизированных акций",
-   "summary": "Стратегическая группа по инновациям и токенизации представила 17 рекомендаций по повышению конкурентоспособности европейского финансового рынка. Среди них — превращение Парижа в ведущий центр токенизированных акций к 2030 году, унификация регулирования в ЕС и развитие евростейблкоинов.",
-   "link": "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij"
-  },
-  {
-   "source": "Bits.media",
-   "title": "В Украине меняют правила работы крипторынка",
-   "summary": "В наступающем году, с июля в Украине меняются правила работы криптокомпаний. Все, желающие предоставлять услуги с виртуальными активами, обязаны будут проходить «авторизацию», говорится в разъяснениях, опубликованных Национальной комиссией по ценным бумагам и фондовому рынку Украины (НКЦБФР).",
-   "link": "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Власти Китая хотят запретить производство оборудования для майнинга",
-   "summary": "Государственный комитет по развитию и реформам КНР (NDRC) собирается добавить к действующему в стране запрету майнинга запрет производства оборудования для майнинга. Доля китайских компаний на мировом рынке добывающих биткоин ASIC-устройств превышает 90%.",
-   "link": "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Трекер криптокошельков Cielo закроется через пять месяцев после приобретения торгового бота",
-   "summary": "Платформа, сообщавшая о более чем 750 000 пользователях, дала клиентам срок до 20 января для вывода средств и экспорта данных.",
-   "link": "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Network Broker приносит институциональную доходность XRP сообществу через сеть кредитования XRPL",
-   "summary": "[ПРЕСС-РЕЛИЗ – Сидней, Австралия, 23 декабря 2026 г.] Network Broker открыл для публики свое хранилище Native XRP Yield в сети XRPL Lending Network. Владельцы XRP теперь могут получить доступ к институциональному кредитованию непосредственно в XRP Ledger, не подключая свои активы к EVM-совместимой сети и не конвертируя их в стейблкоины. Публичный запуск также включает в себя",
-   "link": "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/"
+   "title": "У Ethereum на 20% больше ETH, ожидающих перемещения между валидаторами, чем выхода из стейкинга",
+   "summary": "Согласно снимку Beaconchain от 23 декабря, очередь консолидации примерно на 20% превышает полный выход, что имеет разные последствия для того, сколько ETH станет ликвидным. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/"
   }
  ],
- "day": "2026-12-23",
+ "day": "2026-12-24",
  "last_digest": "2026-12-23",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -562,6 +413,7 @@
   "в украине меняют правила работы крипторынка",
   "власти китая хотят запретить производство оборудования для майнинга",
   "трекер криптокошельков cielo закроется через пять месяцев после приобретения торгового бота",
-  "network broker brings institutional xrp yield to the community on xrpl lending network"
+  "network broker brings institutional xrp yield to the community on xrpl lending network",
+  "ethereum has 20 more eth waiting to move between validators than to exit staking"
  ]
 }
