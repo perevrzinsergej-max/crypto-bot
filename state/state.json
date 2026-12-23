@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/": 1797642844.3635588,
   "https://bits.media/bitkoin-po-72-597-i-dazhe-104-038-svezhie-smelye-prognozy/": 1797645656.2876875,
   "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/": 1797648732.766259,
   "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322,
@@ -105,7 +104,8 @@
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": 1797978641.5151486,
   "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981351.2191715,
   "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797983944.0796087,
-  "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797987347.7321105
+  "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797987347.7321105,
+  "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/": 1797990832.2735598
  },
  "day_items": [
   {
@@ -137,6 +137,12 @@
    "title": "Криптовалютная биржа Paribu прекращает вывод средств после инцидента с горячим кошельком",
    "summary": "Основатель Paribu Ясин Орал заявил, что средства клиентов в безопасности, и большая часть его активов хранится в холодных кошельках.",
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Инвесторы BlackRock вложили 101 млн $ в Ethereum, в то время как ETF на биткоин потерял 119 млн $",
+   "summary": "Американские биржевые фонды (ETF), инвестирующие в спотовый эфириум, зафиксировали самую длинную серию притоков с сентября, поскольку инвесторы возобновили вывод капитала из биткоин-фондов. По данным Farside Investors, 21 декабря в ETF на эфириум было привлечено 26,6 млн долларов США, что стало третьей подряд сессией чистого притока средств, в результате чего общий объем подписок за этот период составил примерно 119 млн долларов США.",
+   "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/"
   }
  ],
  "day": "2026-12-23",
@@ -420,6 +426,7 @@
   "bitcoin price soars past 48000 as traders point to anthropics claude notes on quantum defenses",
   "криптобиржа paribu приостановила вывод средств после инцидента с горячим кошельком",
   "stripe is moving its stablecoin business into a bank with rules on who can cash out",
-  "crypto exchange paribu halts withdrawals after hot wallet incident"
+  "crypto exchange paribu halts withdrawals after hot wallet incident",
+  "blackrock investors pour 101 million into ethereum as its bitcoin etf loses 119 million"
  ]
 }
