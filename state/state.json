@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/": 1797720940.7163615,
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797722444.1374426,
   "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404,
   "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/": 1797745454.4886322,
@@ -100,7 +99,8 @@
   "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/": 1798057777.4025984,
   "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/": 1798060346.8131013,
   "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798062676.554965,
-  "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/": 1798065027.3436632
+  "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/": 1798065027.3436632,
+  "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/": 1798067961.1576946
  },
  "day_items": [
   {
@@ -120,6 +120,12 @@
    "title": "Владельцам айфонов посоветовали срочно защитить криптоаккаунты",
    "summary": "Людям с айфонами стоит срочно обновиться до версии операционной системы iOS 27.3.1., объявил основатель специализирующейся на безопасности блокчейнов и расследовании криптовалютных взломов компании SlowMist Юй Сянь (Yu Xian). Обновление поможет устранить критическую уязвимость, пояснил предприниматель.",
    "link": "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "В 2026 году объем торгов Uniswap достиг 690 миллиардов долларов, опередив своих конкурентов DEX вместе взятых",
+   "summary": "Децентрализованные биржи укрепили свои позиции по сравнению с централизованными платформами в 2026 году, поскольку Uniswap захватила 31% объема торгов DEX в основных сетях.",
+   "link": "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/"
   }
  ],
  "day": "2026-12-24",
@@ -427,6 +433,7 @@
   "network broker brings institutional xrp yield to the community on xrpl lending network",
   "ethereum has 20 more eth waiting to move between validators than to exit staking",
   "crypto inflows to sanctioned entities fell 32 to nearly 60 billion in 2026 trm labs",
-  "владельцам айфонов посоветовали срочно защитить криптоаккаунты"
+  "владельцам айфонов посоветовали срочно защитить криптоаккаунты",
+  "uniswap clocked 690 billion in trading volume in 2026 outpacing its dex rivals combined"
  ]
 }
