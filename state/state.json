@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976,
   "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025,
   "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov": 1797666167.5796204,
   "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr": 1797668571.2619712,
@@ -104,7 +103,8 @@
   "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/": 1797990832.2735598,
   "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/": 1797993744.112865,
   "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798000361.3821907,
-  "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/": 1798003827.973758
+  "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/": 1798003827.973758,
+  "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude": 1798007442.3167992
  },
  "day_items": [
   {
@@ -160,6 +160,12 @@
    "title": "Сигналы Биткойна в цепочке указывают на важное дно, но есть подвох",
    "summary": "Оценка внутри цепочки и долгосрочное убеждение держателей указывают на исторически привлекательную зону накопления, но позиционирование деривативов предполагает, что кредитное плечо не было полностью очищено.",
    "link": "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Биткоин приблизился к $50 000 на фоне публикации криптографических заметок Claude",
+   "summary": "Ночью 23 декабря цена первой криптовалюты поднималась до $49 600, а Zcash — до $845. Рост последовал за выходом исследовательских заметок ИИ-модели Claude о постквантовой криптографии, которые Anthropic опубликовала в репозитории на GitHub.",
+   "link": "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude"
   }
  ],
  "day": "2026-12-23",
@@ -447,6 +453,7 @@
   "blackrock investors pour 101 million into ethereum as its bitcoin etf loses 119 million",
   "ecuador moves to open its multibilliondollar remittance market to stablecoins",
   "правительства отключают сервисы изза опасений кибератак с использованием ии на рождество",
-  "bitcoins onchain signals are flashing a major bottom but theres a catch"
+  "bitcoins onchain signals are flashing a major bottom but theres a catch",
+  "биткоин приблизился к 50 000 на фоне публикации криптографических заметок claude"
  ]
 }
