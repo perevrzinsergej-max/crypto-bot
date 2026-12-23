@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797717378.9826381,
-  "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/": 1797719038.5853202,
   "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/": 1797720940.7163615,
   "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797722444.1374426,
   "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404,
@@ -101,7 +99,8 @@
   "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295,
   "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/": 1798057777.4025984,
   "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/": 1798060346.8131013,
-  "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798062676.554965
+  "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798062676.554965,
+  "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/": 1798065027.3436632
  },
  "day_items": [
   {
@@ -115,6 +114,12 @@
    "title": "Приток криптовалюты в организации, попавшие под санкции, упал на 32% до почти $60 млрд в 2026 году: TRM Labs",
    "summary": "Крипто-санкции достигли рекордного уровня в 2026 году, поскольку незаконные финансовые сети начинают перекрываться.",
    "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Владельцам айфонов посоветовали срочно защитить криптоаккаунты",
+   "summary": "Людям с айфонами стоит срочно обновиться до версии операционной системы iOS 27.3.1., объявил основатель специализирующейся на безопасности блокчейнов и расследовании криптовалютных взломов компании SlowMist Юй Сянь (Yu Xian). Обновление поможет устранить критическую уязвимость, пояснил предприниматель.",
+   "link": "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/"
   }
  ],
  "day": "2026-12-24",
@@ -421,6 +426,7 @@
   "трекер криптокошельков cielo закроется через пять месяцев после приобретения торгового бота",
   "network broker brings institutional xrp yield to the community on xrpl lending network",
   "ethereum has 20 more eth waiting to move between validators than to exit staking",
-  "crypto inflows to sanctioned entities fell 32 to nearly 60 billion in 2026 trm labs"
+  "crypto inflows to sanctioned entities fell 32 to nearly 60 billion in 2026 trm labs",
+  "владельцам айфонов посоветовали срочно защитить криптоаккаунты"
  ]
 }
