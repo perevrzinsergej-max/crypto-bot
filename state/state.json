@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/vzlom-serverov-etherscan-cherv-ai-hulud-v-ii-agentah-i-drugie-sobytiya-kiberbezopasnosti": 1797653668.6603322,
   "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797656047.7303956,
   "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797660047.3512976,
   "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": 1797663449.2143025,
@@ -104,7 +103,8 @@
   "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797983944.0796087,
   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797987347.7321105,
   "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/": 1797990832.2735598,
-  "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/": 1797993744.112865
+  "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/": 1797993744.112865,
+  "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798000361.3821907
  },
  "day_items": [
   {
@@ -148,6 +148,12 @@
    "title": "Эквадор готовится открыть свой многомиллиардный рынок денежных переводов для стейблкоинов",
    "summary": "Ассамблея одобрила законопроект, который позволит использовать соответствующие стейблкоины для осуществления денежных переводов с окончательным расчетом в долларах США на территории Эквадора. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Правительства отключают сервисы из-за опасений кибератак с использованием ИИ на Рождество",
+   "summary": "Власти Австралии, Швейцарии и Японии ограничивают доступ к онлайн-сервисам, опасаясь, что хакеры могут воспользоваться сокращением штата сотрудников в праздничный период.",
+   "link": "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas"
   }
  ],
  "day": "2026-12-23",
@@ -433,6 +439,7 @@
   "stripe is moving its stablecoin business into a bank with rules on who can cash out",
   "crypto exchange paribu halts withdrawals after hot wallet incident",
   "blackrock investors pour 101 million into ethereum as its bitcoin etf loses 119 million",
-  "ecuador moves to open its multibilliondollar remittance market to stablecoins"
+  "ecuador moves to open its multibilliondollar remittance market to stablecoins",
+  "правительства отключают сервисы изза опасений кибератак с использованием ии на рождество"
  ]
 }
