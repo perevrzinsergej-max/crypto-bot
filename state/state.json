@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": 1797711780.6959465,
   "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/": 1797715547.8734252,
   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797717378.9826381,
   "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/": 1797719038.5853202,
@@ -100,7 +99,8 @@
   "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij": 1798046895.3011036,
   "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957,
   "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436,
-  "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295
+  "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295,
+  "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/": 1798057777.4025984
  },
  "day_items": [
   {
@@ -252,6 +252,12 @@
    "title": "Трекер криптокошельков Cielo закроется через пять месяцев после приобретения торгового бота",
    "summary": "Платформа, сообщавшая о более чем 750 000 пользователях, дала клиентам срок до 20 января для вывода средств и экспорта данных.",
    "link": "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Network Broker приносит институциональную доходность XRP сообществу через сеть кредитования XRPL",
+   "summary": "[ПРЕСС-РЕЛИЗ – Сидней, Австралия, 23 декабря 2026 г.] Network Broker открыл для публики свое хранилище Native XRP Yield в сети XRPL Lending Network. Владельцы XRP теперь могут получить доступ к институциональному кредитованию непосредственно в XRP Ledger, не подключая свои активы к EVM-совместимой сети и не конвертируя их в стейблкоины. Публичный запуск также включает в себя",
+   "link": "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/"
   }
  ],
  "day": "2026-12-23",
@@ -555,6 +561,7 @@
   "во франции предложили сделать париж центром токенизированных акций",
   "в украине меняют правила работы крипторынка",
   "власти китая хотят запретить производство оборудования для майнинга",
-  "трекер криптокошельков cielo закроется через пять месяцев после приобретения торгового бота"
+  "трекер криптокошельков cielo закроется через пять месяцев после приобретения торгового бота",
+  "network broker brings institutional xrp yield to the community on xrpl lending network"
  ]
 }
