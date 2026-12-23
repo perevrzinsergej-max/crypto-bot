@@ -104,7 +104,8 @@
   "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness": 1797976211.9179783,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": 1797978641.5151486,
   "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981351.2191715,
-  "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797983944.0796087
+  "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797983944.0796087,
+  "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797987347.7321105
  },
  "day_items": [
   {
@@ -130,6 +131,12 @@
    "title": "Stripe переносит свой бизнес по производству стейблкоинов в банк с правилами о том, кто может обналичивать их",
    "summary": "OCC разрешил Bridge перемещать резервы и обязательства, тогда как доступ к долларам зависит от условий эмитента и использования держателями услуг вывода средств. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Криптовалютная биржа Paribu прекращает вывод средств после инцидента с горячим кошельком",
+   "summary": "Основатель Paribu Ясин Орал заявил, что средства клиентов в безопасности, и большая часть его активов хранится в холодных кошельках.",
+   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
   }
  ],
  "day": "2026-12-23",
@@ -412,6 +419,7 @@
   "alloc init releases epoque witness encryption for postquantum bitcoin privacy",
   "bitcoin price soars past 48000 as traders point to anthropics claude notes on quantum defenses",
   "криптобиржа paribu приостановила вывод средств после инцидента с горячим кошельком",
-  "stripe is moving its stablecoin business into a bank with rules on who can cash out"
+  "stripe is moving its stablecoin business into a bank with rules on who can cash out",
+  "crypto exchange paribu halts withdrawals after hot wallet incident"
  ]
 }
