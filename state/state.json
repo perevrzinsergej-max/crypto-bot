@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": 1797683806.0370595,
   "https://forklog.com/pyat-indejskih-plemen-poluchat-sobstvennuyu-platformu-rynkov-predskazanij-na-baze-kalshi": 1797686624.9216852,
   "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/": 1797692408.841975,
   "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/": 1797694275.5959413,
@@ -101,7 +100,8 @@
   "https://forklog.com/news/razrabotchiki-ethereum-soglasovali-uskorennyj-perehod-k-postkvantovomu-konsensusu": 1798018961.127511,
   "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/": 1798021831.4259996,
   "https://forklog.com/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut": 1798025053.178671,
-  "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/": 1798027537.6173737
+  "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/": 1798027537.6173737,
+  "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie": 1798031283.3328786
  },
  "day_items": [
   {
@@ -199,6 +199,12 @@
    "title": "СМИ: Intel планирует поставить ИИ-чипы китайским компаниям на сумму до $22 млрд",
    "summary": "Китайские технологические гиганты заинтересованы в покупке более 2 млн ИИ-чипов Intel. Компания намерена воспользоваться приостановкой поставок продукции NVIDIA в Китай. Потенциальным препятствием для Intel может стать ужесточение экспортного контроля США.",
    "link": "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Российские стейблкоины пока не получат отдельного регулирования: что это значит для пользователей",
+   "summary": "Банк России подвел итоги обсуждения регулирования российских стейблкоинов: большинство участников рынка не поддержали введение специальных правил для их выпуска и не увидели необходимости использовать такие активы внутри страны.",
+   "link": "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie"
   }
  ],
  "day": "2026-12-23",
@@ -493,6 +499,7 @@
   "разработчики ethereum согласовали ускоренный переход к постквантовому консенсусу",
   "президент подписал закон о регулировании крипторынка в украине",
   "в украине подписали закон о регулировании криптовалют",
-  "сми intel планирует поставить иичипы китайским компаниям на сумму до 22 млрд"
+  "сми intel планирует поставить иичипы китайским компаниям на сумму до 22 млрд",
+  "российские стейблкоины пока не получат отдельного регулирования что это значит для пользователей"
  ]
 }
