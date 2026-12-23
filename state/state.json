@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": 1797698992.821453,
-  "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": 1797700898.314001,
   "https://cryptoslate.com/trump-stablecoin-reserve-interest/": 1797702832.221472,
   "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797707568.0782866,
   "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797709530.9725244,
@@ -101,7 +99,8 @@
   "https://forklog.com/boba-network-obyavila-o-zakrytii-l2-seti": 1798034912.683903,
   "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala": 1798038030.677195,
   "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/": 1798040841.4633677,
-  "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/": 1798043959.7831407
+  "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/": 1798043959.7831407,
+  "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij": 1798046895.3011036
  },
  "day_items": [
   {
@@ -229,6 +228,12 @@
    "title": "Байбэки почти на $1,2 млрд не спасли большинство токенов от падения в 2026 году",
    "summary": "Десять крупнейших криптопроектов по объему байбэков потратили $1,17 млрд на выкуп собственных токенов в 2026 году. На Hyperliquid и pump.fun пришлось 79% общего объема обратных выкупов. Лишь четыре токена из десяти продемонстрировали рост, однако все опередили биткоин по ценовой динамике.",
    "link": "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Во Франции предложили сделать Париж центром токенизированных акций",
+   "summary": "Стратегическая группа по инновациям и токенизации представила 17 рекомендаций по повышению конкурентоспособности европейского финансового рынка. Среди них — превращение Парижа в ведущий центр токенизированных акций к 2030 году, унификация регулирования в ЕС и развитие евростейблкоинов.",
+   "link": "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij"
   }
  ],
  "day": "2026-12-23",
@@ -528,6 +533,7 @@
   "boba network объявила о закрытии l2сети",
   "в glassnode оценили перспективы восстановления биткоина после обвала",
   "ethereum foundation запустила ethbench для проверки способности иимоделей совершенствовать сеть",
-  "байбэки почти на 12 млрд не спасли большинство токенов от падения в 2026 году"
+  "байбэки почти на 12 млрд не спасли большинство токенов от падения в 2026 году",
+  "во франции предложили сделать париж центром токенизированных акций"
  ]
 }
