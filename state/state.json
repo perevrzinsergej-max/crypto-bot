@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/grayscale-nazvala-hype-pryvlekatelnym-dlya-ynvestytsyy-posle-padenyya-na-fone-kvantovykh-uhroz/": 1797677839.2937577,
   "https://forklog.com/v-bittensor-poyavilsya-ekstrennyj-tormoz-na-sluchaj-kvantovyh-atak": 1797679568.146865,
   "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket": 1797681436.871809,
   "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": 1797683806.0370595,
@@ -102,7 +101,8 @@
   "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu": 1798012191.113797,
   "https://incrypted.com/paribu-objasnyla-kak-ostanovyla-ataku-na-gorjachye-koshelky-byrzha-poobeshchala-kompensyrovat-potery-klyentam/": 1798015579.5558233,
   "https://forklog.com/news/razrabotchiki-ethereum-soglasovali-uskorennyj-perehod-k-postkvantovomu-konsensusu": 1798018961.127511,
-  "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/": 1798021831.4259996
+  "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/": 1798021831.4259996,
+  "https://forklog.com/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut": 1798025053.178671
  },
  "day_items": [
   {
@@ -188,6 +188,12 @@
    "title": "Президент подписал закон о регулировании крипторынка в Украине",
    "summary": "Президент Владимир Зеленский подписал закон о регулировании оборота виртуальных активов в Украине. Документ устанавливает правила налогообложения операций с криптоактивами и работы профильных компаний. Регуляторные полномочия распределят между НБУ и НКЦБФР. 23 декабря 2026 года президент Украины Владимир Зеленский подписал закон о регулировании оборота виртуальных активов.",
    "link": "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В Украине подписали закон о регулировании криптовалют",
+   "summary": "23 декабря закон № 5085-IX о регулировании оборота виртуальных активов в Украине получил статус подписанного. Основные положения документа вступят в силу 1 июля 2027 года. Закон предусматривает обязательную авторизацию криптосервисов и требования к защите клиентских активов.",
+   "link": "https://forklog.com/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut"
   }
  ],
  "day": "2026-12-23",
@@ -480,6 +486,7 @@
   "ииагенты anthropic начали придумывать собственные правила и скрывать информацию",
   "paribu объяснила как остановила атаку на горячие кошельки биржа пообещала компенсировать потери клиентам",
   "разработчики ethereum согласовали ускоренный переход к постквантовому консенсусу",
-  "президент подписал закон о регулировании крипторынка в украине"
+  "президент подписал закон о регулировании крипторынка в украине",
+  "в украине подписали закон о регулировании криптовалют"
  ]
 }
