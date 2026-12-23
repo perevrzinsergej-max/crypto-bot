@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/": 1797694275.5959413,
   "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/": 1797696753.973644,
   "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": 1797698992.821453,
   "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": 1797700898.314001,
@@ -101,7 +100,8 @@
   "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/": 1798027537.6173737,
   "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie": 1798031283.3328786,
   "https://forklog.com/boba-network-obyavila-o-zakrytii-l2-seti": 1798034912.683903,
-  "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala": 1798038030.677195
+  "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala": 1798038030.677195,
+  "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/": 1798040841.4633677
  },
  "day_items": [
   {
@@ -217,6 +217,12 @@
    "title": "В Glassnode оценили перспективы восстановления биткоина после обвала",
    "summary": "Биткоин может остаться в диапазоне $41 000–51 000 на протяжении новогодних праздников. Несмотря на стабилизацию цены, историческая статистика и отток капитала указывают на риск продолжения медвежьего тренда, считают аналитики Glassnode.",
    "link": "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Ethereum Foundation запустила EthBench для проверки способности ИИ-моделей совершенствовать сеть",
+   "summary": "Ethereum Foundation представила EthBench. Платформа нацелена на оценку способности ИИ-моделей работать с протоколом Ethereum. Исследователи протестировали 17 моделей на 195 заданиях. Первое место заняла GPT-6.3 Astra от OpenAI.",
+   "link": "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/"
   }
  ],
  "day": "2026-12-23",
@@ -514,6 +520,7 @@
   "сми intel планирует поставить иичипы китайским компаниям на сумму до 22 млрд",
   "российские стейблкоины пока не получат отдельного регулирования что это значит для пользователей",
   "boba network объявила о закрытии l2сети",
-  "в glassnode оценили перспективы восстановления биткоина после обвала"
+  "в glassnode оценили перспективы восстановления биткоина после обвала",
+  "ethereum foundation запустила ethbench для проверки способности иимоделей совершенствовать сеть"
  ]
 }
