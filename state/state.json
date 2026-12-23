@@ -100,7 +100,8 @@
   "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/": 1798040841.4633677,
   "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/": 1798043959.7831407,
   "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij": 1798046895.3011036,
-  "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957
+  "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957,
+  "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436
  },
  "day_items": [
   {
@@ -240,6 +241,12 @@
    "title": "В Украине меняют правила работы крипторынка",
    "summary": "В наступающем году, с июля в Украине меняются правила работы криптокомпаний. Все, желающие предоставлять услуги с виртуальными активами, обязаны будут проходить «авторизацию», говорится в разъяснениях, опубликованных Национальной комиссией по ценным бумагам и фондовому рынку Украины (НКЦБФР).",
    "link": "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Власти Китая хотят запретить производство оборудования для майнинга",
+   "summary": "Государственный комитет по развитию и реформам КНР (NDRC) собирается добавить к действующему в стране запрету майнинга запрет производства оборудования для майнинга. Доля китайских компаний на мировом рынке добывающих биткоин ASIC-устройств превышает 90%.",
+   "link": "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/"
   }
  ],
  "day": "2026-12-23",
@@ -541,6 +548,7 @@
   "ethereum foundation запустила ethbench для проверки способности иимоделей совершенствовать сеть",
   "байбэки почти на 12 млрд не спасли большинство токенов от падения в 2026 году",
   "во франции предложили сделать париж центром токенизированных акций",
-  "в украине меняют правила работы крипторынка"
+  "в украине меняют правила работы крипторынка",
+  "власти китая хотят запретить производство оборудования для майнинга"
  ]
 }
