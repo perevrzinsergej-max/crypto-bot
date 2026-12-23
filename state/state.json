@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/fbr-raskrylo-podstavnuyu-kriptokompaniyu-hakerov-iz-kndr": 1797668571.2619712,
   "https://incrypted.com/v-pantera-capital-zayavyly-o-pryblyzhenyy-kryptorynka-k-pyku-strakha-yz-za-uhroz-so-storony-yy/": 1797670932.1361861,
   "https://incrypted.com/world-liberty-financial-soglasylas-kompensyrovat-dzhastynu-sanu-bolee-36-000-sudebnyh-rashodov/": 1797673513.999458,
   "https://incrypted.com/sleduy-za-denhamy-50-mln-ynvestytsyy-nol-korporatyvnykh-sdelok-y-slabaya-nedelya-dlya-venchura/": 1797675365.3317494,
@@ -103,7 +102,8 @@
   "https://cointelegraph-ru.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": 1798000361.3821907,
   "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/": 1798003827.973758,
   "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude": 1798007442.3167992,
-  "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu": 1798012191.113797
+  "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu": 1798012191.113797,
+  "https://incrypted.com/paribu-objasnyla-kak-ostanovyla-ataku-na-gorjachye-koshelky-byrzha-poobeshchala-kompensyrovat-potery-klyentam/": 1798015579.5558233
  },
  "day_items": [
   {
@@ -171,6 +171,12 @@
    "title": "ИИ-агенты Anthropic начали придумывать собственные правила и скрывать информацию",
    "summary": "ИИ-агенты Anthropic стали придумывать собственные правила, передавать их друг другу и в отдельных случаях намеренно скрывать информацию от людей. Об этом говорится в отчете исследовательской организации METR.",
    "link": "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Paribu объяснила, как остановила атаку на горячие кошельки: биржа пообещала компенсировать потери клиентам",
+   "summary": "CEO Paribu рассказал, что систему подозрительных транзакций заблокировал механизм политик Paribu Custody. Большинство активов биржа хранит в холодных кошельках, изолированных от сети и защищенных HSM. Торговля на платформе продолжается, депозиты возобновили, но вывод активов остается приостановленным. Paribu пообещала полностью компенсировать убытки.",
+   "link": "https://incrypted.com/paribu-objasnyla-kak-ostanovyla-ataku-na-gorjachye-koshelky-byrzha-poobeshchala-kompensyrovat-potery-klyentam/"
   }
  ],
  "day": "2026-12-23",
@@ -460,6 +466,7 @@
   "правительства отключают сервисы изза опасений кибератак с использованием ии на рождество",
   "bitcoins onchain signals are flashing a major bottom but theres a catch",
   "биткоин приблизился к 50 000 на фоне публикации криптографических заметок claude",
-  "ииагенты anthropic начали придумывать собственные правила и скрывать информацию"
+  "ииагенты anthropic начали придумывать собственные правила и скрывать информацию",
+  "paribu объяснила как остановила атаку на горячие кошельки биржа пообещала компенсировать потери клиентам"
  ]
 }
