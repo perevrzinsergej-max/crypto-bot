@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797722444.1374426,
   "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404,
   "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/": 1797745454.4886322,
   "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811,
@@ -100,7 +99,8 @@
   "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/": 1798060346.8131013,
   "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798062676.554965,
   "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/": 1798065027.3436632,
-  "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/": 1798067961.1576946
+  "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/": 1798067961.1576946,
+  "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/": 1798070382.701011
  },
  "day_items": [
   {
@@ -126,6 +126,12 @@
    "title": "В 2026 году объем торгов Uniswap достиг 690 миллиардов долларов, опередив своих конкурентов DEX вместе взятых",
    "summary": "Децентрализованные биржи укрепили свои позиции по сравнению с централизованными платформами в 2026 году, поскольку Uniswap захватила 31% объема торгов DEX в основных сетях.",
    "link": "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "США подали в суд на Калифорнию, чтобы сохранить рынки спортивных прогнозов в Калши открытыми",
+   "summary": "CFTC хочет заблокировать правоприменение штата в отношении регулируемых бирж и их партнеров, поскольку Калифорния добивается прекращения торговли спортом по всему штату. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/"
   }
  ],
  "day": "2026-12-24",
@@ -434,6 +440,7 @@
   "ethereum has 20 more eth waiting to move between validators than to exit staking",
   "crypto inflows to sanctioned entities fell 32 to nearly 60 billion in 2026 trm labs",
   "владельцам айфонов посоветовали срочно защитить криптоаккаунты",
-  "uniswap clocked 690 billion in trading volume in 2026 outpacing its dex rivals combined"
+  "uniswap clocked 690 billion in trading volume in 2026 outpacing its dex rivals combined",
+  "us sues california to keep kalshis sports prediction markets open"
  ]
 }
