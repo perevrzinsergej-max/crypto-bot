@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/shy-nachnet-sozdavat-sobstvennykh-preemnykov-prohnoz-ot-delphi-digital-na-2027-hod/": 1797768955.0639784,
   "https://incrypted.com/weekly-novyj-paket-sanktsyj-podschety-vzlomov-povyshennoe-vnymanye-k-nvidia-y-prognozy-ekspertov/": 1797772832.9969587,
   "https://incrypted.com/near-predstavyla-hlavnye-dostyzhenyya-ekosystemy-za-2026-hod/": 1797776532.187323,
   "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi": 1797779380.4887488,
@@ -103,7 +102,8 @@
   "https://incrypted.com/immersivnye-audioobzory-gemini-notebook/": 1798105385.8663478,
   "https://cointelegraph-ru.com/news/telegram-v-rossii": 1798108580.7113767,
   "https://forklog.com/news/ai/openai-raskryla-novye-sluchai-neobychnogo-povedeniya-ii-agentov-pomimo-svadby": 1798111701.6184618,
-  "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov": 1798114280.1141083
+  "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov": 1798114280.1141083,
+  "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln": 1798117794.5403
  },
  "day_items": [
   {
@@ -213,6 +213,12 @@
    "title": "Власти США определили требования к регулированию стейблкоинов на уровне штатов",
    "summary": "23 декабря Минфин США опубликовал финальные правила, по которым местные режимы надзора будут проверять на соответствие федеральным нормам. GENIUS Act позволяет выбрать контроль со стороны штата эмитентам платежных стейблкоинов с объемом выпуска до $10 млрд. Заявки штатов рассмотрит комитет под председательством министра финансов.",
    "link": "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Взлом Butter Network затронул около 180 кошельков: ущерб оценили в $2,8 млн",
+   "summary": "Компания Blockaid обнаружила продолжающуюся атаку на кроссчейн-протокол Butter Network. По ее данным, злоумышленник использовал Router V3, чтобы вывести токены примерно из 179 кошельков в сетях Ethereum, BNB Chain, Arbitrum и Base. Общий ущерб на момент публикации оценки достиг около $2,8 млн.",
+   "link": "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln"
   }
  ],
  "day": "2026-12-24",
@@ -535,6 +541,7 @@
   "иммерсивные аудиообзоры в gemini notebook обзор и гайд",
   "что происходит с telegram в россии аудитория упала на 55 платные звезды стали анонимными",
   "openai раскрыла новые случаи необычного поведения ииагентов помимо свадьбы",
-  "власти сша определили требования к регулированию стейблкоинов на уровне штатов"
+  "власти сша определили требования к регулированию стейблкоинов на уровне штатов",
+  "взлом butter network затронул около 180 кошельков ущерб оценили в 28 млн"
  ]
 }
