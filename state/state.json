@@ -100,7 +100,8 @@
   "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798062676.554965,
   "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/": 1798065027.3436632,
   "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/": 1798067961.1576946,
-  "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/": 1798070382.701011
+  "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/": 1798070382.701011,
+  "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798073715.8445385
  },
  "day_items": [
   {
@@ -132,6 +133,12 @@
    "title": "США подали в суд на Калифорнию, чтобы сохранить рынки спортивных прогнозов в Калши открытыми",
    "summary": "CFTC хочет заблокировать правоприменение штата в отношении регулируемых бирж и их партнеров, поскольку Калифорния добивается прекращения торговли спортом по всему штату. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "5 тревожных способов, которыми ИИ может навсегда изменить конфиденциальность",
+   "summary": "Помните, когда для обеспечения конфиденциальности в Интернете использовали псевдоним и наклеивали наклейку на камеру вашего ноутбука? Возможно, эти дни прошли.",
+   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
   }
  ],
  "day": "2026-12-24",
@@ -441,6 +448,7 @@
   "crypto inflows to sanctioned entities fell 32 to nearly 60 billion in 2026 trm labs",
   "владельцам айфонов посоветовали срочно защитить криптоаккаунты",
   "uniswap clocked 690 billion in trading volume in 2026 outpacing its dex rivals combined",
-  "us sues california to keep kalshis sports prediction markets open"
+  "us sues california to keep kalshis sports prediction markets open",
+  "5 unsettling ways ai could change privacy forever"
  ]
 }
