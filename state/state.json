@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522,
   "https://incrypted.com/bytkoyn-etf-poteryaly-902-mln-tohda-kak-fondy-ethereum-vernulys-k-prytoku-kapytala/": 1797763347.6219556,
   "https://forklog.com/news/bitkoin-majnery-obespechili-sebe-v-tehase-dostup-k-energomoshhnostyam-na-9-7-gvt": 1797765180.7167776,
   "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/": 1797767106.186329,
@@ -104,7 +103,8 @@
   "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii": 1798093831.4027317,
   "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina": 1798098615.2178376,
   "https://incrypted.com/v-project-eleven-vyjavyly-kvantovuju-ujazvymost-u-80-yz-100-krupnejshyh-tokenov-erc-20/": 1798102082.9810545,
-  "https://incrypted.com/immersivnye-audioobzory-gemini-notebook/": 1798105385.8663478
+  "https://incrypted.com/immersivnye-audioobzory-gemini-notebook/": 1798105385.8663478,
+  "https://cointelegraph-ru.com/news/telegram-v-rossii": 1798108580.7113767
  },
  "day_items": [
   {
@@ -196,6 +196,12 @@
    "title": "Иммерсивные аудиообзоры в Gemini Notebook: обзор и гайд",
    "summary": "16 декабря 2026 года Google представила Immersive Audio Overviews ― новый формат аудиообзоров в Gemini Notebook. К привычному разговору двух ИИ-ведущих добавились фоновая музыка, звуковые эффекты, выбор числа спикеров, их ролей, языка и акцента. Функция вышла в статусе беты. По данным компании, за все время пользователи создали в сервисе более 250 млн аудиообзоров.",
    "link": "https://incrypted.com/immersivnye-audioobzory-gemini-notebook/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Что происходит с Telegram в России: аудитория упала на 55%, платные звезды стали анонимными",
+   "summary": "Telegram теряет пользователей в России, готовится к новым ограничениям на рекламу, а теперь еще и перестал показывать получателей платных звезд в истории операций. Редакция Cointelegraph RU собрала последние изменения вокруг мессенджера и разобралась, что они означают для пользователей, блогеров и рекламного рынка.",
+   "link": "https://cointelegraph-ru.com/news/telegram-v-rossii"
   }
  ],
  "day": "2026-12-24",
@@ -515,6 +521,7 @@
   "сэм альтман предложил пять принципов работы будущего федерального регулятора ии",
   "utexo запустил обеспеченный usdt токен в мейннете биткоина",
   "в project eleven выявили квантовую уязвимость у 80 из 100 крупнейших токенов erc20",
-  "иммерсивные аудиообзоры в gemini notebook обзор и гайд"
+  "иммерсивные аудиообзоры в gemini notebook обзор и гайд",
+  "что происходит с telegram в россии аудитория упала на 55 платные звезды стали анонимными"
  ]
 }
