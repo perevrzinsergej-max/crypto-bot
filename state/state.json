@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797791413.6234648,
   "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": 1797794323.033524,
   "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/": 1797796683.4154103,
   "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/": 1797799623.1411877,
@@ -103,7 +102,8 @@
   "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/": 1798127012.792944,
   "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/": 1798129711.6083083,
   "https://cointelegraph-ru.com/magazine/rasstrel-1-yanvarya": 1798132521.1395748,
-  "https://cointelegraph-ru.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798134964.9870877
+  "https://cointelegraph-ru.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798134964.9870877,
+  "https://cointelegraph-ru.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798137261.156735
  },
  "day_items": [
   {
@@ -255,6 +255,12 @@
    "title": "Butter Network призывает пользователей отозвать разрешения на токены после того, как потери от эксплойта превысили $3 млн",
    "summary": "Эксплойт смарт-контракта, связанный с Butter Network, вывел из криптокошельков, по оценкам, $3,2 млн.",
    "link": "https://cointelegraph-ru.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Достижения в области ИИ ускоряют планы банков по квантовой безопасности до 2027 года: Дэнни Райан",
+   "summary": "По словам сооснователя Etherealize Дэнни Райана, достижения в области ИИ заставляют банки модернизировать системы безопасности на несколько лет раньше, чем ожидалось.",
+   "link": "https://cointelegraph-ru.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan"
   }
  ],
  "day": "2026-12-24",
@@ -584,6 +590,7 @@
   "grayscale выделила пять способов заработка на криптовалютах какие проекты попали в список",
   "ииагенты атаковали финансовые учреждения за 30  ceo microsoft объяснил новую проблему кибербезопасности",
   "россияне записываются на расстрел с 1 января что такое госрасстрел и откуда взялся мем",
-  "butter network призывает пользователей отозвать разрешения на токены после того как потери от эксплойта превысили 3 млн"
+  "butter network призывает пользователей отозвать разрешения на токены после того как потери от эксплойта превысили 3 млн",
+  "достижения в области ии ускоряют планы банков по квантовой безопасности до 2027 года дэнни райан"
  ]
 }
