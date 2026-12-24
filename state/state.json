@@ -103,7 +103,8 @@
   "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/": 1798070382.701011,
   "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798073715.8445385,
   "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077229.3553007,
-  "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798080172.3257284
+  "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798080172.3257284,
+  "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798083119.2870996
  },
  "day_items": [
   {
@@ -153,6 +154,12 @@
    "title": "Evernode закроется и перезапустится после взлома, предостерегает от покупки EVR",
    "summary": "Evernode заявила, что в ее смарт-контрактах отсутствует функция аварийной паузы, что вынуждает их отключать сеть.",
    "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Полиция Сингапура и Tether вернули украденную криптовалюту на $3,8 млн за 6 часов",
+   "summary": "В этом году Tether заморозила незаконные активы на сумму более $3,7 млрд.",
+   "link": "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
   }
  ],
  "day": "2026-12-24",
@@ -465,6 +472,7 @@
   "us sues california to keep kalshis sports prediction markets open",
   "5 unsettling ways ai could change privacy forever",
   "evernode закроется и перезапустится после взлома призывает не покупать evr",
-  "evernode to shut down and relaunch after hack warns against buying evr"
+  "evernode to shut down and relaunch after hack warns against buying evr",
+  "полиция сингапура и tether вернули украденную криптовалюту на 38 млн за 6 часов"
  ]
 }
