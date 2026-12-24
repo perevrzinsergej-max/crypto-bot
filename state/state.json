@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": 1797743146.6498404,
   "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/": 1797745454.4886322,
   "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811,
   "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072,
@@ -105,7 +104,8 @@
   "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077229.3553007,
   "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798080172.3257284,
   "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798083119.2870996,
-  "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/": 1798086849.1892552
+  "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/": 1798086849.1892552,
+  "https://cointelegraph-ru.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals": 1798090288.956251
  },
  "day_items": [
   {
@@ -167,6 +167,12 @@
    "title": "Ethereum планирует приостановить действие ключевого штрафа за стейкинг в рамках обновления 26 января",
    "summary": "Glamsterdam приостановит слэшинг для некоторых противоречивых голосов валидаторов, сохранив при этом штрафы за стейкинг для противоречивых предложений блоков. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях из мира криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Более 70% опрошенных южнокорейских банков и брокеров рассматривают сделки со стейблкоинами",
+   "summary": "Опрос Банка Кореи также показал, что около 40% респондентов планируют увеличить долю участия в капитале криптовалютных бирж.",
+   "link": "https://cointelegraph-ru.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
   }
  ],
  "day": "2026-12-24",
@@ -481,6 +487,7 @@
   "evernode закроется и перезапустится после взлома призывает не покупать evr",
   "evernode to shut down and relaunch after hack warns against buying evr",
   "полиция сингапура и tether вернули украденную криптовалюту на 38 млн за 6 часов",
-  "ethereum plans to suspend a key staking penalty in its january 26 upgrade"
+  "ethereum plans to suspend a key staking penalty in its january 26 upgrade",
+  "более 70 опрошенных южнокорейских банков и брокеров рассматривают сделки со стейблкоинами"
  ]
 }
