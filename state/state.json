@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797805365.4245093,
   "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/": 1797808049.3865087,
   "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": 1797819005.2738838,
   "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": 1797828761.4323359,
@@ -104,7 +103,8 @@
   "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": 1798142872.3078048,
   "https://bits.media/kriptoinvestory-zhdut-ralli-santa-klausa-na-140-aktivnee-nesmotrya-na-plokhoy-dlya-bitkoina-god/": 1798145431.4574347,
   "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/": 1798147654.4956036,
-  "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798149996.1097064
+  "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798149996.1097064,
+  "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/": 1798152701.0755515
  },
  "day_items": [
   {
@@ -118,6 +118,12 @@
    "title": "Согласно правилам бухгалтерского учета США, прибыль биткойн-майнера Bitdeer в размере 66 миллионов долларов превращается в убыток в 179 миллионов долларов.",
    "summary": "Правила США лишили Bitdeer прибыли в 284,3 миллиона долларов от конвертируемого долга из прибыли Bitdeer за 2025 год, в то время как другие корректировки смягчили эффект. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Чтобы справиться с инфляцией ETH, ETF Ethereum от Grayscale требуется почти удвоенная доходность по ставкам.",
+   "summary": "По оценкам CryptoSlate, при декабрьских уровнях ставок ETHE потребуется валовая доходность 5,45%, чтобы соответствовать ежегодному росту предложения после комиссий, по сравнению с 1,26% для Mini. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
   }
  ],
  "day": "2026-12-25",
@@ -453,6 +459,7 @@
   "the year in data 5 charts that show how crypto changed in 2026",
   "криптоинвесторы ждут ралли сантаклауса на 140 активнее  несмотря на плохой для биткоина год",
   "bloomberg flags zombie crypto etf risk as twothirds earn under 300k in fees",
-  "bitcoin miner bitdeers 66 million profit turns into a 179 million loss under us accounting rules"
+  "bitcoin miner bitdeers 66 million profit turns into a 179 million loss under us accounting rules",
+  "grayscales ethereum etf needs nearly twice its staking yield to keep up with eth inflation"
  ]
 }
