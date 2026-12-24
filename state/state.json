@@ -104,7 +104,8 @@
   "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798073715.8445385,
   "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077229.3553007,
   "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798080172.3257284,
-  "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798083119.2870996
+  "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798083119.2870996,
+  "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/": 1798086849.1892552
  },
  "day_items": [
   {
@@ -160,6 +161,12 @@
    "title": "Полиция Сингапура и Tether вернули украденную криптовалюту на $3,8 млн за 6 часов",
    "summary": "В этом году Tether заморозила незаконные активы на сумму более $3,7 млрд.",
    "link": "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Ethereum планирует приостановить действие ключевого штрафа за стейкинг в рамках обновления 26 января",
+   "summary": "Glamsterdam приостановит слэшинг для некоторых противоречивых голосов валидаторов, сохранив при этом штрафы за стейкинг для противоречивых предложений блоков. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях из мира криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/"
   }
  ],
  "day": "2026-12-24",
@@ -473,6 +480,7 @@
   "5 unsettling ways ai could change privacy forever",
   "evernode закроется и перезапустится после взлома призывает не покупать evr",
   "evernode to shut down and relaunch after hack warns against buying evr",
-  "полиция сингапура и tether вернули украденную криптовалюту на 38 млн за 6 часов"
+  "полиция сингапура и tether вернули украденную криптовалюту на 38 млн за 6 часов",
+  "ethereum plans to suspend a key staking penalty in its january 26 upgrade"
  ]
 }
