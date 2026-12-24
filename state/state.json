@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/near-predstavyla-hlavnye-dostyzhenyya-ekosystemy-za-2026-hod/": 1797776532.187323,
   "https://forklog.com/news/itogi-nedeli-kriptorynok-kyrgyzstana-popal-pod-sanktsii-es-rossiya-peresmatrivaet-nalogi": 1797779380.4887488,
   "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458,
   "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913,
@@ -103,7 +102,8 @@
   "https://forklog.com/news/ai/openai-raskryla-novye-sluchai-neobychnogo-povedeniya-ii-agentov-pomimo-svadby": 1798111701.6184618,
   "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov": 1798114280.1141083,
   "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln": 1798117794.5403,
-  "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc": 1798121306.447623
+  "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc": 1798121306.447623,
+  "https://incrypted.com/kyrgyzstan-nameren-dobytsja-peresmotra-sanktsyj-protyv-kryptosektora/": 1798124279.8115492
  },
  "day_items": [
   {
@@ -225,6 +225,12 @@
    "title": "Исследователи предупредили о квантовой угрозе для USDT и USDC",
    "summary": "У 80 из 100 крупнейших токенов стандарта ERC-20 обнаружили ключи управления, подверженные риску будущих квантовых и ИИ-атак. Об этом говорится в исследовании компании Project Eleven.",
    "link": "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Кыргызстан намерен добиться пересмотра санкций против криптосектора",
+   "summary": "Глава НАВА обсудил с послом Великобритании санкционные риски и регулирование крипторынка. Ведомство намерено добиваться пересмотра ограничительных мер посредством дипломатических и правовых механизмов. Переговоры состоялись на фоне введения ЕС санкций против криптосектора Кыргызстана.",
+   "link": "https://incrypted.com/kyrgyzstan-nameren-dobytsja-peresmotra-sanktsyj-protyv-kryptosektora/"
   }
  ],
  "day": "2026-12-24",
@@ -549,6 +555,7 @@
   "openai раскрыла новые случаи необычного поведения ииагентов помимо свадьбы",
   "власти сша определили требования к регулированию стейблкоинов на уровне штатов",
   "взлом butter network затронул около 180 кошельков ущерб оценили в 28 млн",
-  "исследователи предупредили о квантовой угрозе для usdt и usdc"
+  "исследователи предупредили о квантовой угрозе для usdt и usdc",
+  "кыргызстан намерен добиться пересмотра санкций против криптосектора"
  ]
 }
