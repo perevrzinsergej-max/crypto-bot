@@ -103,185 +103,18 @@
   "https://cointelegraph-ru.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798137261.156735,
   "https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/": 1798140447.9983623,
   "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": 1798142872.3078048,
-  "https://bits.media/kriptoinvestory-zhdut-ralli-santa-klausa-na-140-aktivnee-nesmotrya-na-plokhoy-dlya-bitkoina-god/": 1798145431.4574347
+  "https://bits.media/kriptoinvestory-zhdut-ralli-santa-klausa-na-140-aktivnee-nesmotrya-na-plokhoy-dlya-bitkoina-god/": 1798145431.4574347,
+  "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/": 1798147654.4956036
  },
  "day_items": [
   {
-   "source": "CryptoSlate",
-   "title": "У Ethereum на 20% больше ETH, ожидающих перемещения между валидаторами, чем выхода из стейкинга",
-   "summary": "Согласно снимку Beaconchain от 23 декабря, очередь консолидации примерно на 20% превышает полный выход, что имеет разные последствия для того, сколько ETH станет ликвидным. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/"
-  },
-  {
-   "source": "The Block",
-   "title": "Приток криптовалюты в организации, попавшие под санкции, упал на 32% до почти $60 млрд в 2026 году: TRM Labs",
-   "summary": "Крипто-санкции достигли рекордного уровня в 2026 году, поскольку незаконные финансовые сети начинают перекрываться.",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Владельцам айфонов посоветовали срочно защитить криптоаккаунты",
-   "summary": "Людям с айфонами стоит срочно обновиться до версии операционной системы iOS 27.3.1., объявил основатель специализирующейся на безопасности блокчейнов и расследовании криптовалютных взломов компании SlowMist Юй Сянь (Yu Xian). Обновление поможет устранить критическую уязвимость, пояснил предприниматель.",
-   "link": "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/"
-  },
-  {
    "source": "CryptoPotato",
-   "title": "В 2026 году объем торгов Uniswap достиг 690 миллиардов долларов, опередив своих конкурентов DEX вместе взятых",
-   "summary": "Децентрализованные биржи укрепили свои позиции по сравнению с централизованными платформами в 2026 году, поскольку Uniswap захватила 31% объема торгов DEX в основных сетях.",
-   "link": "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "США подали в суд на Калифорнию, чтобы сохранить рынки спортивных прогнозов в Калши открытыми",
-   "summary": "CFTC хочет заблокировать правоприменение штата в отношении регулируемых бирж и их партнеров, поскольку Калифорния добивается прекращения торговли спортом по всему штату. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "5 тревожных способов, которыми ИИ может навсегда изменить конфиденциальность",
-   "summary": "Помните, когда для обеспечения конфиденциальности в Интернете использовали псевдоним и наклеивали наклейку на камеру вашего ноутбука? Возможно, эти дни прошли.",
-   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Evernode закроется и перезапустится после взлома, призывает не покупать EVR",
-   "summary": "Evernode заявила, что в ее смарт-контрактах отсутствует функция экстренной паузы, поэтому сеть придется закрыть.",
-   "link": "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Evernode закроется и перезапустится после взлома, предостерегает от покупки EVR",
-   "summary": "Evernode заявила, что в ее смарт-контрактах отсутствует функция аварийной паузы, что вынуждает их отключать сеть.",
-   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Полиция Сингапура и Tether вернули украденную криптовалюту на $3,8 млн за 6 часов",
-   "summary": "В этом году Tether заморозила незаконные активы на сумму более $3,7 млрд.",
-   "link": "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Ethereum планирует приостановить действие ключевого штрафа за стейкинг в рамках обновления 26 января",
-   "summary": "Glamsterdam приостановит слэшинг для некоторых противоречивых голосов валидаторов, сохранив при этом штрафы за стейкинг для противоречивых предложений блоков. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях из мира криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Более 70% опрошенных южнокорейских банков и брокеров рассматривают сделки со стейблкоинами",
-   "summary": "Опрос Банка Кореи также показал, что около 40% респондентов планируют увеличить долю участия в капитале криптовалютных бирж.",
-   "link": "https://cointelegraph-ru.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Сэм Альтман предложил пять принципов работы будущего федерального регулятора ИИ",
-   "summary": "Глава OpenAI Сэм Альтман предложил наделить будущего федерального регулятора США полномочиями устанавливать пределы возможностей ИИ-моделей.",
-   "link": "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Utexo запустил обеспеченный USDT токен в мейннете биткоина",
-   "summary": "Поддерживаемый Tether cтартап Utexo начал выпускать в основной сети биткоина мостовую версию стейблкоина USDT. Для этого используется протокол RGB, который позволяет проводить конфиденциальные переводы: сведения о суммах и участниках операций не публикуются в открытом блокчейне.",
-   "link": "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina"
-  },
-  {
-   "source": "Incrypted",
-   "title": "В Project Eleven выявили квантовую уязвимость у 80 из 100 крупнейших токенов ERC-20",
-   "summary": "Эксперты Project Eleven выявили потенциальную уязвимость административных ключей 80 токенов стандарта ERC-20. Среди подверженных риску активов — USDT, USDC, PYUSD, ONDO и BUIDL. Переход Ethereum на постквантовую криптографию не гарантирует безопасность развернутых на базе сети протоколов.",
-   "link": "https://incrypted.com/v-project-eleven-vyjavyly-kvantovuju-ujazvymost-u-80-yz-100-krupnejshyh-tokenov-erc-20/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Иммерсивные аудиообзоры в Gemini Notebook: обзор и гайд",
-   "summary": "16 декабря 2026 года Google представила Immersive Audio Overviews ― новый формат аудиообзоров в Gemini Notebook. К привычному разговору двух ИИ-ведущих добавились фоновая музыка, звуковые эффекты, выбор числа спикеров, их ролей, языка и акцента. Функция вышла в статусе беты. По данным компании, за все время пользователи создали в сервисе более 250 млн аудиообзоров.",
-   "link": "https://incrypted.com/immersivnye-audioobzory-gemini-notebook/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Что происходит с Telegram в России: аудитория упала на 55%, платные звезды стали анонимными",
-   "summary": "Telegram теряет пользователей в России, готовится к новым ограничениям на рекламу, а теперь еще и перестал показывать получателей платных звезд в истории операций. Редакция Cointelegraph RU собрала последние изменения вокруг мессенджера и разобралась, что они означают для пользователей, блогеров и рекламного рынка.",
-   "link": "https://cointelegraph-ru.com/news/telegram-v-rossii"
-  },
-  {
-   "source": "ForkLog",
-   "title": "OpenAI раскрыла новые случаи необычного поведения ИИ-агентов помимо «свадьбы»",
-   "summary": "OpenAI обнаружила проявления необычного поведения ИИ-агентов не только в эксперименте EIM-1, участники которого сыграли виртуальную свадьбу и создали модель-«дочь». В других исследованиях системы также начинали совместно писать художественные тексты.",
-   "link": "https://forklog.com/news/ai/openai-raskryla-novye-sluchai-neobychnogo-povedeniya-ii-agentov-pomimo-svadby"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Власти США определили требования к регулированию стейблкоинов на уровне штатов",
-   "summary": "23 декабря Минфин США опубликовал финальные правила, по которым местные режимы надзора будут проверять на соответствие федеральным нормам. GENIUS Act позволяет выбрать контроль со стороны штата эмитентам платежных стейблкоинов с объемом выпуска до $10 млрд. Заявки штатов рассмотрит комитет под председательством министра финансов.",
-   "link": "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Взлом Butter Network затронул около 180 кошельков: ущерб оценили в $2,8 млн",
-   "summary": "Компания Blockaid обнаружила продолжающуюся атаку на кроссчейн-протокол Butter Network. По ее данным, злоумышленник использовал Router V3, чтобы вывести токены примерно из 179 кошельков в сетях Ethereum, BNB Chain, Arbitrum и Base. Общий ущерб на момент публикации оценки достиг около $2,8 млн.",
-   "link": "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Исследователи предупредили о квантовой угрозе для USDT и USDC",
-   "summary": "У 80 из 100 крупнейших токенов стандарта ERC-20 обнаружили ключи управления, подверженные риску будущих квантовых и ИИ-атак. Об этом говорится в исследовании компании Project Eleven.",
-   "link": "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Кыргызстан намерен добиться пересмотра санкций против криптосектора",
-   "summary": "Глава НАВА обсудил с послом Великобритании санкционные риски и регулирование крипторынка. Ведомство намерено добиваться пересмотра ограничительных мер посредством дипломатических и правовых механизмов. Переговоры состоялись на фоне введения ЕС санкций против криптосектора Кыргызстана.",
-   "link": "https://incrypted.com/kyrgyzstan-nameren-dobytsja-peresmotra-sanktsyj-protyv-kryptosektora/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Grayscale выделила пять способов заработка на криптовалютах: какие проекты попали в список",
-   "summary": "Grayscale назвала пять направлений получения дохода в криптоиндустрии. Среди примеров компания назвала Ethereum, Solana, Hyperliquid, Ethena, Sky, Aave, Uniswap и другие проекты. По данным Grayscale, DeFi-протоколы сгенерировали $33 млрд комиссий с начала 2023 года, а объем токенизированных реальных активов превысил $41 млрд.",
-   "link": "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "ИИ-агенты атаковали финансовые учреждения за $30 — CEO Microsoft объяснил новую проблему кибербезопасности",
-   "summary": "Microsoft обнаружила сотни открытых серверов с инструментами для автоматизации кибератак и проанализировала переписку злоумышленников с ИИ-агентами. В одном случае атака на 25 доменов финансовых учреждений обошлась оператору примерно в $30 за пять дней.",
-   "link": "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Россияне записываются на расстрел с 1 января: что такое «Госрасстрел» и откуда взялся мем",
-   "summary": "В России набирает популярность мрачная шутка о том, что с 1 января 2027 года всех граждан якобы расстреляют: вирусный пост в X превратился в масштабный флешмоб, а затем получил собственный сайт с электронной очередью.",
-   "link": "https://cointelegraph-ru.com/magazine/rasstrel-1-yanvarya"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Butter Network призывает пользователей отозвать разрешения на токены после того, как потери от эксплойта превысили $3 млн",
-   "summary": "Эксплойт смарт-контракта, связанный с Butter Network, вывел из криптокошельков, по оценкам, $3,2 млн.",
-   "link": "https://cointelegraph-ru.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Достижения в области ИИ ускоряют планы банков по квантовой безопасности до 2027 года: Дэнни Райан",
-   "summary": "По словам сооснователя Etherealize Дэнни Райана, достижения в области ИИ заставляют банки модернизировать системы безопасности на несколько лет раньше, чем ожидалось.",
-   "link": "https://cointelegraph-ru.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan"
-  },
-  {
-   "source": "Bits.media",
-   "title": "«Зомби-ETF» могут занять две трети рынка криптофондов",
-   "summary": "На крипторынке к концу 2026 года скопилось так много фондов, отслеживающих курс криптовалют, что около двух третей может по факту прекратить работу. Они продолжат существовать в режиме «зомби-ETF», предполагают эксперты агентства Bloomberg.",
-   "link": "https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/"
-  },
-  {
-   "source": "The Block",
-   "title": "Год в данных: 5 графиков, показывающих, как изменилась криптовалюта в 2026 году",
-   "summary": "Отслеживание крупнейших изменений в криптовалюте: от вывода средств из ETF и остановки роста стейблкоинов до прогнозирования рыночных показателей и корпоративных казначейств.",
-   "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Криптоинвесторы ждут «Ралли Санта-Клауса» на 140% активнее — несмотря на плохой для биткоина год",
-   "summary": "После декабрьского падения биткоина более чем на 20% обсуждения вероятности «Ралли Санта-Клауса» в социальных сетях внезапно стали активнее на 140%, обратили внимание Bitcoin News. Впрочем, 16 лет истории цифровых активов свидетельствуют: праздничные недели куда менее предсказуемы, чем принято считать.",
-   "link": "https://bits.media/kriptoinvestory-zhdut-ralli-santa-klausa-na-140-aktivnee-nesmotrya-na-plokhoy-dlya-bitkoina-god/"
+   "title": "Bloomberg отмечает риск Zombie Crypto ETF, поскольку две трети зарабатывают менее 300 тысяч долларов на комиссионных",
+   "summary": "Доходы от комиссий занимают первое место: IBIT от BlackRock и GBTC от Grayscale получают около половины от предполагаемых 347 миллионов долларов, в то время как 69 криптовалютных ETF зарабатывают менее 50 000 долларов каждый.",
+   "link": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/"
   }
  ],
- "day": "2026-12-24",
+ "day": "2026-12-25",
  "last_digest": "2026-12-24",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -612,6 +445,7 @@
   "достижения в области ии ускоряют планы банков по квантовой безопасности до 2027 года дэнни райан",
   "зомбиetf могут занять две трети рынка криптофондов",
   "the year in data 5 charts that show how crypto changed in 2026",
-  "криптоинвесторы ждут ралли сантаклауса на 140 активнее  несмотря на плохой для биткоина год"
+  "криптоинвесторы ждут ралли сантаклауса на 140 активнее  несмотря на плохой для биткоина год",
+  "bloomberg flags zombie crypto etf risk as twothirds earn under 300k in fees"
  ]
 }
