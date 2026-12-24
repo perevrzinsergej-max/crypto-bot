@@ -102,7 +102,8 @@
   "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/": 1798067961.1576946,
   "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/": 1798070382.701011,
   "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798073715.8445385,
-  "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077229.3553007
+  "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077229.3553007,
+  "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798080172.3257284
  },
  "day_items": [
   {
@@ -146,6 +147,12 @@
    "title": "Evernode закроется и перезапустится после взлома, призывает не покупать EVR",
    "summary": "Evernode заявила, что в ее смарт-контрактах отсутствует функция экстренной паузы, поэтому сеть придется закрыть.",
    "link": "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Evernode закроется и перезапустится после взлома, предостерегает от покупки EVR",
+   "summary": "Evernode заявила, что в ее смарт-контрактах отсутствует функция аварийной паузы, что вынуждает их отключать сеть.",
+   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
   }
  ],
  "day": "2026-12-24",
@@ -457,6 +464,7 @@
   "uniswap clocked 690 billion in trading volume in 2026 outpacing its dex rivals combined",
   "us sues california to keep kalshis sports prediction markets open",
   "5 unsettling ways ai could change privacy forever",
-  "evernode закроется и перезапустится после взлома призывает не покупать evr"
+  "evernode закроется и перезапустится после взлома призывает не покупать evr",
+  "evernode to shut down and relaunch after hack warns against buying evr"
  ]
 }
