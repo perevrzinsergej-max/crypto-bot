@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/": 1797751613.354811,
   "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072,
   "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546,
   "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106,
@@ -105,7 +104,8 @@
   "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798083119.2870996,
   "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/": 1798086849.1892552,
   "https://cointelegraph-ru.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals": 1798090288.956251,
-  "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii": 1798093831.4027317
+  "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii": 1798093831.4027317,
+  "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina": 1798098615.2178376
  },
  "day_items": [
   {
@@ -179,6 +179,12 @@
    "title": "Сэм Альтман предложил пять принципов работы будущего федерального регулятора ИИ",
    "summary": "Глава OpenAI Сэм Альтман предложил наделить будущего федерального регулятора США полномочиями устанавливать пределы возможностей ИИ-моделей.",
    "link": "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Utexo запустил обеспеченный USDT токен в мейннете биткоина",
+   "summary": "Поддерживаемый Tether cтартап Utexo начал выпускать в основной сети биткоина мостовую версию стейблкоина USDT. Для этого используется протокол RGB, который позволяет проводить конфиденциальные переводы: сведения о суммах и участниках операций не публикуются в открытом блокчейне.",
+   "link": "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina"
   }
  ],
  "day": "2026-12-24",
@@ -495,6 +501,7 @@
   "полиция сингапура и tether вернули украденную криптовалюту на 38 млн за 6 часов",
   "ethereum plans to suspend a key staking penalty in its january 26 upgrade",
   "более 70 опрошенных южнокорейских банков и брокеров рассматривают сделки со стейблкоинами",
-  "сэм альтман предложил пять принципов работы будущего федерального регулятора ии"
+  "сэм альтман предложил пять принципов работы будущего федерального регулятора ии",
+  "utexo запустил обеспеченный usdt токен в мейннете биткоина"
  ]
 }
