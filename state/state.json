@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/ni-odin-zapushhennyj-v-2026-godu-mem-token-ne-dostig-kapitalizatsii-1-mlrd": 1797754239.1259072,
   "https://incrypted.com/anthropic-ohranychyt-vozmozhnosty-claude-v-razrabotke-yy-yz-za-ryska-potery-chelovecheskoho-kontrolya/": 1797756725.9370546,
   "https://forklog.com/news/ai/openai-predstavila-dokazatelstvo-rangovoj-chasti-odnoj-iz-zadach-tysyacheletiya": 1797758880.7106,
   "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii": 1797760957.6173522,
@@ -105,7 +104,8 @@
   "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/": 1798086849.1892552,
   "https://cointelegraph-ru.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals": 1798090288.956251,
   "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii": 1798093831.4027317,
-  "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina": 1798098615.2178376
+  "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina": 1798098615.2178376,
+  "https://incrypted.com/v-project-eleven-vyjavyly-kvantovuju-ujazvymost-u-80-yz-100-krupnejshyh-tokenov-erc-20/": 1798102082.9810545
  },
  "day_items": [
   {
@@ -185,6 +185,12 @@
    "title": "Utexo запустил обеспеченный USDT токен в мейннете биткоина",
    "summary": "Поддерживаемый Tether cтартап Utexo начал выпускать в основной сети биткоина мостовую версию стейблкоина USDT. Для этого используется протокол RGB, который позволяет проводить конфиденциальные переводы: сведения о суммах и участниках операций не публикуются в открытом блокчейне.",
    "link": "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina"
+  },
+  {
+   "source": "Incrypted",
+   "title": "В Project Eleven выявили квантовую уязвимость у 80 из 100 крупнейших токенов ERC-20",
+   "summary": "Эксперты Project Eleven выявили потенциальную уязвимость административных ключей 80 токенов стандарта ERC-20. Среди подверженных риску активов — USDT, USDC, PYUSD, ONDO и BUIDL. Переход Ethereum на постквантовую криптографию не гарантирует безопасность развернутых на базе сети протоколов.",
+   "link": "https://incrypted.com/v-project-eleven-vyjavyly-kvantovuju-ujazvymost-u-80-yz-100-krupnejshyh-tokenov-erc-20/"
   }
  ],
  "day": "2026-12-24",
@@ -502,6 +508,7 @@
   "ethereum plans to suspend a key staking penalty in its january 26 upgrade",
   "более 70 опрошенных южнокорейских банков и брокеров рассматривают сделки со стейблкоинами",
   "сэм альтман предложил пять принципов работы будущего федерального регулятора ии",
-  "utexo запустил обеспеченный usdt токен в мейннете биткоина"
+  "utexo запустил обеспеченный usdt токен в мейннете биткоина",
+  "в project eleven выявили квантовую уязвимость у 80 из 100 крупнейших токенов erc20"
  ]
 }
