@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/": 1797781551.0123458,
   "https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797785134.1608913,
   "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797788654.3417737,
   "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797791413.6234648,
@@ -103,7 +102,8 @@
   "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln": 1798117794.5403,
   "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc": 1798121306.447623,
   "https://incrypted.com/kyrgyzstan-nameren-dobytsja-peresmotra-sanktsyj-protyv-kryptosektora/": 1798124279.8115492,
-  "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/": 1798127012.792944
+  "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/": 1798127012.792944,
+  "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/": 1798129711.6083083
  },
  "day_items": [
   {
@@ -237,6 +237,12 @@
    "title": "Grayscale выделила пять способов заработка на криптовалютах: какие проекты попали в список",
    "summary": "Grayscale назвала пять направлений получения дохода в криптоиндустрии. Среди примеров компания назвала Ethereum, Solana, Hyperliquid, Ethena, Sky, Aave, Uniswap и другие проекты. По данным Grayscale, DeFi-протоколы сгенерировали $33 млрд комиссий с начала 2023 года, а объем токенизированных реальных активов превысил $41 млрд.",
    "link": "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "ИИ-агенты атаковали финансовые учреждения за $30 — CEO Microsoft объяснил новую проблему кибербезопасности",
+   "summary": "Microsoft обнаружила сотни открытых серверов с инструментами для автоматизации кибератак и проанализировала переписку злоумышленников с ИИ-агентами. В одном случае атака на 25 доменов финансовых учреждений обошлась оператору примерно в $30 за пять дней.",
+   "link": "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/"
   }
  ],
  "day": "2026-12-24",
@@ -563,6 +569,7 @@
   "взлом butter network затронул около 180 кошельков ущерб оценили в 28 млн",
   "исследователи предупредили о квантовой угрозе для usdt и usdc",
   "кыргызстан намерен добиться пересмотра санкций против криптосектора",
-  "grayscale выделила пять способов заработка на криптовалютах какие проекты попали в список"
+  "grayscale выделила пять способов заработка на криптовалютах какие проекты попали в список",
+  "ииагенты атаковали финансовые учреждения за 30  ceo microsoft объяснил новую проблему кибербезопасности"
  ]
 }
