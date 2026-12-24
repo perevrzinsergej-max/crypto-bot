@@ -101,7 +101,8 @@
   "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/": 1798065027.3436632,
   "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/": 1798067961.1576946,
   "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/": 1798070382.701011,
-  "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798073715.8445385
+  "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798073715.8445385,
+  "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077229.3553007
  },
  "day_items": [
   {
@@ -139,6 +140,12 @@
    "title": "5 тревожных способов, которыми ИИ может навсегда изменить конфиденциальность",
    "summary": "Помните, когда для обеспечения конфиденциальности в Интернете использовали псевдоним и наклеивали наклейку на камеру вашего ноутбука? Возможно, эти дни прошли.",
    "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Evernode закроется и перезапустится после взлома, призывает не покупать EVR",
+   "summary": "Evernode заявила, что в ее смарт-контрактах отсутствует функция экстренной паузы, поэтому сеть придется закрыть.",
+   "link": "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
   }
  ],
  "day": "2026-12-24",
@@ -449,6 +456,7 @@
   "владельцам айфонов посоветовали срочно защитить криптоаккаунты",
   "uniswap clocked 690 billion in trading volume in 2026 outpacing its dex rivals combined",
   "us sues california to keep kalshis sports prediction markets open",
-  "5 unsettling ways ai could change privacy forever"
+  "5 unsettling ways ai could change privacy forever",
+  "evernode закроется и перезапустится после взлома призывает не покупать evr"
  ]
 }
