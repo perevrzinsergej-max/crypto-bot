@@ -107,7 +107,8 @@
   "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896,
   "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383,
   "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii": 1798202232.074595,
-  "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472
+  "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472,
+  "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331
  },
  "day_items": [
   {
@@ -211,6 +212,12 @@
    "title": "WalletConnect сообщила об утечке данных пользователей",
    "summary": "21 и 22 декабря злоумышленник получил доступ к части внутренних систем WalletConnect. Утечка затронула персональные данные некоторых пользователей WalletConnect Pay, а также контактные данные и идентификаторы проектов ряда клиентов, партнеров, разработчиков и пользователей панелей управления WalletConnect и Reown. Число пострадавших не раскрыли.",
    "link": "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Coinbase подтвердила кражу корпоративных средств",
+   "summary": "25 декабря криптовалютная биржа Coinbase сообщила о краже принадлежащих компании средств в результате эксплуатации уязвимости платформы. There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform. The bug has been patched, and we are pursuing the individuals responsible and working to",
+   "link": "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv"
   }
  ],
  "day": "2026-12-25",
@@ -561,6 +568,7 @@
   "evernode объявил о закрытии и перезапуске сети после взлома",
   "глава signal допустила исчезновение приватных переписок через два года",
   "папа римский предупредил о растущих рисках ии",
-  "walletconnect сообщила об утечке данных пользователей"
+  "walletconnect сообщила об утечке данных пользователей",
+  "coinbase подтвердила кражу корпоративных средств"
  ]
 }
