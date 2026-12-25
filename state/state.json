@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/": 1797849134.4520552,
   "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/": 1797852547.7010398,
   "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
   "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
@@ -107,7 +106,8 @@
   "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335,
   "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324,
   "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948,
-  "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123
+  "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123,
+  "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896
  },
  "day_items": [
   {
@@ -187,6 +187,12 @@
    "title": "Биткоин поднялся выше $50 000. Что происходит на крипторынке 25 декабря и ждать ли продолжения роста",
    "summary": "Биткоин (BTC) впервые с 10 декабря преодолел отметку $50 000, прибавив около 4% за сутки. Вместе с ним выросли крупнейшие альткоины, а трейдеры, ставившие на дальнейшее падение рынка, понесли значительные потери. Редакция Cointelegraph RU разбирается, что происходит с криптовалютами, почему BTC пошел вверх и каких уровней ждут аналитики.",
    "link": "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Evernode объявил о закрытии и перезапуске сети после взлома",
+   "summary": "В результате атаки пострадали более 2000 аккаунтов Evernode. Злоумышленник похитил около 2,89 млн EVR и 592 000 XAH. Команда проекта намерена выпустить новый токен и распределить его на основе снимка балансов до взлома.",
+   "link": "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/"
   }
  ],
  "day": "2026-12-25",
@@ -533,6 +539,7 @@
   "сотрудники meta предупреждали о риске оттока трафика у издателей изза ии",
   "ft за год криптоимперия семьи трампа подешевела на 85 млрд",
   "майкл сэйлор спрогнозировал будущее биткоина после завершения эмиссии",
-  "биткоин поднялся выше 50 000 что происходит на крипторынке 25 декабря и ждать ли продолжения роста"
+  "биткоин поднялся выше 50 000 что происходит на крипторынке 25 декабря и ждать ли продолжения роста",
+  "evernode объявил о закрытии и перезапуске сети после взлома"
  ]
 }
