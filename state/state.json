@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665,
   "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276,
   "https://cointelegraph-ru.com/news/crypto-news-21-dec": 1797878118.9021742,
   "https://bits.media/rossiyanka-poznakomilas-s-kriptoinvestorom-i-poteryala-1-4-mln-rubley/": 1797881264.7623155,
@@ -108,7 +107,8 @@
   "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331,
   "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/": 1798211666.1773212,
   "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252,
-  "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798216646.9270859
+  "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798216646.9270859,
+  "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/": 1798219305.4038155
  },
  "day_items": [
   {
@@ -236,6 +236,12 @@
    "title": "Биткоин достигает $50 тыс., но Glassnode предупреждает: дно рынка может быть еще не пройдено",
    "summary": "Исторические рыночные модели указывают на то, что биткоин остается уязвимым для новых минимумов в течение трех месяцев после масштабной распродажи.",
    "link": "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Трамп заявил о намерении подписать закон об ужесточении экспорта ИИ-чипов",
+   "summary": "Трамп исключил возможность наложения вето на Export Controls Modernization Act. Законодательная инициатива предусматривает ужесточение контроля за экспортом передовых полупроводников. Китай пригрозил ответными мерами, акции ряда производителей чипов снизились.",
+   "link": "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/"
   }
  ],
  "day": "2026-12-25",
@@ -590,6 +596,7 @@
   "coinbase подтвердила кражу корпоративных средств",
   "криптосанкции сша британии и ес выросли на 70 подсанкционные структуры получили 599 млрд",
   "голосование валидаторов за переход xrp ledger на постквантовую криптографию запланировали на март 2027 года",
-  "биткоин достигает 50 тыс но glassnode предупреждает дно рынка может быть еще не пройдено"
+  "биткоин достигает 50 тыс но glassnode предупреждает дно рынка может быть еще не пройдено",
+  "трамп заявил о намерении подписать закон об ужесточении экспорта иичипов"
  ]
 }
