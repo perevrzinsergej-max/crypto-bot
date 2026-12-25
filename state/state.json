@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797891314.510836,
   "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/": 1797893705.6235185,
   "https://cointelegraph-ru.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": 1797895626.7511356,
   "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/": 1797897631.456932,
@@ -109,7 +108,8 @@
   "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/": 1798229246.6053073,
   "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/": 1798231613.4156227,
   "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/": 1798234097.619787,
-  "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/": 1798236324.033932
+  "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/": 1798236324.033932,
+  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach": 1798238783.29925
  },
  "day_items": [
   {
@@ -123,6 +123,12 @@
    "title": "Жестокий год для XRP заканчивается предложением уничтожить активы Ripple на сумму 25 миллиардов долларов.",
    "summary": "Правила голосования делают 1 января недостижимым, но последующие изменения все равно могут повлиять на любое условное депонирование, ожидающее завершения. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Оператор Lido Launchnodes выйдет из валидаторов Ethereum из-за нарушения безопасности",
+   "summary": "По оценкам ончейн-анализа, валидаторы, владеющие 289 миллионами долларов в эфире, прекратили выполнять свои обязанности за два дня до того, как Лидо раскрыл нарушение.",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
   }
  ],
  "day": "2026-12-26",
@@ -485,6 +491,7 @@
   "артур хейс ждет к марту биткоин по 90 000",
   "finlands plan to automate crypto taxes has one big problem",
   "биткоин на российских биржах  дороже мирового рынка",
-  "xrps brutal year ends with a proposal to destroy 25 billion of ripples holdings"
+  "xrps brutal year ends with a proposal to destroy 25 billion of ripples holdings",
+  "lido operator launchnodes to exit ethereum validators following security breach"
  ]
 }
