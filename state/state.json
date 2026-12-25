@@ -105,7 +105,8 @@
   "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/": 1798152701.0755515,
   "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/": 1798155014.2163448,
   "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/": 1798157171.653369,
-  "https://cointelegraph-ru.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798164875.8665354
+  "https://cointelegraph-ru.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798164875.8665354,
+  "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf": 1798167843.6286843
  },
  "day_items": [
   {
@@ -143,6 +144,12 @@
    "title": "6 главных вопросов о безопасности криптовалют в этом году",
    "summary": "В этом году в криптовалюте украдено более $9 млрд. Мы задаём экспертам по безопасности самые острые вопросы, волнующие держателей криптовалюты на пороге 2027 года.",
    "link": "https://cointelegraph-ru.com/magazine/6-of-the-biggest-crypto-security-questions-this-year"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Ondo и Asset Management One изучат токенизацию японских ETF",
+   "summary": "Ondo Finance и японская Asset Management One подписали меморандум о возможной токенизации биржевых фондов (ETF) в публичных блокчейнах. По данным Ondo, проект рассчитан на инвесторов за пределами США, которым разрешено покупать такие активы.",
+   "link": "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf"
   }
  ],
  "day": "2026-12-25",
@@ -482,6 +489,7 @@
   "grayscales ethereum etf needs nearly twice its staking yield to keep up with eth inflation",
   "tether steps in as singapore police recover nearly 384m from crypto theft",
   "bitcoins 95 billion christmas options expiry may be the wrong thing to worry about",
-  "6 главных вопросов о безопасности криптовалют в этом году"
+  "6 главных вопросов о безопасности криптовалют в этом году",
+  "ondo и asset management one изучат токенизацию японских etf"
  ]
 }
