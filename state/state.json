@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/kiyosaki-obyasnil-svoi-pokupki-prodazhi-bitkoina-rekomendatsiyami-yutuberov/": 1797883748.891436,
   "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797886297.4821708,
   "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797888619.9415064,
   "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797891314.510836,
@@ -109,7 +108,8 @@
   "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/": 1798221589.8177652,
   "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/": 1798224253.9378448,
   "https://cointelegraph-ru.com/news/crypto-news-21-25-dec": 1798226959.7784889,
-  "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/": 1798229246.6053073
+  "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/": 1798229246.6053073,
+  "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/": 1798231613.4156227
  },
  "day_items": [
   {
@@ -267,6 +267,12 @@
    "title": "Артур Хейс ждет к марту биткоин по $90 000",
    "summary": "Биткоин уже достиг дна и впереди рост, верит сооснователь биржи криптодеривативов BitMEX и инвестфонда Maelstrom Артур Хейс (Arthur Hayes). Предприниматель и инвестор, он ждет, что к концу первых трех месяцев наступающего года первая криптовалюта подорожает до $70 000 и даже $90 000.",
    "link": "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "У плана Финляндии по автоматизации криптовалютных налогов есть одна большая проблема",
+   "summary": "Финляндия начнет включать прибыли и убытки от криптовалюты в предварительно заполненные налоговые декларации весной 2027 года, используя информацию, которую биржи собирали в течение 2026 года.",
+   "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/"
   }
  ],
  "day": "2026-12-25",
@@ -626,6 +632,7 @@
   "bitcoin could cut its quantum exposure by 27 without touching its oldest coins",
   "банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
   "главное за неделю крипторегулирование в россии миллиарды в eth и свадьба ииагентов",
-  "артур хейс ждет к марту биткоин по 90 000"
+  "артур хейс ждет к марту биткоин по 90 000",
+  "finlands plan to automate crypto taxes has one big problem"
  ]
 }
