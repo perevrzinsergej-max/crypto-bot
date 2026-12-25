@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
   "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
   "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665,
   "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276,
@@ -108,7 +107,8 @@
   "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii": 1798202232.074595,
   "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472,
   "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331,
-  "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/": 1798211666.1773212
+  "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/": 1798211666.1773212,
+  "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252
  },
  "day_items": [
   {
@@ -224,6 +224,12 @@
    "title": "Криптосанкции США, Британии и ЕС выросли на 70%: подсанкционные структуры получили $59,9 млрд",
    "summary": "В 2026 году США, Великобритания и ЕС внесли в санкционные списки 73 криптовалютные цели — на 70% больше, чем годом ранее. Несмотря на усиление ограничений, находящиеся под санкциями структуры получили $59,9 млрд в криптоактивах. Это на 32% меньше, чем в 2025 году.",
    "link": "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Голосование валидаторов за переход XRP Ledger на постквантовую криптографию запланировали на март 2027 года",
+   "summary": "Ripple Labs и XRP Ledger Foundation планируют вынести постквантовые цифровые подписи на голосование валидаторов до конца марта 2027 года. Полный переход основной сети XRP Ledger на новую криптографию ожидается в течение 2027 года — ранее план предусматривал завершение работ не позднее 2028 года.",
+   "link": "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/"
   }
  ],
  "day": "2026-12-25",
@@ -576,6 +582,7 @@
   "папа римский предупредил о растущих рисках ии",
   "walletconnect сообщила об утечке данных пользователей",
   "coinbase подтвердила кражу корпоративных средств",
-  "криптосанкции сша британии и ес выросли на 70 подсанкционные структуры получили 599 млрд"
+  "криптосанкции сша британии и ес выросли на 70 подсанкционные структуры получили 599 млрд",
+  "голосование валидаторов за переход xrp ledger на постквантовую криптографию запланировали на март 2027 года"
  ]
 }
