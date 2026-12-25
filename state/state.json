@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
   "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
   "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
   "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
@@ -107,7 +106,8 @@
   "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123,
   "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896,
   "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383,
-  "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii": 1798202232.074595
+  "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii": 1798202232.074595,
+  "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472
  },
  "day_items": [
   {
@@ -205,6 +205,12 @@
    "title": "Папа римский предупредил о растущих рисках ИИ",
    "summary": "В рождественской проповеди Лев XIV призвал уделять больше внимания этическим проблемам искусственного интеллекта. По его мнению, вызовы, связанные с развитием технологии, становятся все более сложными и требуют безотлагательного решения.",
    "link": "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii"
+  },
+  {
+   "source": "ForkLog",
+   "title": "WalletConnect сообщила об утечке данных пользователей",
+   "summary": "21 и 22 декабря злоумышленник получил доступ к части внутренних систем WalletConnect. Утечка затронула персональные данные некоторых пользователей WalletConnect Pay, а также контактные данные и идентификаторы проектов ряда клиентов, партнеров, разработчиков и пользователей панелей управления WalletConnect и Reown. Число пострадавших не раскрыли.",
+   "link": "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej"
   }
  ],
  "day": "2026-12-25",
@@ -554,6 +560,7 @@
   "биткоин поднялся выше 50 000 что происходит на крипторынке 25 декабря и ждать ли продолжения роста",
   "evernode объявил о закрытии и перезапуске сети после взлома",
   "глава signal допустила исчезновение приватных переписок через два года",
-  "папа римский предупредил о растущих рисках ии"
+  "папа римский предупредил о растущих рисках ии",
+  "walletconnect сообщила об утечке данных пользователей"
  ]
 }
