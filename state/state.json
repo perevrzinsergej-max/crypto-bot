@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": 1797886297.4821708,
   "https://cointelegraph-ru.com/news/ai-models-cast-doubt-agentic-payments-traction-2027": 1797888619.9415064,
   "https://cointelegraph-ru.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": 1797891314.510836,
   "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/": 1797893705.6235185,
@@ -109,173 +108,18 @@
   "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/": 1798224253.9378448,
   "https://cointelegraph-ru.com/news/crypto-news-21-25-dec": 1798226959.7784889,
   "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/": 1798229246.6053073,
-  "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/": 1798231613.4156227
+  "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/": 1798231613.4156227,
+  "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/": 1798234097.619787
  },
  "day_items": [
   {
-   "source": "CryptoPotato",
-   "title": "Bloomberg отмечает риск Zombie Crypto ETF, поскольку две трети зарабатывают менее 300 тысяч долларов на комиссионных",
-   "summary": "Доходы от комиссий занимают первое место: IBIT от BlackRock и GBTC от Grayscale получают около половины от предполагаемых 347 миллионов долларов, в то время как 69 криптовалютных ETF зарабатывают менее 50 000 долларов каждый.",
-   "link": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Согласно правилам бухгалтерского учета США, прибыль биткойн-майнера Bitdeer в размере 66 миллионов долларов превращается в убыток в 179 миллионов долларов.",
-   "summary": "Правила США лишили Bitdeer прибыли в 284,3 миллиона долларов от конвертируемого долга из прибыли Bitdeer за 2025 год, в то время как другие корректировки смягчили эффект. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Чтобы справиться с инфляцией ETH, ETF Ethereum от Grayscale требуется почти удвоенная доходность по ставкам.",
-   "summary": "По оценкам CryptoSlate, при декабрьских уровнях ставок ETHE потребуется валовая доходность 5,45%, чтобы соответствовать ежегодному росту предложения после комиссий, по сравнению с 1,26% для Mini. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Tether вмешался: полиция Сингапура вернула почти 3,84 миллиона долларов от кражи криптовалют",
-   "summary": "В краже были задействованы несколько кошельков и сети блокчейнов, но следователям удалось возместить примерно 96% заявленных жертвой потерь.",
-   "link": "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Истечение рождественских опционов Биткойна на сумму 9,5 миллиардов долларов, возможно, не повод для беспокойства",
-   "summary": "Исследование шести активов выявило такой же средний рост 12-часовой волатильности по пятницам с истечением больших и меньших акций гаммы. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "6 главных вопросов о безопасности криптовалют в этом году",
-   "summary": "В этом году в криптовалюте украдено более $9 млрд. Мы задаём экспертам по безопасности самые острые вопросы, волнующие держателей криптовалюты на пороге 2027 года.",
-   "link": "https://cointelegraph-ru.com/magazine/6-of-the-biggest-crypto-security-questions-this-year"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Ondo и Asset Management One изучат токенизацию японских ETF",
-   "summary": "Ondo Finance и японская Asset Management One подписали меморандум о возможной токенизации биржевых фондов (ETF) в публичных блокчейнах. По данным Ondo, проект рассчитан на инвесторов за пределами США, которым разрешено покупать такие активы.",
-   "link": "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Tencent открыла веса ИИ-модели Hy4.1 Flash",
-   "summary": "Tencent опубликовала на Hugging Face веса Hy4.1 Flash и ее версии INT4. По оценке компании, новая модель лучше предыдущей редактирует презентации, обрабатывает документы и работает с электронными таблицами.",
-   "link": "https://forklog.com/tencent-otkryla-vesa-ii-modeli-hy4-1-flash"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Физики создали квантовый канал связи между кубитами на алмазном чипе",
-   "summary": "Исследователи из Делфтского технического университета связали квантовой запутанностью два кубита в противоположных частях одного чипа. Каждый из них работал как самостоятельный узел сети, а посредниками выступили фотоны. Раньше удаленную запутанность между встроенными в чип кубитами получали только с помощью оптических резонаторов.",
-   "link": "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Сотрудники Meta предупреждали о риске оттока трафика у издателей из-за ИИ",
-   "summary": "Сотрудники Meta осознавали, что развитие ИИ-ассистентов способно лишить издателей части аудитории и доходов. Об этом свидетельствуют выдержки из внутренних документов корпорации, обнародованные в рамках судебного разбирательства с Entrepreneur Media.",
-   "link": "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii"
-  },
-  {
-   "source": "ForkLog",
-   "title": "FT: за год криптоимперия семьи Трампа подешевела на $8,5 млрд",
-   "summary": "Совокупная рыночная стоимость криптопроектов, долями в которых владеют президент США Дональд Трамп и члены его семьи, с начала года сократилась примерно на $8,5 млрд. Об этом пишет Financial Times.",
-   "link": "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Майкл Сэйлор спрогнозировал будущее биткоина после завершения эмиссии",
-   "summary": "Майкл Сэйлор ожидает дальнейшего укрепления безопасности сети биткоина после добычи последней монеты. Некоторые эксперты сомневаются в устойчивости экономической модели блокчейна в долгосрочной перспективе. Суточный объем транзакционных комиссий в сети составляет около 3,2 BTC.",
-   "link": "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Биткоин поднялся выше $50 000. Что происходит на крипторынке 25 декабря и ждать ли продолжения роста",
-   "summary": "Биткоин (BTC) впервые с 10 декабря преодолел отметку $50 000, прибавив около 4% за сутки. Вместе с ним выросли крупнейшие альткоины, а трейдеры, ставившие на дальнейшее падение рынка, понесли значительные потери. Редакция Cointelegraph RU разбирается, что происходит с криптовалютами, почему BTC пошел вверх и каких уровней ждут аналитики.",
-   "link": "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Evernode объявил о закрытии и перезапуске сети после взлома",
-   "summary": "В результате атаки пострадали более 2000 аккаунтов Evernode. Злоумышленник похитил около 2,89 млн EVR и 592 000 XAH. Команда проекта намерена выпустить новый токен и распределить его на основе снимка балансов до взлома.",
-   "link": "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Глава Signal допустила исчезновение приватных переписок через два года",
-   "summary": "Если разработчики операционных систем не пересмотрят подход к внедрению ИИ-агентов, через год-два Signal может утратить способность надежно защищать переписку. Об этом заявила президент мессенджера Мередит Уиттакер в подкасте Decoder издания The Verge.",
-   "link": "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Папа римский предупредил о растущих рисках ИИ",
-   "summary": "В рождественской проповеди Лев XIV призвал уделять больше внимания этическим проблемам искусственного интеллекта. По его мнению, вызовы, связанные с развитием технологии, становятся все более сложными и требуют безотлагательного решения.",
-   "link": "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii"
-  },
-  {
-   "source": "ForkLog",
-   "title": "WalletConnect сообщила об утечке данных пользователей",
-   "summary": "21 и 22 декабря злоумышленник получил доступ к части внутренних систем WalletConnect. Утечка затронула персональные данные некоторых пользователей WalletConnect Pay, а также контактные данные и идентификаторы проектов ряда клиентов, партнеров, разработчиков и пользователей панелей управления WalletConnect и Reown. Число пострадавших не раскрыли.",
-   "link": "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Coinbase подтвердила кражу корпоративных средств",
-   "summary": "25 декабря криптовалютная биржа Coinbase сообщила о краже принадлежащих компании средств в результате эксплуатации уязвимости платформы. There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform. The bug has been patched, and we are pursuing the individuals responsible and working to",
-   "link": "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Криптосанкции США, Британии и ЕС выросли на 70%: подсанкционные структуры получили $59,9 млрд",
-   "summary": "В 2026 году США, Великобритания и ЕС внесли в санкционные списки 73 криптовалютные цели — на 70% больше, чем годом ранее. Несмотря на усиление ограничений, находящиеся под санкциями структуры получили $59,9 млрд в криптоактивах. Это на 32% меньше, чем в 2025 году.",
-   "link": "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Голосование валидаторов за переход XRP Ledger на постквантовую криптографию запланировали на март 2027 года",
-   "summary": "Ripple Labs и XRP Ledger Foundation планируют вынести постквантовые цифровые подписи на голосование валидаторов до конца марта 2027 года. Полный переход основной сети XRP Ledger на новую криптографию ожидается в течение 2027 года — ранее план предусматривал завершение работ не позднее 2028 года.",
-   "link": "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Биткоин достигает $50 тыс., но Glassnode предупреждает: дно рынка может быть еще не пройдено",
-   "summary": "Исторические рыночные модели указывают на то, что биткоин остается уязвимым для новых минимумов в течение трех месяцев после масштабной распродажи.",
-   "link": "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Трамп заявил о намерении подписать закон об ужесточении экспорта ИИ-чипов",
-   "summary": "Трамп исключил возможность наложения вето на Export Controls Modernization Act. Законодательная инициатива предусматривает ужесточение контроля за экспортом передовых полупроводников. Китай пригрозил ответными мерами, акции ряда производителей чипов снизились.",
-   "link": "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Биткойн может сократить свою квантовую уязвимость на 27%, не затрагивая свои самые старые монеты",
-   "summary": "То же ограничение в 1000 BTC охватывает лишь 5% открытых биткойнов в выходных данных не менее десяти лет назад. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/"
-  },
-  {
    "source": "Bits.media",
-   "title": "Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
-   "summary": "Российские банки с июля обязаны отказывать в переводе денег, если решат, что клиент переводит их криптообменнику или криптоброкеру, которых нет в госреестре «организаторов обращения цифровых валют». Об этом сообщил в своем докладе для корпоративных клиентов российский Сбер.",
-   "link": "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Главное за неделю: крипторегулирование в России, миллиарды в ETH и свадьба ИИ-агентов",
-   "summary": "Биткоин оказался в центре дискуссий о квантовой безопасности и будущем монет Сатоши, российские власти продолжили готовить новые правила для криптобизнеса, а крупные компании наращивали крипторезервы и инвестировали в защиту блокчейнов. Редакция Cointelegraph RU собрала главные новости, разборы и полезные материалы за 21–25 декабря.",
-   "link": "https://cointelegraph-ru.com/news/crypto-news-21-25-dec"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Артур Хейс ждет к марту биткоин по $90 000",
-   "summary": "Биткоин уже достиг дна и впереди рост, верит сооснователь биржи криптодеривативов BitMEX и инвестфонда Maelstrom Артур Хейс (Arthur Hayes). Предприниматель и инвестор, он ждет, что к концу первых трех месяцев наступающего года первая криптовалюта подорожает до $70 000 и даже $90 000.",
-   "link": "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "У плана Финляндии по автоматизации криптовалютных налогов есть одна большая проблема",
-   "summary": "Финляндия начнет включать прибыли и убытки от криптовалюты в предварительно заполненные налоговые декларации весной 2027 года, используя информацию, которую биржи собирали в течение 2026 года.",
-   "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/"
+   "title": "Биткоин на российских биржах — дороже мирового рынка",
+   "summary": "Биткоин на регулируемых российским государством площадках стоит дороже, чем на международных. Первые две недели торгов разница достигала 25%, затем сокращалась до 5%, но держится стабильно выше.",
+   "link": "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/"
   }
  ],
- "day": "2026-12-25",
+ "day": "2026-12-26",
  "last_digest": "2026-12-25",
  "posted_titles": [
   "ledger users warned of potential bitcoin taproot security flaw",
@@ -633,6 +477,7 @@
   "банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
   "главное за неделю крипторегулирование в россии миллиарды в eth и свадьба ииагентов",
   "артур хейс ждет к марту биткоин по 90 000",
-  "finlands plan to automate crypto taxes has one big problem"
+  "finlands plan to automate crypto taxes has one big problem",
+  "биткоин на российских биржах  дороже мирового рынка"
  ]
 }
