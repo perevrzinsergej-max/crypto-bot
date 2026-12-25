@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
   "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665,
   "https://cointelegraph-ru.com/features/adam-back-o-monetah-satoshi": 1797875433.7108276,
   "https://cointelegraph-ru.com/news/crypto-news-21-dec": 1797878118.9021742,
@@ -108,7 +107,8 @@
   "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472,
   "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331,
   "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/": 1798211666.1773212,
-  "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252
+  "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252,
+  "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798216646.9270859
  },
  "day_items": [
   {
@@ -230,6 +230,12 @@
    "title": "Голосование валидаторов за переход XRP Ledger на постквантовую криптографию запланировали на март 2027 года",
    "summary": "Ripple Labs и XRP Ledger Foundation планируют вынести постквантовые цифровые подписи на голосование валидаторов до конца марта 2027 года. Полный переход основной сети XRP Ledger на новую криптографию ожидается в течение 2027 года — ранее план предусматривал завершение работ не позднее 2028 года.",
    "link": "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Биткоин достигает $50 тыс., но Glassnode предупреждает: дно рынка может быть еще не пройдено",
+   "summary": "Исторические рыночные модели указывают на то, что биткоин остается уязвимым для новых минимумов в течение трех месяцев после масштабной распродажи.",
+   "link": "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
   }
  ],
  "day": "2026-12-25",
@@ -583,6 +589,7 @@
   "walletconnect сообщила об утечке данных пользователей",
   "coinbase подтвердила кражу корпоративных средств",
   "криптосанкции сша британии и ес выросли на 70 подсанкционные структуры получили 599 млрд",
-  "голосование валидаторов за переход xrp ledger на постквантовую криптографию запланировали на март 2027 года"
+  "голосование валидаторов за переход xrp ledger на постквантовую криптографию запланировали на март 2027 года",
+  "биткоин достигает 50 тыс но glassnode предупреждает дно рынка может быть еще не пройдено"
  ]
 }
