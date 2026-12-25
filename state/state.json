@@ -106,7 +106,8 @@
   "https://forklog.com/tencent-otkryla-vesa-ii-modeli-hy4-1-flash": 1798171156.2395961,
   "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe": 1798180728.704794,
   "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335,
-  "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324
+  "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324,
+  "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948
  },
  "day_items": [
   {
@@ -174,6 +175,12 @@
    "title": "FT: за год криптоимперия семьи Трампа подешевела на $8,5 млрд",
    "summary": "Совокупная рыночная стоимость криптопроектов, долями в которых владеют президент США Дональд Трамп и члены его семьи, с начала года сократилась примерно на $8,5 млрд. Об этом пишет Financial Times.",
    "link": "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Майкл Сэйлор спрогнозировал будущее биткоина после завершения эмиссии",
+   "summary": "Майкл Сэйлор ожидает дальнейшего укрепления безопасности сети биткоина после добычи последней монеты. Некоторые эксперты сомневаются в устойчивости экономической модели блокчейна в долгосрочной перспективе. Суточный объем транзакционных комиссий в сети составляет около 3,2 BTC.",
+   "link": "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/"
   }
  ],
  "day": "2026-12-25",
@@ -518,6 +525,7 @@
   "tencent открыла веса иимодели hy41 flash",
   "физики создали квантовый канал связи между кубитами на алмазном чипе",
   "сотрудники meta предупреждали о риске оттока трафика у издателей изза ии",
-  "ft за год криптоимперия семьи трампа подешевела на 85 млрд"
+  "ft за год криптоимперия семьи трампа подешевела на 85 млрд",
+  "майкл сэйлор спрогнозировал будущее биткоина после завершения эмиссии"
  ]
 }
