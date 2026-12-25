@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov": 1797845592.3545508,
   "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/": 1797849134.4520552,
   "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/": 1797852547.7010398,
   "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
@@ -107,7 +106,8 @@
   "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe": 1798180728.704794,
   "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335,
   "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324,
-  "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948
+  "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948,
+  "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123
  },
  "day_items": [
   {
@@ -181,6 +181,12 @@
    "title": "Майкл Сэйлор спрогнозировал будущее биткоина после завершения эмиссии",
    "summary": "Майкл Сэйлор ожидает дальнейшего укрепления безопасности сети биткоина после добычи последней монеты. Некоторые эксперты сомневаются в устойчивости экономической модели блокчейна в долгосрочной перспективе. Суточный объем транзакционных комиссий в сети составляет около 3,2 BTC.",
    "link": "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Биткоин поднялся выше $50 000. Что происходит на крипторынке 25 декабря и ждать ли продолжения роста",
+   "summary": "Биткоин (BTC) впервые с 10 декабря преодолел отметку $50 000, прибавив около 4% за сутки. Вместе с ним выросли крупнейшие альткоины, а трейдеры, ставившие на дальнейшее падение рынка, понесли значительные потери. Редакция Cointelegraph RU разбирается, что происходит с криптовалютами, почему BTC пошел вверх и каких уровней ждут аналитики.",
+   "link": "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec"
   }
  ],
  "day": "2026-12-25",
@@ -526,6 +532,7 @@
   "физики создали квантовый канал связи между кубитами на алмазном чипе",
   "сотрудники meta предупреждали о риске оттока трафика у издателей изза ии",
   "ft за год криптоимперия семьи трампа подешевела на 85 млрд",
-  "майкл сэйлор спрогнозировал будущее биткоина после завершения эмиссии"
+  "майкл сэйлор спрогнозировал будущее биткоина после завершения эмиссии",
+  "биткоин поднялся выше 50 000 что происходит на крипторынке 25 декабря и ждать ли продолжения роста"
  ]
 }
