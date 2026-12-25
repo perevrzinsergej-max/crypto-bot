@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
   "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
   "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/": 1797869686.452218,
   "https://forklog.com/news/bitkoin-razrabotchik-predlozhil-eshhe-odin-plan-kvantovoj-zashhity": 1797872428.419665,
@@ -108,7 +107,8 @@
   "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383,
   "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii": 1798202232.074595,
   "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472,
-  "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331
+  "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331,
+  "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/": 1798211666.1773212
  },
  "day_items": [
   {
@@ -218,6 +218,12 @@
    "title": "Coinbase подтвердила кражу корпоративных средств",
    "summary": "25 декабря криптовалютная биржа Coinbase сообщила о краже принадлежащих компании средств в результате эксплуатации уязвимости платформы. There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform. The bug has been patched, and we are pursuing the individuals responsible and working to",
    "link": "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Криптосанкции США, Британии и ЕС выросли на 70%: подсанкционные структуры получили $59,9 млрд",
+   "summary": "В 2026 году США, Великобритания и ЕС внесли в санкционные списки 73 криптовалютные цели — на 70% больше, чем годом ранее. Несмотря на усиление ограничений, находящиеся под санкциями структуры получили $59,9 млрд в криптоактивах. Это на 32% меньше, чем в 2025 году.",
+   "link": "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/"
   }
  ],
  "day": "2026-12-25",
@@ -569,6 +575,7 @@
   "глава signal допустила исчезновение приватных переписок через два года",
   "папа римский предупредил о растущих рисках ии",
   "walletconnect сообщила об утечке данных пользователей",
-  "coinbase подтвердила кражу корпоративных средств"
+  "coinbase подтвердила кражу корпоративных средств",
+  "криптосанкции сша британии и ес выросли на 70 подсанкционные структуры получили 599 млрд"
  ]
 }
