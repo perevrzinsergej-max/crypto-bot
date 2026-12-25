@@ -108,7 +108,8 @@
   "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/": 1798219305.4038155,
   "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/": 1798221589.8177652,
   "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/": 1798224253.9378448,
-  "https://cointelegraph-ru.com/news/crypto-news-21-25-dec": 1798226959.7784889
+  "https://cointelegraph-ru.com/news/crypto-news-21-25-dec": 1798226959.7784889,
+  "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/": 1798229246.6053073
  },
  "day_items": [
   {
@@ -260,6 +261,12 @@
    "title": "Главное за неделю: крипторегулирование в России, миллиарды в ETH и свадьба ИИ-агентов",
    "summary": "Биткоин оказался в центре дискуссий о квантовой безопасности и будущем монет Сатоши, российские власти продолжили готовить новые правила для криптобизнеса, а крупные компании наращивали крипторезервы и инвестировали в защиту блокчейнов. Редакция Cointelegraph RU собрала главные новости, разборы и полезные материалы за 21–25 декабря.",
    "link": "https://cointelegraph-ru.com/news/crypto-news-21-25-dec"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Артур Хейс ждет к марту биткоин по $90 000",
+   "summary": "Биткоин уже достиг дна и впереди рост, верит сооснователь биржи криптодеривативов BitMEX и инвестфонда Maelstrom Артур Хейс (Arthur Hayes). Предприниматель и инвестор, он ждет, что к концу первых трех месяцев наступающего года первая криптовалюта подорожает до $70 000 и даже $90 000.",
+   "link": "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/"
   }
  ],
  "day": "2026-12-25",
@@ -618,6 +625,7 @@
   "трамп заявил о намерении подписать закон об ужесточении экспорта иичипов",
   "bitcoin could cut its quantum exposure by 27 without touching its oldest coins",
   "банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
-  "главное за неделю крипторегулирование в россии миллиарды в eth и свадьба ииагентов"
+  "главное за неделю крипторегулирование в россии миллиарды в eth и свадьба ииагентов",
+  "артур хейс ждет к марту биткоин по 90 000"
  ]
 }
