@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/": 1797841763.387666,
   "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov": 1797845592.3545508,
   "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/": 1797849134.4520552,
   "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/": 1797852547.7010398,
@@ -106,7 +105,8 @@
   "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf": 1798167843.6286843,
   "https://forklog.com/tencent-otkryla-vesa-ii-modeli-hy4-1-flash": 1798171156.2395961,
   "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe": 1798180728.704794,
-  "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335
+  "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335,
+  "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324
  },
  "day_items": [
   {
@@ -168,6 +168,12 @@
    "title": "Сотрудники Meta предупреждали о риске оттока трафика у издателей из-за ИИ",
    "summary": "Сотрудники Meta осознавали, что развитие ИИ-ассистентов способно лишить издателей части аудитории и доходов. Об этом свидетельствуют выдержки из внутренних документов корпорации, обнародованные в рамках судебного разбирательства с Entrepreneur Media.",
    "link": "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii"
+  },
+  {
+   "source": "ForkLog",
+   "title": "FT: за год криптоимперия семьи Трампа подешевела на $8,5 млрд",
+   "summary": "Совокупная рыночная стоимость криптопроектов, долями в которых владеют президент США Дональд Трамп и члены его семьи, с начала года сократилась примерно на $8,5 млрд. Об этом пишет Financial Times.",
+   "link": "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd"
   }
  ],
  "day": "2026-12-25",
@@ -511,6 +517,7 @@
   "ondo и asset management one изучат токенизацию японских etf",
   "tencent открыла веса иимодели hy41 flash",
   "физики создали квантовый канал связи между кубитами на алмазном чипе",
-  "сотрудники meta предупреждали о риске оттока трафика у издателей изза ии"
+  "сотрудники meta предупреждали о риске оттока трафика у издателей изза ии",
+  "ft за год криптоимперия семьи трампа подешевела на 85 млрд"
  ]
 }
