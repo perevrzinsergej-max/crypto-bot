@@ -104,7 +104,8 @@
   "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/": 1798147654.4956036,
   "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798149996.1097064,
   "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/": 1798152701.0755515,
-  "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/": 1798155014.2163448
+  "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/": 1798155014.2163448,
+  "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/": 1798157171.653369
  },
  "day_items": [
   {
@@ -130,6 +131,12 @@
    "title": "Tether вмешался: полиция Сингапура вернула почти 3,84 миллиона долларов от кражи криптовалют",
    "summary": "В краже были задействованы несколько кошельков и сети блокчейнов, но следователям удалось возместить примерно 96% заявленных жертвой потерь.",
    "link": "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Истечение рождественских опционов Биткойна на сумму 9,5 миллиардов долларов, возможно, не повод для беспокойства",
+   "summary": "Исследование шести активов выявило такой же средний рост 12-часовой волатильности по пятницам с истечением больших и меньших акций гаммы. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/"
   }
  ],
  "day": "2026-12-25",
@@ -467,6 +474,7 @@
   "bloomberg flags zombie crypto etf risk as twothirds earn under 300k in fees",
   "bitcoin miner bitdeers 66 million profit turns into a 179 million loss under us accounting rules",
   "grayscales ethereum etf needs nearly twice its staking yield to keep up with eth inflation",
-  "tether steps in as singapore police recover nearly 384m from crypto theft"
+  "tether steps in as singapore police recover nearly 384m from crypto theft",
+  "bitcoins 95 billion christmas options expiry may be the wrong thing to worry about"
  ]
 }
