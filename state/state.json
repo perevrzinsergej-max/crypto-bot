@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln": 1797836526.7371123,
   "https://incrypted.com/krosschejn-most-ton-tac-podvergsja-vzlomu-na-4-97-mln/": 1797841763.387666,
   "https://forklog.com/news/majkl-sejlor-vystupil-protiv-prinuditelnoj-kvantovoj-migratsii-bitkoinov": 1797845592.3545508,
   "https://incrypted.com/top-10-za-nedelyu-starknet-y-venice-token-vozhlavyly-reytynhy-rosta-kryptovalyut-za-7-dney/": 1797849134.4520552,
@@ -106,7 +105,8 @@
   "https://cointelegraph-ru.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798164875.8665354,
   "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf": 1798167843.6286843,
   "https://forklog.com/tencent-otkryla-vesa-ii-modeli-hy4-1-flash": 1798171156.2395961,
-  "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe": 1798180728.704794
+  "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe": 1798180728.704794,
+  "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335
  },
  "day_items": [
   {
@@ -162,6 +162,12 @@
    "title": "Физики создали квантовый канал связи между кубитами на алмазном чипе",
    "summary": "Исследователи из Делфтского технического университета связали квантовой запутанностью два кубита в противоположных частях одного чипа. Каждый из них работал как самостоятельный узел сети, а посредниками выступили фотоны. Раньше удаленную запутанность между встроенными в чип кубитами получали только с помощью оптических резонаторов.",
    "link": "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Сотрудники Meta предупреждали о риске оттока трафика у издателей из-за ИИ",
+   "summary": "Сотрудники Meta осознавали, что развитие ИИ-ассистентов способно лишить издателей части аудитории и доходов. Об этом свидетельствуют выдержки из внутренних документов корпорации, обнародованные в рамках судебного разбирательства с Entrepreneur Media.",
+   "link": "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii"
   }
  ],
  "day": "2026-12-25",
@@ -504,6 +510,7 @@
   "6 главных вопросов о безопасности криптовалют в этом году",
   "ondo и asset management one изучат токенизацию японских etf",
   "tencent открыла веса иимодели hy41 flash",
-  "физики создали квантовый канал связи между кубитами на алмазном чипе"
+  "физики создали квантовый канал связи между кубитами на алмазном чипе",
+  "сотрудники meta предупреждали о риске оттока трафика у издателей изза ии"
  ]
 }
