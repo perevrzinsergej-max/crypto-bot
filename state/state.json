@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
   "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
   "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
   "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum": 1797866378.3830667,
@@ -107,7 +106,8 @@
   "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948,
   "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123,
   "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896,
-  "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383
+  "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383,
+  "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii": 1798202232.074595
  },
  "day_items": [
   {
@@ -199,6 +199,12 @@
    "title": "Глава Signal допустила исчезновение приватных переписок через два года",
    "summary": "Если разработчики операционных систем не пересмотрят подход к внедрению ИИ-агентов, через год-два Signal может утратить способность надежно защищать переписку. Об этом заявила президент мессенджера Мередит Уиттакер в подкасте Decoder издания The Verge.",
    "link": "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Папа римский предупредил о растущих рисках ИИ",
+   "summary": "В рождественской проповеди Лев XIV призвал уделять больше внимания этическим проблемам искусственного интеллекта. По его мнению, вызовы, связанные с развитием технологии, становятся все более сложными и требуют безотлагательного решения.",
+   "link": "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii"
   }
  ],
  "day": "2026-12-25",
@@ -547,6 +553,7 @@
   "майкл сэйлор спрогнозировал будущее биткоина после завершения эмиссии",
   "биткоин поднялся выше 50 000 что происходит на крипторынке 25 декабря и ждать ли продолжения роста",
   "evernode объявил о закрытии и перезапуске сети после взлома",
-  "глава signal допустила исчезновение приватных переписок через два года"
+  "глава signal допустила исчезновение приватных переписок через два года",
+  "папа римский предупредил о растущих рисках ии"
  ]
 }
