@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/bytkoyn-ostaetsja-v-bokovyke-a-ethereum-pryvlek-kapytal-v-etf-trejder-otsenyl-stsenaryy-dvyzhenyja-rynka/": 1797852547.7010398,
   "https://cointelegraph-ru.com/features/uyazvimye-bitkoiny": 1797855398.1045911,
   "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/": 1797860079.8382244,
   "https://incrypted.com/yy-ahenty-openai-zabrosyly-optymyzatsyyu-chypov-rady-svadby-y-sobstvennoy-modely-kompanyya-ostanovyla-eksperyment/": 1797863373.002402,
@@ -107,7 +106,8 @@
   "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324,
   "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948,
   "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123,
-  "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896
+  "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896,
+  "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383
  },
  "day_items": [
   {
@@ -193,6 +193,12 @@
    "title": "Evernode объявил о закрытии и перезапуске сети после взлома",
    "summary": "В результате атаки пострадали более 2000 аккаунтов Evernode. Злоумышленник похитил около 2,89 млн EVR и 592 000 XAH. Команда проекта намерена выпустить новый токен и распределить его на основе снимка балансов до взлома.",
    "link": "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Глава Signal допустила исчезновение приватных переписок через два года",
+   "summary": "Если разработчики операционных систем не пересмотрят подход к внедрению ИИ-агентов, через год-два Signal может утратить способность надежно защищать переписку. Об этом заявила президент мессенджера Мередит Уиттакер в подкасте Decoder издания The Verge.",
+   "link": "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda"
   }
  ],
  "day": "2026-12-25",
@@ -540,6 +546,7 @@
   "ft за год криптоимперия семьи трампа подешевела на 85 млрд",
   "майкл сэйлор спрогнозировал будущее биткоина после завершения эмиссии",
   "биткоин поднялся выше 50 000 что происходит на крипторынке 25 декабря и ждать ли продолжения роста",
-  "evernode объявил о закрытии и перезапуске сети после взлома"
+  "evernode объявил о закрытии и перезапуске сети после взлома",
+  "глава signal допустила исчезновение приватных переписок через два года"
  ]
 }
