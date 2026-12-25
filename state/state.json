@@ -107,7 +107,8 @@
   "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252,
   "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798216646.9270859,
   "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/": 1798219305.4038155,
-  "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/": 1798221589.8177652
+  "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/": 1798221589.8177652,
+  "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/": 1798224253.9378448
  },
  "day_items": [
   {
@@ -247,6 +248,12 @@
    "title": "Биткойн может сократить свою квантовую уязвимость на 27%, не затрагивая свои самые старые монеты",
    "summary": "То же ограничение в 1000 BTC охватывает лишь 5% открытых биткойнов в выходных данных не менее десяти лет назад. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Банки заблокируют россиянам переводы нерегулируемым государством криптообменникам",
+   "summary": "Российские банки с июля обязаны отказывать в переводе денег, если решат, что клиент переводит их криптообменнику или криптоброкеру, которых нет в госреестре «организаторов обращения цифровых валют». Об этом сообщил в своем докладе для корпоративных клиентов российский Сбер.",
+   "link": "https://bits.media/banki-zablokiruyut-rossiyanam-perevody-nereguliruemym-gosudarstvom-kriptoobmennikam/"
   }
  ],
  "day": "2026-12-25",
@@ -603,6 +610,7 @@
   "голосование валидаторов за переход xrp ledger на постквантовую криптографию запланировали на март 2027 года",
   "биткоин достигает 50 тыс но glassnode предупреждает дно рынка может быть еще не пройдено",
   "трамп заявил о намерении подписать закон об ужесточении экспорта иичипов",
-  "bitcoin could cut its quantum exposure by 27 without touching its oldest coins"
+  "bitcoin could cut its quantum exposure by 27 without touching its oldest coins",
+  "банки заблокируют россиянам переводы нерегулируемым государством криптообменникам"
  ]
 }
