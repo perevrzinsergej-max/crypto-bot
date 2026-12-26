@@ -106,7 +106,8 @@
   "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury": 1798289784.9836862,
   "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov": 1798292342.369598,
   "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/": 1798294517.6613965,
-  "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/": 1798296673.6454504
+  "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/": 1798296673.6454504,
+  "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/": 1798298702.9634612
  },
  "day_items": [
   {
@@ -216,6 +217,12 @@
    "title": "Массовая ротация BTC-ETH продолжается, поскольку Mystery Whale поставила 121 892 ETH",
    "summary": "Так называемый «BTC to ETH Whale» стал чрезвычайно активным в последние недели. Вот сколько они поменялись и поставили на карту.",
    "link": "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Все крупнейшие токены Crypto с обратным выкупом превзошли Биткойн в 2026 году, но большинство из них все равно потеряли деньги",
+   "summary": "Десять крупнейших программ обратного выкупа токенов Crypto потратили 1,17 миллиарда долларов в 2026 году, однако стоимость шести их токенов снизилась. Согласно данным Blockworks, охватывающим период с 1 января по 21 декабря, лидировала Hyperliquid с обратными покупками на сумму 643 миллиона долларов, за ней следовала площадка запуска мемкоина Pump.fun с 296 миллионами долларов.",
+   "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/"
   }
  ],
  "day": "2026-12-26",
@@ -594,6 +601,7 @@
   "оператор lido отключил 1164 валидатора ethereum после взлома инфраструктуры",
   "ирландия привлекла представителей ripple blackrock и kraken к разработке политики в сфере цифровых активов",
   "firms clearing cme bitcoin futures must fund weekend trades by new years eve",
-  "massive btctoeth rotation continues as mystery whale stakes 121892 eth"
+  "massive btctoeth rotation continues as mystery whale stakes 121892 eth",
+  "cryptos biggest buyback tokens all beat bitcoin in 2026 but most still lost money"
  ]
 }
