@@ -104,7 +104,8 @@
   "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/": 1798234097.619787,
   "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/": 1798236324.033932,
   "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach": 1798238783.29925,
-  "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/": 1798241207.4284062
+  "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/": 1798241207.4284062,
+  "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti": 1798258397.827426
  },
  "day_items": [
   {
@@ -130,6 +131,12 @@
    "title": "Санта-Клаус проехал мимо: вот что происходит с крипторынком",
    "summary": "Последняя полная неделя уходящего года принесла позитив — но не по-праздничному мало. Крипторынок сначала пережил распродажу, затем резко отскочил. К концу семидневки самые крупные криптовалюты были в плюсе.",
    "link": "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Фейковые новогодние корпоративы, утечка данных клиентов Coinbase и другие события кибербезопасности",
+   "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
+   "link": "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti"
   }
  ],
  "day": "2026-12-26",
@@ -494,6 +501,7 @@
   "биткоин на российских биржах  дороже мирового рынка",
   "xrps brutal year ends with a proposal to destroy 25 billion of ripples holdings",
   "lido operator launchnodes to exit ethereum validators following security breach",
-  "сантаклаус проехал мимо вот что происходит с крипторынком"
+  "сантаклаус проехал мимо вот что происходит с крипторынком",
+  "фейковые новогодние корпоративы утечка данных клиентов coinbase и другие события кибербезопасности"
  ]
 }
