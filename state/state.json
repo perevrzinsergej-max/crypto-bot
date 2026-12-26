@@ -107,7 +107,8 @@
   "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/": 1798296673.6454504,
   "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/": 1798298702.9634612,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/": 1798300698.0641522,
-  "https://decrypt.co/385526/every-ai-tool-you-need-2027": 1798302663.8291628
+  "https://decrypt.co/385526/every-ai-tool-you-need-2027": 1798302663.8291628,
+  "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798305143.908013
  },
  "day_items": [
   {
@@ -235,6 +236,12 @@
    "title": "Все инструменты искусственного интеллекта, которые вам понадобятся в 2027 году",
    "summary": "От автономных агентов, которые изучают ваши привычки, до программного обеспечения, запускающего модели искусственного интеллекта без подключения к Интернету, — эти пять инструментов могут изменить то, как вы работаете, творите и учитесь в 2027 году.",
    "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027"
+  },
+  {
+   "source": "Decrypt",
+   "title": "2026 год в XRP: Ripple становится банком, поскольку XRP опускается ниже 1 доллара",
+   "summary": "Ripple выиграла устав федерального банка, рейтинг Moody's и бизнес Robinhood. Владельцы XRP получили просадку 79%.",
+   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
   }
  ],
  "day": "2026-12-26",
@@ -616,6 +623,7 @@
   "massive btctoeth rotation continues as mystery whale stakes 121892 eth",
   "cryptos biggest buyback tokens all beat bitcoin in 2026 but most still lost money",
   "mid sized bitcoin whales are down just 2 btc misses a 50k close by 93",
-  "every ai tool you need in 2027"
+  "every ai tool you need in 2027",
+  "the year in xrp 2026 ripple becomes a bank as xrp breaks below 1"
  ]
 }
