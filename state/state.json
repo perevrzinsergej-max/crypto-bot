@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/online-schkola-chatgpt": 1797934845.87345,
   "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln": 1797937858.83942,
   "https://cointelegraph-ru.com/news/rossia-zakon-o-maininge": 1797940428.916758,
   "https://cointelegraph-ru.com/magazine/sam-altman-bunker": 1797943378.172059,
@@ -104,7 +103,8 @@
   "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256,
   "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392,
   "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744,
-  "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/": 1798278410.4361923
+  "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/": 1798278410.4361923,
+  "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/": 1798280767.1203504
  },
  "day_items": [
   {
@@ -166,6 +166,12 @@
    "title": "Страх квантового взлома стоил биткоину в пять раз больше, чем потенциальная кража — эксперт",
    "summary": "Согласно модели аналитика Дениела Баттена, опасения квантовой кражи уже снизили цену биткоина на $35 500, тогда как наибольшее годовое давление от реальной кражи могло бы обойтись активу примерно в $7200. В зоне потенциального риска модель определяет 2,28 млн BTC с раскрытыми публичными ключами, которые длительное время не перемещались.",
    "link": "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Follow the Money: $161,2 млн у Web3, ставка Circle на Variational и активизация акселераторов",
+   "summary": "В период с 19 по 26 декабря 2026 года редакция Incrypted зафиксировала 18 инвестиционных сделок, из которых 14 — на общую сумму $161,21 млн. Более 75% капитала пришлось на венчурный сегмент, тогда как особенностями недели стали инвестиции Circle в Variational, активность акселератора Colosseum и отсутствие корпоративных сделок.",
+   "link": "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/"
   }
  ],
  "day": "2026-12-26",
@@ -536,6 +542,7 @@
   "что подарить криптану на новый год 6 идей для холдера трейдера и любителя мемкоинов",
   "ииатаки на банки резко участились  ft",
   "биткоинмайнеры запустили 15 гвт мощностей для ии но контракты пока опережают выручку",
-  "страх квантового взлома стоил биткоину в пять раз больше чем потенциальная кража  эксперт"
+  "страх квантового взлома стоил биткоину в пять раз больше чем потенциальная кража  эксперт",
+  "follow the money 1612 млн у web3 ставка circle на variational и активизация акселераторов"
  ]
 }
