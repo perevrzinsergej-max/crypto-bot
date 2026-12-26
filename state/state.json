@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka": 1797959720.4221838,
-  "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": 1797962277.6724622,
   "https://bits.media/buterin-predlozhil-sposob-upravlyat-sredstvami-odnovremenno-v-neskolkikh-koshelkakh/": 1797964939.9842591,
   "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968006.2967741,
   "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797971224.0521815,
@@ -108,7 +106,8 @@
   "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/": 1798298702.9634612,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/": 1798300698.0641522,
   "https://decrypt.co/385526/every-ai-tool-you-need-2027": 1798302663.8291628,
-  "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798305143.908013
+  "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798305143.908013,
+  "https://cointelegraph-ru.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798308821.7688162
  },
  "day_items": [
   {
@@ -242,6 +241,12 @@
    "title": "2026 год в XRP: Ripple становится банком, поскольку XRP опускается ниже 1 доллара",
    "summary": "Ripple выиграла устав федерального банка, рейтинг Moody's и бизнес Robinhood. Владельцы XRP получили просадку 79%.",
    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Регулирование криптовалют в США: итоги года и что поставлено на карту в 2027 году",
+   "summary": "В 2026 году регуляторы США продвинули правила для стейблкоинов, хранения криптовалют и торговли ими, но смена расстановки сил в Конгрессе оставляет будущее более масштабных реформ неопределённым.",
+   "link": "https://cointelegraph-ru.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027"
   }
  ],
  "day": "2026-12-26",
@@ -624,6 +629,7 @@
   "cryptos biggest buyback tokens all beat bitcoin in 2026 but most still lost money",
   "mid sized bitcoin whales are down just 2 btc misses a 50k close by 93",
   "every ai tool you need in 2027",
-  "the year in xrp 2026 ripple becomes a bank as xrp breaks below 1"
+  "the year in xrp 2026 ripple becomes a bank as xrp breaks below 1",
+  "регулирование криптовалют в сша итоги года и что поставлено на карту в 2027 году"
  ]
 }
