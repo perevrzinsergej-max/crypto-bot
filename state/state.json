@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": 1797913860.8141015,
   "https://cryptopotato.com/xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling/": 1797917415.4470367,
   "https://bits.media/investory-bitkoin-etf-nashli-prichinu-prodat-pai-s-ubytkom/": 1797920418.9433382,
   "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov": 1797925234.363332,
@@ -105,7 +104,8 @@
   "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/": 1798236324.033932,
   "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach": 1798238783.29925,
   "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/": 1798241207.4284062,
-  "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti": 1798258397.827426
+  "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti": 1798258397.827426,
+  "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/": 1798261088.658265
  },
  "day_items": [
   {
@@ -137,6 +137,12 @@
    "title": "Фейковые новогодние корпоративы, утечка данных клиентов Coinbase и другие события кибербезопасности",
    "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
    "link": "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Открытый интерес к XRP вырос на 80 миллионов долларов, поскольку Binance зафиксировала самый большой рост за 51 день",
+   "summary": "Binance стала лидером последнего восстановления деривативов XRP с ростом на 38,4 миллиона долларов.",
+   "link": "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/"
   }
  ],
  "day": "2026-12-26",
@@ -502,6 +508,7 @@
   "xrps brutal year ends with a proposal to destroy 25 billion of ripples holdings",
   "lido operator launchnodes to exit ethereum validators following security breach",
   "сантаклаус проехал мимо вот что происходит с крипторынком",
-  "фейковые новогодние корпоративы утечка данных клиентов coinbase и другие события кибербезопасности"
+  "фейковые новогодние корпоративы утечка данных клиентов coinbase и другие события кибербезопасности",
+  "xrp open interest explodes by 80 million as binance records its biggest surge in 51 days"
  ]
 }
