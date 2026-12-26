@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln": 1797937858.83942,
   "https://cointelegraph-ru.com/news/rossia-zakon-o-maininge": 1797940428.916758,
   "https://cointelegraph-ru.com/magazine/sam-altman-bunker": 1797943378.172059,
   "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning": 1797947091.0882785,
@@ -105,7 +104,8 @@
   "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744,
   "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/": 1798278410.4361923,
   "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/": 1798280767.1203504,
-  "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov": 1798282760.6603947
+  "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov": 1798282760.6603947,
+  "https://incrypted.com/chetyrekhletnyy-tsykl-bytkoyna-okazalsya-pod-uhrozoy-chto-mozhet-yzmenytsya-v-2027-hodu/": 1798284610.1040654
  },
  "day_items": [
   {
@@ -179,6 +179,12 @@
    "title": "В Японии планируют добывать биткоин на газе из горячих источников",
    "summary": "Японская компания Agile Energy X планирует использовать природный газ, который выходит на поверхность вместе с водой из горячих источников в городе Тоетоми на острове Хоккайдо, для майнинга биткоина. Об этом пишет CoinDesk.",
    "link": "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Четырехлетний цикл биткоина оказался под угрозой: что может измениться в 2027 году",
+   "summary": "Биткоин может впервые завершить два года подряд с убытками: после падения на 6% в 2025 году актив потерял почти 50% в 2026-м. В ноябре американские спотовые биткоин-ETF потеряли $6,2 млрд, а корпоративные покупатели стали действовать осторожнее. Среди ключевых факторов для рынка в 2027 году — возвращение институционального капитала, ставки ФРС и подготовка к квантовым угрозам.",
+   "link": "https://incrypted.com/chetyrekhletnyy-tsykl-bytkoyna-okazalsya-pod-uhrozoy-chto-mozhet-yzmenytsya-v-2027-hodu/"
   }
  ],
  "day": "2026-12-26",
@@ -551,6 +557,7 @@
   "биткоинмайнеры запустили 15 гвт мощностей для ии но контракты пока опережают выручку",
   "страх квантового взлома стоил биткоину в пять раз больше чем потенциальная кража  эксперт",
   "follow the money 1612 млн у web3 ставка circle на variational и активизация акселераторов",
-  "в японии планируют добывать биткоин на газе из горячих источников"
+  "в японии планируют добывать биткоин на газе из горячих источников",
+  "четырехлетний цикл биткоина оказался под угрозой что может измениться в 2027 году"
  ]
 }
