@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/": 1797928418.5195956,
   "https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/": 1797931781.2380667,
   "https://cointelegraph-ru.com/news/online-schkola-chatgpt": 1797934845.87345,
   "https://forklog.com/sud-obyazal-galaxy-digital-vyplatit-bitgo-100-mln": 1797937858.83942,
@@ -104,7 +103,8 @@
   "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti": 1798258397.827426,
   "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/": 1798261088.658265,
   "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256,
-  "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392
+  "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392,
+  "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744
  },
  "day_items": [
   {
@@ -154,6 +154,12 @@
    "title": "ИИ-атаки на банки резко участились — FT",
    "summary": "Финансовые учреждения столкнулись с волной атак с использованием ИИ. В октябре хакер из Китая получил доступ к персональным и карточным данным 68 000 клиентов девяти южнокорейских банков. JPMorgan, Bank of America и другие крупные учреждения увеличивают расходы на кибербезопасность, но специалисты по реагированию на инциденты уже работают на пределе возможностей.",
    "link": "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Биткоин-майнеры запустили 1,5 ГВт мощностей для ИИ. Но контракты пока опережают выручку",
+   "summary": "Десять публичных компаний, работающих в сфере майнинга биткоина и дата-центров, ввели в коммерческую эксплуатацию около 1,5 ГВт мощностей для искусственного интеллекта. Такие данные приводит TheEnergyMag на основе публичной отчетности операторов.",
+   "link": "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku"
   }
  ],
  "day": "2026-12-26",
@@ -522,6 +528,7 @@
   "фейковые новогодние корпоративы утечка данных клиентов coinbase и другие события кибербезопасности",
   "xrp open interest explodes by 80 million as binance records its biggest surge in 51 days",
   "что подарить криптану на новый год 6 идей для холдера трейдера и любителя мемкоинов",
-  "ииатаки на банки резко участились  ft"
+  "ииатаки на банки резко участились  ft",
+  "биткоинмайнеры запустили 15 гвт мощностей для ии но контракты пока опережают выручку"
  ]
 }
