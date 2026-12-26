@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": 1797968006.2967741,
   "https://cointelegraph-ru.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": 1797971224.0521815,
   "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness": 1797976211.9179783,
   "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": 1797978641.5151486,
@@ -108,7 +107,8 @@
   "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798305143.908013,
   "https://cointelegraph-ru.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798308821.7688162,
   "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/": 1798311457.333683,
-  "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313444.5940974
+  "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313444.5940974,
+  "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/": 1798315821.6334443
  },
  "day_items": [
   {
@@ -260,6 +260,12 @@
    "title": "Северокорейские хакеры взломали компьютеры двух руководителей Binance, после чего отдельная группа украла 6,3 миллиарда долларов: WSJ",
    "summary": "Хакеры также получили доступ к конфиденциальным данным инвесторов, основателей и сотрудников других криптовалютных компаний, включая Tether.",
    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Почему обналичивание той же стабильной монеты Tether может принести вам на 30 000 долларов больше, если вы сделаете транзакцию в правильном месте",
+   "summary": "По данным моделирования от 25 декабря, пулы Ethereum котировались примерно в 2,71 миллиона долларов США в долларах США за 2,75 миллиона долларов США. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/"
   }
  ],
  "day": "2026-12-26",
@@ -645,6 +651,7 @@
   "the year in xrp 2026 ripple becomes a bank as xrp breaks below 1",
   "регулирование криптовалют в сша итоги года и что поставлено на карту в 2027 году",
   "ethereum was sold as ultrasound money but its supply just hit a record high",
-  "north korean hackers breached two binance executives computers before separate group stole 63 billion wsj"
+  "north korean hackers breached two binance executives computers before separate group stole 63 billion wsj",
+  "why cashing out the same tether stablecoin could pay you 30000 more if you bank in the right place"
  ]
 }
