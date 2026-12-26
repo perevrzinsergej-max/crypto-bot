@@ -105,7 +105,8 @@
   "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov": 1798282760.6603947,
   "https://incrypted.com/chetyrekhletnyy-tsykl-bytkoyna-okazalsya-pod-uhrozoy-chto-mozhet-yzmenytsya-v-2027-hodu/": 1798284610.1040654,
   "https://incrypted.com/charles-schwab-otsenyla-shest-kryptosetey/": 1798286528.285888,
-  "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury": 1798289784.9836862
+  "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury": 1798289784.9836862,
+  "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov": 1798292342.369598
  },
  "day_items": [
   {
@@ -197,6 +198,12 @@
    "title": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры",
    "summary": "Инфраструктурный провайдер Launchnodes начал вывод всех валидаторов Ethereum, которыми управляет для протокола ликвидного стейкинга Lido, после инцидента с безопасностью.",
    "link": "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Ирландия привлекла представителей Ripple, BlackRock и Kraken к разработке политики в сфере цифровых активов",
+   "summary": "Министр финансовых услуг Ирландии Роберт Трой назначил 15 экспертов в новую консультативную группу по цифровым активам. Среди них — представители Ripple, BlackRock, Kraken, Consensys, BNY, Barclays и Invesco. Председателем стал бывший руководитель HSBC в Ирландии Алан Даффи.",
+   "link": "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov"
   }
  ],
  "day": "2026-12-26",
@@ -572,6 +579,7 @@
   "в японии планируют добывать биткоин на газе из горячих источников",
   "четырехлетний цикл биткоина оказался под угрозой что может измениться в 2027 году",
   "charles schwab оценила шесть криптосетей",
-  "оператор lido отключил 1164 валидатора ethereum после взлома инфраструктуры"
+  "оператор lido отключил 1164 валидатора ethereum после взлома инфраструктуры",
+  "ирландия привлекла представителей ripple blackrock и kraken к разработке политики в сфере цифровых активов"
  ]
 }
