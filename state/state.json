@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/kvantovaya-kapitulyaciya/": 1797949951.9412007,
   "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/": 1797953372.6836958,
   "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij": 1797956562.3998005,
   "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka": 1797959720.4221838,
@@ -106,7 +105,8 @@
   "https://incrypted.com/charles-schwab-otsenyla-shest-kryptosetey/": 1798286528.285888,
   "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury": 1798289784.9836862,
   "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov": 1798292342.369598,
-  "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/": 1798294517.6613965
+  "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/": 1798294517.6613965,
+  "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/": 1798296673.6454504
  },
  "day_items": [
   {
@@ -210,6 +210,12 @@
    "title": "Фирмы, продающие фьючерсы на биткойны на CME, должны финансировать сделки на выходных к кануну Нового года",
    "summary": "Закрытие 31 декабря оставляет фирмы на крючке из-за маржи четверга без обеспечения, которое они передают на выходные. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Массовая ротация BTC-ETH продолжается, поскольку Mystery Whale поставила 121 892 ETH",
+   "summary": "Так называемый «BTC to ETH Whale» стал чрезвычайно активным в последние недели. Вот сколько они поменялись и поставили на карту.",
+   "link": "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/"
   }
  ],
  "day": "2026-12-26",
@@ -587,6 +593,7 @@
   "charles schwab оценила шесть криптосетей",
   "оператор lido отключил 1164 валидатора ethereum после взлома инфраструктуры",
   "ирландия привлекла представителей ripple blackrock и kraken к разработке политики в сфере цифровых активов",
-  "firms clearing cme bitcoin futures must fund weekend trades by new years eve"
+  "firms clearing cme bitcoin futures must fund weekend trades by new years eve",
+  "massive btctoeth rotation continues as mystery whale stakes 121892 eth"
  ]
 }
