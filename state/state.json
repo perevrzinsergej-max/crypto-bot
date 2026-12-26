@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981351.2191715,
   "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797983944.0796087,
   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797987347.7321105,
   "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/": 1797990832.2735598,
@@ -108,7 +107,8 @@
   "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/": 1798315821.6334443,
   "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/": 1798317874.6904728,
   "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798322327.0819335,
-  "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484
+  "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484,
+  "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656
  },
  "day_items": [
   {
@@ -122,6 +122,12 @@
    "title": "Китай собирается захватить всю цепочку поставок биткойн-майнинга?",
    "summary": "Спустя пять лет после первых масштабных репрессий в Пекине, в стране по-прежнему поддерживается скорость хэширования биткойнов, по оценкам, 110 Эх/с.",
    "link": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Американские рабочие производят больше богатства, в то время как на их зарплату можно купить меньше",
+   "summary": "Американские рабочие получили наименьшую долю того, что производят предприятия США, с тех пор, как правительство начало вести учет в 1947 году. В третьем квартале 2026 года на долю компенсаций приходилось 52,7% продукции несельскохозяйственного бизнеса, даже несмотря на то, что компании производили значительно больше товаров и услуг за час работы.",
+   "link": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/"
   }
  ],
  "day": "2026-12-27",
@@ -511,6 +517,7 @@
   "why cashing out the same tether stablecoin could pay you 30000 more if you bank in the right place",
   "from bitcoins biggest corporate bull to selling at a 50 loss the rise and fall of bitmax",
   "uae spy sheikh gives up 49 stakes in trumpbacked world liberty financial and its proposed bank reports",
-  "is china coming for the entire bitcoin mining supply chain"
+  "is china coming for the entire bitcoin mining supply chain",
+  "american workers are producing more wealth while their pay buys less"
  ]
 }
