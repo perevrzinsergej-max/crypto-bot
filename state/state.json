@@ -104,7 +104,8 @@
   "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392,
   "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744,
   "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/": 1798278410.4361923,
-  "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/": 1798280767.1203504
+  "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/": 1798280767.1203504,
+  "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov": 1798282760.6603947
  },
  "day_items": [
   {
@@ -172,6 +173,12 @@
    "title": "Follow the Money: $161,2 млн у Web3, ставка Circle на Variational и активизация акселераторов",
    "summary": "В период с 19 по 26 декабря 2026 года редакция Incrypted зафиксировала 18 инвестиционных сделок, из которых 14 — на общую сумму $161,21 млн. Более 75% капитала пришлось на венчурный сегмент, тогда как особенностями недели стали инвестиции Circle в Variational, активность акселератора Colosseum и отсутствие корпоративных сделок.",
    "link": "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В Японии планируют добывать биткоин на газе из горячих источников",
+   "summary": "Японская компания Agile Energy X планирует использовать природный газ, который выходит на поверхность вместе с водой из горячих источников в городе Тоетоми на острове Хоккайдо, для майнинга биткоина. Об этом пишет CoinDesk.",
+   "link": "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov"
   }
  ],
  "day": "2026-12-26",
@@ -543,6 +550,7 @@
   "ииатаки на банки резко участились  ft",
   "биткоинмайнеры запустили 15 гвт мощностей для ии но контракты пока опережают выручку",
   "страх квантового взлома стоил биткоину в пять раз больше чем потенциальная кража  эксперт",
-  "follow the money 1612 млн у web3 ставка circle на variational и активизация акселераторов"
+  "follow the money 1612 млн у web3 ставка circle на variational и активизация акселераторов",
+  "в японии планируют добывать биткоин на газе из горячих источников"
  ]
 }
