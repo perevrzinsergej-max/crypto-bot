@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/learn/gde-iskat-airdropy-servisy-kriterii-otbora-i-kak-ne-popast-na-moshennikov": 1797925234.363332,
   "https://incrypted.com/robert-kyyosaky-poyasnyl-prodazhu-bytkoyna-na-pyke-y-nazval-eho-denhamy-lyudey/": 1797928418.5195956,
   "https://bits.media/blockchain-forum-2027-obedinit-kriptoindustriyu-banki-i-regulyatorov/": 1797931781.2380667,
   "https://cointelegraph-ru.com/news/online-schkola-chatgpt": 1797934845.87345,
@@ -104,7 +103,8 @@
   "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/": 1798241207.4284062,
   "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti": 1798258397.827426,
   "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/": 1798261088.658265,
-  "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256
+  "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256,
+  "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392
  },
  "day_items": [
   {
@@ -148,6 +148,12 @@
    "title": "Что подарить криптану на Новый год: 6 идей для холдера, трейдера и любителя мемкоинов",
    "summary": "Криптаны могут часами смотреть на графики, хранить сид-фразы в самых неожиданных местах и покупать токены, о которых никто не слышал. Редакция Cointelegraph RU собрала идеи новогодних подарков для разных представителей криптосообщества: от полезных гаджетов до необычных сюрпризов.",
    "link": "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany"
+  },
+  {
+   "source": "Incrypted",
+   "title": "ИИ-атаки на банки резко участились — FT",
+   "summary": "Финансовые учреждения столкнулись с волной атак с использованием ИИ. В октябре хакер из Китая получил доступ к персональным и карточным данным 68 000 клиентов девяти южнокорейских банков. JPMorgan, Bank of America и другие крупные учреждения увеличивают расходы на кибербезопасность, но специалисты по реагированию на инциденты уже работают на пределе возможностей.",
+   "link": "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/"
   }
  ],
  "day": "2026-12-26",
@@ -515,6 +521,7 @@
   "сантаклаус проехал мимо вот что происходит с крипторынком",
   "фейковые новогодние корпоративы утечка данных клиентов coinbase и другие события кибербезопасности",
   "xrp open interest explodes by 80 million as binance records its biggest surge in 51 days",
-  "что подарить криптану на новый год 6 идей для холдера трейдера и любителя мемкоинов"
+  "что подарить криптану на новый год 6 идей для холдера трейдера и любителя мемкоинов",
+  "ииатаки на банки резко участились  ft"
  ]
 }
