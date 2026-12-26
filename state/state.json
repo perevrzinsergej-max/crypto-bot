@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/yaponskaya-daiwa-securities-planyruet-zapustyt-torhovlyu-kryptoaktyvamy-dlya-ynstytutsyonalnykh-klyentov-v-2027-hodu/": 1797953372.6836958,
   "https://forklog.com/gonkong-uzhestochil-trebovaniya-k-bezopasnosti-kriptokompanij": 1797956562.3998005,
   "https://forklog.com/news/ai/fda-uskorit-proverku-ii-vaktsiny-ot-raka": 1797959720.4221838,
   "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": 1797962277.6724622,
@@ -107,7 +106,8 @@
   "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov": 1798292342.369598,
   "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/": 1798294517.6613965,
   "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/": 1798296673.6454504,
-  "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/": 1798298702.9634612
+  "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/": 1798298702.9634612,
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/": 1798300698.0641522
  },
  "day_items": [
   {
@@ -223,6 +223,12 @@
    "title": "Все крупнейшие токены Crypto с обратным выкупом превзошли Биткойн в 2026 году, но большинство из них все равно потеряли деньги",
    "summary": "Десять крупнейших программ обратного выкупа токенов Crypto потратили 1,17 миллиарда долларов в 2026 году, однако стоимость шести их токенов снизилась. Согласно данным Blockworks, охватывающим период с 1 января по 21 декабря, лидировала Hyperliquid с обратными покупками на сумму 643 миллиона долларов, за ней следовала площадка запуска мемкоина Pump.fun с 296 миллионами долларов.",
    "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/"
+  },
+  {
+   "source": "NewsBTC",
+   "title": "Биткоин-киты среднего размера сократились всего на 2%. BTC пропустил закрытие на 50 тысяч долларов на 93 доллара",
+   "summary": "Биткойн пропустил отметку в 50 000 долларов на 93 доллара. В субботу покупатели поглотили волну продаж на Binance.",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/"
   }
  ],
  "day": "2026-12-26",
@@ -602,6 +608,7 @@
   "ирландия привлекла представителей ripple blackrock и kraken к разработке политики в сфере цифровых активов",
   "firms clearing cme bitcoin futures must fund weekend trades by new years eve",
   "massive btctoeth rotation continues as mystery whale stakes 121892 eth",
-  "cryptos biggest buyback tokens all beat bitcoin in 2026 but most still lost money"
+  "cryptos biggest buyback tokens all beat bitcoin in 2026 but most still lost money",
+  "mid sized bitcoin whales are down just 2 btc misses a 50k close by 93"
  ]
 }
