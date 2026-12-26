@@ -107,7 +107,8 @@
   "https://decrypt.co/385526/every-ai-tool-you-need-2027": 1798302663.8291628,
   "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798305143.908013,
   "https://cointelegraph-ru.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798308821.7688162,
-  "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/": 1798311457.333683
+  "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/": 1798311457.333683,
+  "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313444.5940974
  },
  "day_items": [
   {
@@ -253,6 +254,12 @@
    "title": "Эфириум продавался как «ультразвуковые деньги», но его предложение только что достигло рекордного уровня",
    "summary": "Разворот начался почти три года назад после того, как обновление Dencun удешевило транзакции уровня 2.",
    "link": "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/"
+  },
+  {
+   "source": "The Block",
+   "title": "Северокорейские хакеры взломали компьютеры двух руководителей Binance, после чего отдельная группа украла 6,3 миллиарда долларов: WSJ",
+   "summary": "Хакеры также получили доступ к конфиденциальным данным инвесторов, основателей и сотрудников других криптовалютных компаний, включая Tether.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
   }
  ],
  "day": "2026-12-26",
@@ -637,6 +644,7 @@
   "every ai tool you need in 2027",
   "the year in xrp 2026 ripple becomes a bank as xrp breaks below 1",
   "регулирование криптовалют в сша итоги года и что поставлено на карту в 2027 году",
-  "ethereum was sold as ultrasound money but its supply just hit a record high"
+  "ethereum was sold as ultrasound money but its supply just hit a record high",
+  "north korean hackers breached two binance executives computers before separate group stole 63 billion wsj"
  ]
 }
