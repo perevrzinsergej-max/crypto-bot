@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": 1797978641.5151486,
   "https://cointelegraph-ru.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797981351.2191715,
   "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797983944.0796087,
   "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": 1797987347.7321105,
@@ -108,7 +107,8 @@
   "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313444.5940974,
   "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/": 1798315821.6334443,
   "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/": 1798317874.6904728,
-  "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798322327.0819335
+  "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798322327.0819335,
+  "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484
  },
  "day_items": [
   {
@@ -116,6 +116,12 @@
    "title": "«Шпион-шейх» ОАЭ отказывается от 49% акций поддерживаемой Трампом World Liberty Financial и предлагаемого ею банка: сообщает",
    "summary": "Сенатор-демократ Ричард Блюменталь, новый председатель следственного комитета Сената, назвал пожертвование «пиар-ходом» в отношении X.",
    "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Китай собирается захватить всю цепочку поставок биткойн-майнинга?",
+   "summary": "Спустя пять лет после первых масштабных репрессий в Пекине, в стране по-прежнему поддерживается скорость хэширования биткойнов, по оценкам, 110 Эх/с.",
+   "link": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/"
   }
  ],
  "day": "2026-12-27",
@@ -504,6 +510,7 @@
   "north korean hackers breached two binance executives computers before separate group stole 63 billion wsj",
   "why cashing out the same tether stablecoin could pay you 30000 more if you bank in the right place",
   "from bitcoins biggest corporate bull to selling at a 50 loss the rise and fall of bitmax",
-  "uae spy sheikh gives up 49 stakes in trumpbacked world liberty financial and its proposed bank reports"
+  "uae spy sheikh gives up 49 stakes in trumpbacked world liberty financial and its proposed bank reports",
+  "is china coming for the entire bitcoin mining supply chain"
  ]
 }
