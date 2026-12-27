@@ -105,7 +105,8 @@
   "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda": 1798360867.3625891,
   "https://incrypted.com/paribu-opublykovala-otchet-o-vzlome/": 1798363131.2490587,
   "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/": 1798365916.5083401,
-  "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216
+  "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216,
+  "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237
  },
  "day_items": [
   {
@@ -173,6 +174,12 @@
    "title": "Топ-10 криптоактивов за неделю: Starknet вырос на 36%, а Pieverse снова среди лидеров",
    "summary": "По данным CoinGecko, сильнее всего за семь дней подорожал Starknet (STRK) — на 36,5%. Pieverse (PIEVERSE) занял второе место с приростом 30%. В рейтинге CoinMarketCap лидерами также стали Starknet и Pieverse. Zcash (ZEC) вошел в тройку лидеров обеих платформ.",
    "link": "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Питер Шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота",
+   "summary": "Экономист посоветовал владельцам первой криптовалюты воспользоваться восстановлением цены выше $50 000, предупредив, что другой такой возможности может не быть. На следующий день Шифф заявил, что сторонникам биткоина мешает предвзятость, из-за которой они не понимают преимуществ золота.",
+   "link": "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/"
   }
  ],
  "day": "2026-12-27",
@@ -571,6 +578,7 @@
   "usdc потерял почти 40 капитализации в сети solana с начала года",
   "paribu опубликовала отчет о взломе",
   "cloudflare зафиксировала скачок обращений изза кибератак на 3000",
-  "топ10 криптоактивов за неделю starknet вырос на 36 а pieverse снова среди лидеров"
+  "топ10 криптоактивов за неделю starknet вырос на 36 а pieverse снова среди лидеров",
+  "питер шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота"
  ]
 }
