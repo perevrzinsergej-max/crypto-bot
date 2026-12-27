@@ -103,7 +103,8 @@
   "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/": 1798317874.6904728,
   "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798322327.0819335,
   "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484,
-  "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656
+  "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656,
+  "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/": 1798349269.394406
  },
  "day_items": [
   {
@@ -123,6 +124,12 @@
    "title": "Американские рабочие производят больше богатства, в то время как на их зарплату можно купить меньше",
    "summary": "Американские рабочие получили наименьшую долю того, что производят предприятия США, с тех пор, как правительство начало вести учет в 1947 году. В третьем квартале 2026 года на долю компенсаций приходилось 52,7% продукции несельскохозяйственного бизнеса, даже несмотря на то, что компании производили значительно больше товаров и услуг за час работы.",
    "link": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "CZ объясняет, как Биткойн может пережить квантовую угрозу и угрозу искусственного интеллекта",
+   "summary": "Он сравнил угрозу с книжными магазинами, которые игнорировали Интернет. Между тем, BNB Chain заявила, что ее пост-квантовые подписи останутся добровольными.",
+   "link": "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/"
   }
  ],
  "day": "2026-12-27",
@@ -513,6 +520,7 @@
   "from bitcoins biggest corporate bull to selling at a 50 loss the rise and fall of bitmax",
   "uae spy sheikh gives up 49 stakes in trumpbacked world liberty financial and its proposed bank reports",
   "is china coming for the entire bitcoin mining supply chain",
-  "american workers are producing more wealth while their pay buys less"
+  "american workers are producing more wealth while their pay buys less",
+  "cz explains how bitcoin can survive the quantum and ai threat"
  ]
 }
