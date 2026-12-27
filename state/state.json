@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude": 1798007442.3167992,
   "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu": 1798012191.113797,
   "https://incrypted.com/paribu-objasnyla-kak-ostanovyla-ataku-na-gorjachye-koshelky-byrzha-poobeshchala-kompensyrovat-potery-klyentam/": 1798015579.5558233,
   "https://forklog.com/news/razrabotchiki-ethereum-soglasovali-uskorennyj-perehod-k-postkvantovomu-konsensusu": 1798018961.127511,
@@ -104,7 +103,8 @@
   "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484,
   "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656,
   "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/": 1798349269.394406,
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/": 1798351769.0690055
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/": 1798351769.0690055,
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/": 1798355006.1181
  },
  "day_items": [
   {
@@ -136,6 +136,12 @@
    "title": "Фьючерсы на биткойны превосходят торговый спот 11 к 1 на Binance, самый большой разрыв за 14 месяцев",
    "summary": "Фьючерсы на биткойны опережают спотовую торговлю на Binance в соотношении 11:1. За пять дней покупок и продаж средняя цена ралли составила всего 91 цент по сравнению с закрытием вторника.",
    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/"
+  },
+  {
+   "source": "NewsBTC",
+   "title": "Сложность майнинга биткойнов упала на 5,94%. Кто может позволить себе снова включиться?",
+   "summary": "Один счет за электроэнергию в размере 24 долларов отделяет машины, которые могут перезапуститься, от тех, которые все еще теряют деньги.",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/"
   }
  ],
  "day": "2026-12-27",
@@ -528,6 +534,7 @@
   "is china coming for the entire bitcoin mining supply chain",
   "american workers are producing more wealth while their pay buys less",
   "cz explains how bitcoin can survive the quantum and ai threat",
-  "bitcoin futures outtrade spot 11 to 1 on binance the widest gap in 14 months"
+  "bitcoin futures outtrade spot 11 to 1 on binance the widest gap in 14 months",
+  "bitcoin mining difficulty falls 594 who can afford to switch back on"
  ]
 }
