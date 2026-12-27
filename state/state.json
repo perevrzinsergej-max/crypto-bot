@@ -104,7 +104,8 @@
   "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/": 1798349269.394406,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/": 1798351769.0690055,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/": 1798355006.1181,
-  "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln": 1798358336.3811126
+  "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln": 1798358336.3811126,
+  "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda": 1798360867.3625891
  },
  "day_items": [
   {
@@ -148,6 +149,12 @@
    "title": "В Paribu заявили об использовании ИИ при взломе биржи на $13 млн",
    "summary": "По словам главы турецкой криптобиржи Paribu Ясина Орала, благодаря искусственному интеллекту хакеры сократили время тестирования и анализа с нескольких месяцев до минут. Согласно предварительному отчету, 22 декабря злоумышленники воспользовались уязвимостью в стороннем ПО для обеспечения безопасности и похитили с горячих кошельков платформы $13,6 млн.",
    "link": "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln"
+  },
+  {
+   "source": "ForkLog",
+   "title": "USDC потерял почти 40% капитализации в сети Solana с начала года",
+   "summary": "Объем USDC в сети Solana сократился примерно с $10 млрд до $6 млрд за 2026 год. Доля токена от Circle среди стейблкоинов сети упала почти с 70% до 48,3%, следует из данных DefiLlama на 25 декабря. На этом фоне выросла капитализация двух других стейблкоинов сети: за 30 дней SoFiUSD прибавил $365 млн, более чем удвоив показатель, а USDGO – $322 млн.",
+   "link": "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda"
   }
  ],
  "day": "2026-12-27",
@@ -542,6 +549,7 @@
   "cz explains how bitcoin can survive the quantum and ai threat",
   "bitcoin futures outtrade spot 11 to 1 on binance the widest gap in 14 months",
   "bitcoin mining difficulty falls 594 who can afford to switch back on",
-  "в paribu заявили об использовании ии при взломе биржи на 13 млн"
+  "в paribu заявили об использовании ии при взломе биржи на 13 млн",
+  "usdc потерял почти 40 капитализации в сети solana с начала года"
  ]
 }
