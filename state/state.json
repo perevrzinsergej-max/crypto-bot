@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/boba-network-obyavila-o-zakrytii-l2-seti": 1798034912.683903,
   "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala": 1798038030.677195,
   "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/": 1798040841.4633677,
   "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/": 1798043959.7831407,
@@ -106,7 +105,8 @@
   "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237,
   "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/": 1798372767.2810023,
   "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/": 1798375547.1688716,
-  "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/": 1798378795.2756462
+  "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/": 1798378795.2756462,
+  "https://incrypted.com/medvezhyy-rynok-bytkoyna-stal-samym-dolhym-v-ystoryy-aktyva/": 1798381014.144373
  },
  "day_items": [
   {
@@ -198,6 +198,12 @@
    "title": "Почему биткойн-ETF компании Grayscale показали премию выше 2% в канун Рождества",
    "summary": "Падение Биткойна на Coinbase на 2,05% между ранним закрытием и обычным временем оценки фондов может объяснить большую часть заявленных премий. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Медвежий рынок биткоина стал самым долгим в истории актива",
+   "summary": "Биткоин обновил антирекорд по продолжительности медвежьего рынка, превысив предыдущее значение в 406 дней. С момента достижения исторического максимума в октябре 2025 года прошло 447 дней. Аналитики Glassnode указали на отличия текущего цикла от предыдущих по глубине падения и продолжительности фиксации убытков.",
+   "link": "https://incrypted.com/medvezhyy-rynok-bytkoyna-stal-samym-dolhym-v-ystoryy-aktyva/"
   }
  ],
  "day": "2026-12-27",
@@ -600,6 +606,7 @@
   "питер шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота",
   "хакеры с помощью ии атаковали более 50 платежных компаний в китае  украдены миллионы юаней",
   "dogecoin price falls below 005 85 of payments moved under 1 doge",
-  "why grayscales bitcoin etfs showed premiums above 2 on christmas eve"
+  "why grayscales bitcoin etfs showed premiums above 2 on christmas eve",
+  "медвежий рынок биткоина стал самым долгим в истории актива"
  ]
 }
