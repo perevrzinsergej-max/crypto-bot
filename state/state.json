@@ -107,7 +107,8 @@
   "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/": 1798383563.3677967,
   "https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah": 1798385401.0497336,
   "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/": 1798387519.9324975,
-  "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114
+  "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114,
+  "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": 1798392258.6794667
  },
  "day_items": [
   {
@@ -229,12 +230,17 @@
    "title": "Цена Zcash выросла на 18% за неделю. Пулы конфиденциальности: добавьте всего 31 ZEC",
    "summary": "Айронвуд вырос почти на 10 000 монет. Меньшие пулы принесли еще больше прибыли.",
    "link": "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Как криптовалютное предприятие Трампа перевело 366 миллионов долларов на семейные кошельки: отчет",
+   "summary": "Недавнее расследование выявило сотни миллионов долларов в виде криптовалютных переводов, связанных с президентом Трампом и его сыном.",
+   "link": "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/"
   }
  ],
  "day": "2026-12-27",
  "last_digest": "2026-12-26",
  "posted_titles": [
-  "xrp ledger adds 47 tokenized stocks and funds that investors can trade without buying xrp",
   "hong kongs quantum warning 7 blockchains already pqai asia express",
   "a free ai tool let chinese hackers attack 290 targets worldwide says crowdstrike",
   "presidents princes and ceos passports leaked online amid border control data vulnerability",
@@ -634,6 +640,7 @@
   "нобелевский лауреат раскритиковал гонку иикомпаний ради прибыли",
   "итоги недели биткоин вернулся к50 000 в украине подписали закон о криптовалютах",
   "ethereum price prediction will eth finally break above 16k this week",
-  "zcash price soars 18 in a week privacy pools add just 31 zec"
+  "zcash price soars 18 in a week privacy pools add just 31 zec",
+  "how trumps crypto venture sent 366 million to familylinked wallets report"
  ]
 }
