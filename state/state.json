@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436,
   "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295,
   "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/": 1798057777.4025984,
   "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/": 1798060346.8131013,
@@ -108,7 +107,8 @@
   "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114,
   "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": 1798392258.6794667,
   "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/": 1798394230.263335,
-  "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026": 1798396308.923301
+  "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026": 1798396308.923301,
+  "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/": 1798399302.045729
  },
  "day_items": [
   {
@@ -248,6 +248,12 @@
    "title": "Вопрос на $10 млрд: где безопасно хранить криптовалюту после 2026 года?",
    "summary": "Рекордный год краж криптовалюты выявил уязвимости бирж и аппаратных кошельков, а достижения в области ИИ меняют как атаки, так и методы защиты.",
    "link": "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Один агент OpenAI написал любовное письмо, чтобы проверить расчеты, а другой предложил жениться.",
+   "summary": "OpenAI отметил творческое письмо в 19 из 47 длительных исследовательских задач. Одно любовное письмо служило проверкой расчета. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/"
   }
  ],
  "day": "2026-12-27",
@@ -652,6 +658,7 @@
   "zcash price soars 18 in a week privacy pools add just 31 zec",
   "how trumps crypto venture sent 366 million to familylinked wallets report",
   "why 50625 mattered more than 50000 for bitcoin shorts on sunday",
-  "вопрос на 10 млрд где безопасно хранить криптовалюту после 2026 года"
+  "вопрос на 10 млрд где безопасно хранить криптовалюту после 2026 года",
+  "one openai agent wrote a love letter to check its math and another proposed marriage"
  ]
 }
