@@ -108,170 +108,20 @@
   "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026": 1798396308.923301,
   "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/": 1798399302.045729,
   "https://www.newsbtc.com/news/ripple/xrp-deposits-binance-tracking-gap/": 1798401526.7071235,
-  "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/": 1798403409.7345898
+  "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/": 1798403409.7345898,
+  "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/": 1798405495.7808795
  },
  "day_items": [
   {
-   "source": "The Block",
-   "title": "«Шпион-шейх» ОАЭ отказывается от 49% акций поддерживаемой Трампом World Liberty Financial и предлагаемого ею банка: сообщает",
-   "summary": "Сенатор-демократ Ричард Блюменталь, новый председатель следственного комитета Сената, назвал пожертвование «пиар-ходом» в отношении X.",
-   "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Китай собирается захватить всю цепочку поставок биткойн-майнинга?",
-   "summary": "Спустя пять лет после первых масштабных репрессий в Пекине, в стране по-прежнему поддерживается скорость хэширования биткойнов, по оценкам, 110 Эх/с.",
-   "link": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/"
-  },
-  {
    "source": "CryptoSlate",
-   "title": "Американские рабочие производят больше богатства, в то время как на их зарплату можно купить меньше",
-   "summary": "Американские рабочие получили наименьшую долю того, что производят предприятия США, с тех пор, как правительство начало вести учет в 1947 году. В третьем квартале 2026 года на долю компенсаций приходилось 52,7% продукции несельскохозяйственного бизнеса, даже несмотря на то, что компании производили значительно больше товаров и услуг за час работы.",
-   "link": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "CZ объясняет, как Биткойн может пережить квантовую угрозу и угрозу искусственного интеллекта",
-   "summary": "Он сравнил угрозу с книжными магазинами, которые игнорировали Интернет. Между тем, BNB Chain заявила, что ее пост-квантовые подписи останутся добровольными.",
-   "link": "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Фьючерсы на биткойны превосходят торговый спот 11 к 1 на Binance, самый большой разрыв за 14 месяцев",
-   "summary": "Фьючерсы на биткойны опережают спотовую торговлю на Binance в соотношении 11:1. За пять дней покупок и продаж средняя цена ралли составила всего 91 цент по сравнению с закрытием вторника.",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Сложность майнинга биткойнов упала на 5,94%. Кто может позволить себе снова включиться?",
-   "summary": "Один счет за электроэнергию в размере 24 долларов отделяет машины, которые могут перезапуститься, от тех, которые все еще теряют деньги.",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В Paribu заявили об использовании ИИ при взломе биржи на $13 млн",
-   "summary": "По словам главы турецкой криптобиржи Paribu Ясина Орала, благодаря искусственному интеллекту хакеры сократили время тестирования и анализа с нескольких месяцев до минут. Согласно предварительному отчету, 22 декабря злоумышленники воспользовались уязвимостью в стороннем ПО для обеспечения безопасности и похитили с горячих кошельков платформы $13,6 млн.",
-   "link": "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln"
-  },
-  {
-   "source": "ForkLog",
-   "title": "USDC потерял почти 40% капитализации в сети Solana с начала года",
-   "summary": "Объем USDC в сети Solana сократился примерно с $10 млрд до $6 млрд за 2026 год. Доля токена от Circle среди стейблкоинов сети упала почти с 70% до 48,3%, следует из данных DefiLlama на 25 декабря. На этом фоне выросла капитализация двух других стейблкоинов сети: за 30 дней SoFiUSD прибавил $365 млн, более чем удвоив показатель, а USDGO – $322 млн.",
-   "link": "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Paribu опубликовала отчет о взломе",
-   "summary": "Во время атаки 22 декабря злоумышленники вывели из горячего кошелька Paribu активы на $13,58 млн с помощью 39 несанкционированных транзакций. Согласно предварительному отчету, для проникновения использовали уязвимость стороннего продукта, похитили сессионную cookie GitHub и получили доступ к внутренней инфраструктуре.",
-   "link": "https://incrypted.com/paribu-opublykovala-otchet-o-vzlome/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Cloudflare зафиксировала скачок обращений из-за кибератак на 3000%",
-   "summary": "С 1 декабря количество обращений к команде реагирования Cloudflare REACT выросло на 3000% на фоне распространения атак с использованием автономных ИИ-инструментов. Злоумышленники все чаще нацеливаются на тестовые среды компаний, где могут оставаться рабочий код, учетные данные и внутренняя документация.",
-   "link": "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Топ-10 криптоактивов за неделю: Starknet вырос на 36%, а Pieverse снова среди лидеров",
-   "summary": "По данным CoinGecko, сильнее всего за семь дней подорожал Starknet (STRK) — на 36,5%. Pieverse (PIEVERSE) занял второе место с приростом 30%. В рейтинге CoinMarketCap лидерами также стали Starknet и Pieverse. Zcash (ZEC) вошел в тройку лидеров обеих платформ.",
-   "link": "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Питер Шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота",
-   "summary": "Экономист посоветовал владельцам первой криптовалюты воспользоваться восстановлением цены выше $50 000, предупредив, что другой такой возможности может не быть. На следующий день Шифф заявил, что сторонникам биткоина мешает предвзятость, из-за которой они не понимают преимуществ золота.",
-   "link": "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Хакеры с помощью ИИ атаковали более 50 платежных компаний в Китае — украдены миллионы юаней",
-   "summary": "Во время атаки 24 декабря злоумышленники проникли в системы более 50 китайских платежных учреждений и получили доступ к расчетным счетам. Для перевода средств они использовали уязвимости корпоративного ПО, изменили код и отправили банкам несанкционированные платежные инструкции. По меньшей мере одна компания потеряла несколько миллионов юаней — сотни тысяч долларов.",
-   "link": "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Цена Dogecoin упала ниже $0,05. 85% платежей перешли под 1 DOGE",
-   "summary": "Один перевод в миллион монет может перевесить полмиллиона мелких платежей вместе взятых.",
-   "link": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Почему биткойн-ETF компании Grayscale показали премию выше 2% в канун Рождества",
-   "summary": "Падение Биткойна на Coinbase на 2,05% между ранним закрытием и обычным временем оценки фондов может объяснить большую часть заявленных премий. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Медвежий рынок биткоина стал самым долгим в истории актива",
-   "summary": "Биткоин обновил антирекорд по продолжительности медвежьего рынка, превысив предыдущее значение в 406 дней. С момента достижения исторического максимума в октябре 2025 года прошло 447 дней. Аналитики Glassnode указали на отличия текущего цикла от предыдущих по глубине падения и продолжительности фиксации убытков.",
-   "link": "https://incrypted.com/medvezhyy-rynok-bytkoyna-stal-samym-dolhym-v-ystoryy-aktyva/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Нобелевский лауреат раскритиковал гонку ИИ-компаний ради прибыли",
-   "summary": "Джеффри Хинтон предупредил, что неконтролируемое развитие ИИ может привести к масштабным кибератакам, созданию биологического оружия, безработице и потере человечеством контроля над технологией. По его мнению, передовые модели нужно регулировать по принципу фармацевтических препаратов — компании должны доказывать, что польза от них превышает вред.",
-   "link": "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Итоги недели: биткоин вернулся к$50 000, в Украине подписали закон о криптовалютах",
-   "summary": "Биткоин вернулся к $50 000, в Украине подписали закон о виртуальных активах, несколько L2-проектов Ethereum объявили о закрытии и другие события уходящей недели.",
-   "link": "https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Прогноз цен на Ethereum: наконец-то ETH превысит $1,6 тыс. на этой неделе?",
-   "summary": "Эфириум консолидируется около $1,6 тыс. после восстановления с декабрьских минимумов. Рост остается неизменным, но цена приближается к верхней границе восходящего канала и основной зоне предложения, которая также содержит значительную концентрацию предполагаемых ликвидаций. Анализ цен Ethereum: дневной график На дневном графике ETH восстановился",
-   "link": "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Цена Zcash выросла на 18% за неделю. Пулы конфиденциальности: добавьте всего 31 ZEC",
-   "summary": "Айронвуд вырос почти на 10 000 монет. Меньшие пулы принесли еще больше прибыли.",
-   "link": "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Как криптовалютное предприятие Трампа перевело 366 миллионов долларов на семейные кошельки: отчет",
-   "summary": "Недавнее расследование выявило сотни миллионов долларов в виде криптовалютных переводов, связанных с президентом Трампом и его сыном.",
-   "link": "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Почему 50 625 долларов имели большее значение, чем 50 000 долларов для коротких позиций по биткойнам в воскресенье",
-   "summary": "Снижение на 5% с $49 815 приведет к увеличению позиций с использованием заемных средств на $24,9 млн, чем при росте такого же размера на пяти площадках. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Вопрос на $10 млрд: где безопасно хранить криптовалюту после 2026 года?",
-   "summary": "Рекордный год краж криптовалюты выявил уязвимости бирж и аппаратных кошельков, а достижения в области ИИ меняют как атаки, так и методы защиты.",
-   "link": "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Один агент OpenAI написал любовное письмо, чтобы проверить расчеты, а другой предложил жениться.",
-   "summary": "OpenAI отметил творческое письмо в 19 из 47 длительных исследовательских задач. Одно любовное письмо служило проверкой расчета. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/"
-  },
-  {
-   "source": "NewsBTC",
-   "title": "Депозиты XRP на Binance выросли с 5 до более 11 000. Можно ли доверять графу?",
-   "summary": "Трекер насчитал всего пять депозитов за день, когда 58,2 миллиона XRP перешли в руки Binance. Большим сюрпризом может стать то, что он пропустил.",
-   "link": "https://www.newsbtc.com/news/ripple/xrp-deposits-binance-tracking-gap/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Девять основных альткойнов выросли в течение рождественской недели, но Биткойн превзошел семь из них",
-   "summary": "Девять из 10 заработали в долларах, а семь финишировали впереди Биткойна за две недели, закончившиеся 25 декабря. Прочтите полную историю на CryptoSlate. Узнайте, какие криптоистории имеют значение и что смотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/"
+   "title": "ChatGPT появился после того, как молодые работники уже потеряли позиции на рабочих местах, связанных с ИИ",
+   "summary": "Исследование 294 профессий в США показало, что к 2025 году разрыв немного увеличится, но это изменение статистически недостоверно. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/"
   }
  ],
- "day": "2026-12-27",
+ "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "ai revisits nineyearold oxford research and uncovers a new clue about cancer drug chemistry",
   "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack",
   "tripleleveraged bitcoin etf sheds 165 on first day of trading",
   "anthropic warns it may be unable to stop ai from deploying itself",
@@ -671,6 +521,7 @@
   "вопрос на 10 млрд где безопасно хранить криптовалюту после 2026 года",
   "one openai agent wrote a love letter to check its math and another proposed marriage",
   "xrp deposits on binance jump from 5 to over 11000 can you trust the count",
-  "nine major altcoins rallied during christmas week but bitcoin beat seven of them"
+  "nine major altcoins rallied during christmas week but bitcoin beat seven of them",
+  "chatgpt arrived after young workers had already lost ground in aiexposed jobs"
  ]
 }
