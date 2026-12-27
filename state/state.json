@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie": 1798031283.3328786,
   "https://forklog.com/boba-network-obyavila-o-zakrytii-l2-seti": 1798034912.683903,
   "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala": 1798038030.677195,
   "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/": 1798040841.4633677,
@@ -106,7 +105,8 @@
   "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216,
   "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237,
   "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/": 1798372767.2810023,
-  "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/": 1798375547.1688716
+  "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/": 1798375547.1688716,
+  "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/": 1798378795.2756462
  },
  "day_items": [
   {
@@ -192,6 +192,12 @@
    "title": "Цена Dogecoin упала ниже $0,05. 85% платежей перешли под 1 DOGE",
    "summary": "Один перевод в миллион монет может перевесить полмиллиона мелких платежей вместе взятых.",
    "link": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Почему биткойн-ETF компании Grayscale показали премию выше 2% в канун Рождества",
+   "summary": "Падение Биткойна на Coinbase на 2,05% между ранним закрытием и обычным временем оценки фондов может объяснить большую часть заявленных премий. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/"
   }
  ],
  "day": "2026-12-27",
@@ -593,6 +599,7 @@
   "топ10 криптоактивов за неделю starknet вырос на 36 а pieverse снова среди лидеров",
   "питер шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота",
   "хакеры с помощью ии атаковали более 50 платежных компаний в китае  украдены миллионы юаней",
-  "dogecoin price falls below 005 85 of payments moved under 1 doge"
+  "dogecoin price falls below 005 85 of payments moved under 1 doge",
+  "why grayscales bitcoin etfs showed premiums above 2 on christmas eve"
  ]
 }
