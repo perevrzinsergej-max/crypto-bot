@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/ii-agenty-anthropic-nachali-pridumyvat-sobstvennye-pravila-i-skryvat-informatsiyu": 1798012191.113797,
   "https://incrypted.com/paribu-objasnyla-kak-ostanovyla-ataku-na-gorjachye-koshelky-byrzha-poobeshchala-kompensyrovat-potery-klyentam/": 1798015579.5558233,
   "https://forklog.com/news/razrabotchiki-ethereum-soglasovali-uskorennyj-perehod-k-postkvantovomu-konsensusu": 1798018961.127511,
   "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/": 1798021831.4259996,
@@ -104,7 +103,8 @@
   "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656,
   "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/": 1798349269.394406,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/": 1798351769.0690055,
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/": 1798355006.1181
+  "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/": 1798355006.1181,
+  "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln": 1798358336.3811126
  },
  "day_items": [
   {
@@ -142,6 +142,12 @@
    "title": "Сложность майнинга биткойнов упала на 5,94%. Кто может позволить себе снова включиться?",
    "summary": "Один счет за электроэнергию в размере 24 долларов отделяет машины, которые могут перезапуститься, от тех, которые все еще теряют деньги.",
    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В Paribu заявили об использовании ИИ при взломе биржи на $13 млн",
+   "summary": "По словам главы турецкой криптобиржи Paribu Ясина Орала, благодаря искусственному интеллекту хакеры сократили время тестирования и анализа с нескольких месяцев до минут. Согласно предварительному отчету, 22 декабря злоумышленники воспользовались уязвимостью в стороннем ПО для обеспечения безопасности и похитили с горячих кошельков платформы $13,6 млн.",
+   "link": "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln"
   }
  ],
  "day": "2026-12-27",
@@ -535,6 +541,7 @@
   "american workers are producing more wealth while their pay buys less",
   "cz explains how bitcoin can survive the quantum and ai threat",
   "bitcoin futures outtrade spot 11 to 1 on binance the widest gap in 14 months",
-  "bitcoin mining difficulty falls 594 who can afford to switch back on"
+  "bitcoin mining difficulty falls 594 who can afford to switch back on",
+  "в paribu заявили об использовании ии при взломе биржи на 13 млн"
  ]
 }
