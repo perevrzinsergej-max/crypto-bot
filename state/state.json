@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut": 1798025053.178671,
   "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/": 1798027537.6173737,
   "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie": 1798031283.3328786,
   "https://forklog.com/boba-network-obyavila-o-zakrytii-l2-seti": 1798034912.683903,
@@ -106,7 +105,8 @@
   "https://incrypted.com/paribu-opublykovala-otchet-o-vzlome/": 1798363131.2490587,
   "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/": 1798365916.5083401,
   "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216,
-  "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237
+  "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237,
+  "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/": 1798372767.2810023
  },
  "day_items": [
   {
@@ -180,6 +180,12 @@
    "title": "Питер Шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота",
    "summary": "Экономист посоветовал владельцам первой криптовалюты воспользоваться восстановлением цены выше $50 000, предупредив, что другой такой возможности может не быть. На следующий день Шифф заявил, что сторонникам биткоина мешает предвзятость, из-за которой они не понимают преимуществ золота.",
    "link": "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Хакеры с помощью ИИ атаковали более 50 платежных компаний в Китае — украдены миллионы юаней",
+   "summary": "Во время атаки 24 декабря злоумышленники проникли в системы более 50 китайских платежных учреждений и получили доступ к расчетным счетам. Для перевода средств они использовали уязвимости корпоративного ПО, изменили код и отправили банкам несанкционированные платежные инструкции. По меньшей мере одна компания потеряла несколько миллионов юаней — сотни тысяч долларов.",
+   "link": "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/"
   }
  ],
  "day": "2026-12-27",
@@ -579,6 +585,7 @@
   "paribu опубликовала отчет о взломе",
   "cloudflare зафиксировала скачок обращений изза кибератак на 3000",
   "топ10 криптоактивов за неделю starknet вырос на 36 а pieverse снова среди лидеров",
-  "питер шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота"
+  "питер шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота",
+  "хакеры с помощью ии атаковали более 50 платежных компаний в китае  украдены миллионы юаней"
  ]
 }
