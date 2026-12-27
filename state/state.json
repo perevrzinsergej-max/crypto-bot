@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala": 1798038030.677195,
   "https://incrypted.com/ethereum-foundation-zapustyla-ethbench-dlya-proverky-sposobnosty-yy-modeley-sovershenstvovat-set/": 1798040841.4633677,
   "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/": 1798043959.7831407,
   "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij": 1798046895.3011036,
@@ -107,7 +106,8 @@
   "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/": 1798375547.1688716,
   "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/": 1798378795.2756462,
   "https://incrypted.com/medvezhyy-rynok-bytkoyna-stal-samym-dolhym-v-ystoryy-aktyva/": 1798381014.144373,
-  "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/": 1798383563.3677967
+  "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/": 1798383563.3677967,
+  "https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah": 1798385401.0497336
  },
  "day_items": [
   {
@@ -211,6 +211,12 @@
    "title": "Нобелевский лауреат раскритиковал гонку ИИ-компаний ради прибыли",
    "summary": "Джеффри Хинтон предупредил, что неконтролируемое развитие ИИ может привести к масштабным кибератакам, созданию биологического оружия, безработице и потере человечеством контроля над технологией. По его мнению, передовые модели нужно регулировать по принципу фармацевтических препаратов — компании должны доказывать, что польза от них превышает вред.",
    "link": "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Итоги недели: биткоин вернулся к$50 000, в Украине подписали закон о криптовалютах",
+   "summary": "Биткоин вернулся к $50 000, в Украине подписали закон о виртуальных активах, несколько L2-проектов Ethereum объявили о закрытии и другие события уходящей недели.",
+   "link": "https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah"
   }
  ],
  "day": "2026-12-27",
@@ -615,6 +621,7 @@
   "dogecoin price falls below 005 85 of payments moved under 1 doge",
   "why grayscales bitcoin etfs showed premiums above 2 on christmas eve",
   "медвежий рынок биткоина стал самым долгим в истории актива",
-  "нобелевский лауреат раскритиковал гонку иикомпаний ради прибыли"
+  "нобелевский лауреат раскритиковал гонку иикомпаний ради прибыли",
+  "итоги недели биткоин вернулся к50 000 в украине подписали закон о криптовалютах"
  ]
 }
