@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/": 1798060346.8131013,
   "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": 1798062676.554965,
   "https://bits.media/vladeltsam-ayfonov-posovetovali-srochno-zashchitit-kriptoakkaunty/": 1798065027.3436632,
   "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/": 1798067961.1576946,
@@ -109,7 +108,8 @@
   "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/": 1798399302.045729,
   "https://www.newsbtc.com/news/ripple/xrp-deposits-binance-tracking-gap/": 1798401526.7071235,
   "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/": 1798403409.7345898,
-  "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/": 1798405495.7808795
+  "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/": 1798405495.7808795,
+  "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798407708.792414
  },
  "day_items": [
   {
@@ -117,12 +117,17 @@
    "title": "ChatGPT появился после того, как молодые работники уже потеряли позиции на рабочих местах, связанных с ИИ",
    "summary": "Исследование 294 профессий в США показало, что к 2025 году разрыв немного увеличится, но это изменение статистически недостоверно. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/"
+  },
+  {
+   "source": "The Block",
+   "title": "Сложность майнинга биткоина снизилась на 5,9%, и 2026 год стал первым годом снижения за всю историю.",
+   "summary": "По оценке Luxor, в начале этого месяца доход майнеров достиг исторического минимума, поскольку всё больше и больше майнеров BTC переключаются на ИИ.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "chainflip could need 36 billion in swaps to raise enough fees to cover its 126 million hack",
   "tripleleveraged bitcoin etf sheds 165 on first day of trading",
   "anthropic warns it may be unable to stop ai from deploying itself",
   "разработчик предупредил об угрозе для taprootадресов на старых ledger",
@@ -522,6 +527,7 @@
   "one openai agent wrote a love letter to check its math and another proposed marriage",
   "xrp deposits on binance jump from 5 to over 11000 can you trust the count",
   "nine major altcoins rallied during christmas week but bitcoin beat seven of them",
-  "chatgpt arrived after young workers had already lost ground in aiexposed jobs"
+  "chatgpt arrived after young workers had already lost ground in aiexposed jobs",
+  "bitcoin mining difficulty drops 59 making 2026 its first down year ever"
  ]
 }
