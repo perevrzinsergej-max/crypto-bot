@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/": 1798021831.4259996,
   "https://forklog.com/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut": 1798025053.178671,
   "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/": 1798027537.6173737,
   "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie": 1798031283.3328786,
@@ -105,7 +104,8 @@
   "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln": 1798358336.3811126,
   "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda": 1798360867.3625891,
   "https://incrypted.com/paribu-opublykovala-otchet-o-vzlome/": 1798363131.2490587,
-  "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/": 1798365916.5083401
+  "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/": 1798365916.5083401,
+  "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216
  },
  "day_items": [
   {
@@ -167,6 +167,12 @@
    "title": "Cloudflare зафиксировала скачок обращений из-за кибератак на 3000%",
    "summary": "С 1 декабря количество обращений к команде реагирования Cloudflare REACT выросло на 3000% на фоне распространения атак с использованием автономных ИИ-инструментов. Злоумышленники все чаще нацеливаются на тестовые среды компаний, где могут оставаться рабочий код, учетные данные и внутренняя документация.",
    "link": "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Топ-10 криптоактивов за неделю: Starknet вырос на 36%, а Pieverse снова среди лидеров",
+   "summary": "По данным CoinGecko, сильнее всего за семь дней подорожал Starknet (STRK) — на 36,5%. Pieverse (PIEVERSE) занял второе место с приростом 30%. В рейтинге CoinMarketCap лидерами также стали Starknet и Pieverse. Zcash (ZEC) вошел в тройку лидеров обеих платформ.",
+   "link": "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/"
   }
  ],
  "day": "2026-12-27",
@@ -564,6 +570,7 @@
   "в paribu заявили об использовании ии при взломе биржи на 13 млн",
   "usdc потерял почти 40 капитализации в сети solana с начала года",
   "paribu опубликовала отчет о взломе",
-  "cloudflare зафиксировала скачок обращений изза кибератак на 3000"
+  "cloudflare зафиксировала скачок обращений изза кибератак на 3000",
+  "топ10 криптоактивов за неделю starknet вырос на 36 а pieverse снова среди лидеров"
  ]
 }
