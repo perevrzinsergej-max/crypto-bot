@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/baybeky-pochty-na-12-mlrd-ne-spasly-bolshynstvo-tokenov-ot-padenyya-v-2026-hodu/": 1798043959.7831407,
   "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij": 1798046895.3011036,
   "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957,
   "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436,
@@ -107,7 +106,8 @@
   "https://incrypted.com/medvezhyy-rynok-bytkoyna-stal-samym-dolhym-v-ystoryy-aktyva/": 1798381014.144373,
   "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/": 1798383563.3677967,
   "https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah": 1798385401.0497336,
-  "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/": 1798387519.9324975
+  "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/": 1798387519.9324975,
+  "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114
  },
  "day_items": [
   {
@@ -223,12 +223,17 @@
    "title": "Прогноз цен на Ethereum: наконец-то ETH превысит $1,6 тыс. на этой неделе?",
    "summary": "Эфириум консолидируется около $1,6 тыс. после восстановления с декабрьских минимумов. Рост остается неизменным, но цена приближается к верхней границе восходящего канала и основной зоне предложения, которая также содержит значительную концентрацию предполагаемых ликвидаций. Анализ цен Ethereum: дневной график На дневном графике ETH восстановился",
    "link": "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/"
+  },
+  {
+   "source": "NewsBTC",
+   "title": "Цена Zcash выросла на 18% за неделю. Пулы конфиденциальности: добавьте всего 31 ZEC",
+   "summary": "Айронвуд вырос почти на 10 000 монет. Меньшие пулы принесли еще больше прибыли.",
+   "link": "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/"
   }
  ],
  "day": "2026-12-27",
  "last_digest": "2026-12-26",
  "posted_titles": [
-  "digital euro nears reality after landmark eu deal",
   "xrp ledger adds 47 tokenized stocks and funds that investors can trade without buying xrp",
   "hong kongs quantum warning 7 blockchains already pqai asia express",
   "a free ai tool let chinese hackers attack 290 targets worldwide says crowdstrike",
@@ -628,6 +633,7 @@
   "медвежий рынок биткоина стал самым долгим в истории актива",
   "нобелевский лауреат раскритиковал гонку иикомпаний ради прибыли",
   "итоги недели биткоин вернулся к50 000 в украине подписали закон о криптовалютах",
-  "ethereum price prediction will eth finally break above 16k this week"
+  "ethereum price prediction will eth finally break above 16k this week",
+  "zcash price soars 18 in a week privacy pools add just 31 zec"
  ]
 }
