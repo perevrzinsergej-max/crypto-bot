@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/vo-frantsii-predlozhili-sdelat-parizh-tsentrom-tokenizirovannyh-aktsij": 1798046895.3011036,
   "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957,
   "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436,
   "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295,
@@ -108,7 +107,8 @@
   "https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah": 1798385401.0497336,
   "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/": 1798387519.9324975,
   "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114,
-  "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": 1798392258.6794667
+  "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": 1798392258.6794667,
+  "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/": 1798394230.263335
  },
  "day_items": [
   {
@@ -236,12 +236,17 @@
    "title": "Как криптовалютное предприятие Трампа перевело 366 миллионов долларов на семейные кошельки: отчет",
    "summary": "Недавнее расследование выявило сотни миллионов долларов в виде криптовалютных переводов, связанных с президентом Трампом и его сыном.",
    "link": "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Почему 50 625 долларов имели большее значение, чем 50 000 долларов для коротких позиций по биткойнам в воскресенье",
+   "summary": "Снижение на 5% с $49 815 приведет к увеличению позиций с использованием заемных средств на $24,9 млн, чем при росте такого же размера на пяти площадках. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/"
   }
  ],
  "day": "2026-12-27",
  "last_digest": "2026-12-26",
  "posted_titles": [
-  "hong kongs quantum warning 7 blockchains already pqai asia express",
   "a free ai tool let chinese hackers attack 290 targets worldwide says crowdstrike",
   "presidents princes and ceos passports leaked online amid border control data vulnerability",
   "heres what happened in crypto today",
@@ -641,6 +646,7 @@
   "итоги недели биткоин вернулся к50 000 в украине подписали закон о криптовалютах",
   "ethereum price prediction will eth finally break above 16k this week",
   "zcash price soars 18 in a week privacy pools add just 31 zec",
-  "how trumps crypto venture sent 366 million to familylinked wallets report"
+  "how trumps crypto venture sent 366 million to familylinked wallets report",
+  "why 50625 mattered more than 50000 for bitcoin shorts on sunday"
  ]
 }
