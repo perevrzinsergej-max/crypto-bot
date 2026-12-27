@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/smy-intel-planyruet-postavyt-yy-chypy-kytajskym-kompanyjam-na-summu-do-22-mlrd/": 1798027537.6173737,
   "https://cointelegraph-ru.com/news/rossia-stejblkoiny-regulirovanie": 1798031283.3328786,
   "https://forklog.com/boba-network-obyavila-o-zakrytii-l2-seti": 1798034912.683903,
   "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala": 1798038030.677195,
@@ -106,7 +105,8 @@
   "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/": 1798365916.5083401,
   "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216,
   "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237,
-  "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/": 1798372767.2810023
+  "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/": 1798372767.2810023,
+  "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/": 1798375547.1688716
  },
  "day_items": [
   {
@@ -186,6 +186,12 @@
    "title": "Хакеры с помощью ИИ атаковали более 50 платежных компаний в Китае — украдены миллионы юаней",
    "summary": "Во время атаки 24 декабря злоумышленники проникли в системы более 50 китайских платежных учреждений и получили доступ к расчетным счетам. Для перевода средств они использовали уязвимости корпоративного ПО, изменили код и отправили банкам несанкционированные платежные инструкции. По меньшей мере одна компания потеряла несколько миллионов юаней — сотни тысяч долларов.",
    "link": "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/"
+  },
+  {
+   "source": "NewsBTC",
+   "title": "Цена Dogecoin упала ниже $0,05. 85% платежей перешли под 1 DOGE",
+   "summary": "Один перевод в миллион монет может перевесить полмиллиона мелких платежей вместе взятых.",
+   "link": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/"
   }
  ],
  "day": "2026-12-27",
@@ -586,6 +592,7 @@
   "cloudflare зафиксировала скачок обращений изза кибератак на 3000",
   "топ10 криптоактивов за неделю starknet вырос на 36 а pieverse снова среди лидеров",
   "питер шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота",
-  "хакеры с помощью ии атаковали более 50 платежных компаний в китае  украдены миллионы юаней"
+  "хакеры с помощью ии атаковали более 50 платежных компаний в китае  украдены миллионы юаней",
+  "dogecoin price falls below 005 85 of payments moved under 1 doge"
  ]
 }
