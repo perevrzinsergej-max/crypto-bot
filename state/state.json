@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/v-ukraine-menyayutsya-pravila-raboty-kriptorynka/": 1798049484.4653957,
   "https://bits.media/vlasti-kitaya-khotyat-zapretit-proizvodstvo-oborudovaniya-dlya-mayninga/": 1798052523.090436,
   "https://cointelegraph-ru.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": 1798055555.3133295,
   "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/": 1798057777.4025984,
@@ -108,7 +107,8 @@
   "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/": 1798387519.9324975,
   "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114,
   "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": 1798392258.6794667,
-  "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/": 1798394230.263335
+  "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/": 1798394230.263335,
+  "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026": 1798396308.923301
  },
  "day_items": [
   {
@@ -242,12 +242,17 @@
    "title": "Почему 50 625 долларов имели большее значение, чем 50 000 долларов для коротких позиций по биткойнам в воскресенье",
    "summary": "Снижение на 5% с $49 815 приведет к увеличению позиций с использованием заемных средств на $24,9 млн, чем при росте такого же размера на пяти площадках. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Вопрос на $10 млрд: где безопасно хранить криптовалюту после 2026 года?",
+   "summary": "Рекордный год краж криптовалюты выявил уязвимости бирж и аппаратных кошельков, а достижения в области ИИ меняют как атаки, так и методы защиты.",
+   "link": "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026"
   }
  ],
  "day": "2026-12-27",
  "last_digest": "2026-12-26",
  "posted_titles": [
-  "a free ai tool let chinese hackers attack 290 targets worldwide says crowdstrike",
   "presidents princes and ceos passports leaked online amid border control data vulnerability",
   "heres what happened in crypto today",
   "clavicular claims he has hard evidence on satoshi nakamoto and needs 2 weeks to reveal it",
@@ -647,6 +652,7 @@
   "ethereum price prediction will eth finally break above 16k this week",
   "zcash price soars 18 in a week privacy pools add just 31 zec",
   "how trumps crypto venture sent 366 million to familylinked wallets report",
-  "why 50625 mattered more than 50000 for bitcoin shorts on sunday"
+  "why 50625 mattered more than 50000 for bitcoin shorts on sunday",
+  "вопрос на 10 млрд где безопасно хранить криптовалюту после 2026 года"
  ]
 }
