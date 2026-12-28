@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals": 1798090288.956251,
   "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii": 1798093831.4027317,
   "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina": 1798098615.2178376,
   "https://incrypted.com/v-project-eleven-vyjavyly-kvantovuju-ujazvymost-u-80-yz-100-krupnejshyh-tokenov-erc-20/": 1798102082.9810545,
@@ -106,7 +105,8 @@
   "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157,
   "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798426092.423349,
   "https://cointelegraph-ru.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 1798429780.6717327,
-  "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high": 1798433880.885961
+  "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high": 1798433880.885961,
+  "https://forklog.com/salvador-planiruet-otmenit-vydachu-grazhdanstva-za-kriptovalyutu": 1798437377.4921744
  },
  "day_items": [
   {
@@ -156,12 +156,17 @@
    "title": "Никакого «Счастливого Рождества» для криптовалюты, поскольку праздничные хаки достигли рекордного уровня",
    "summary": "По меньшей мере 13 криптопроектов и платформ подверглись атаке в течение трех дней, в то время как банки по всей Азии приостановили или ограничили цифровые банковские услуги.",
    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Сальвадор планирует отменить выдачу гражданства за криптовалюту",
+   "summary": "Власти Сальвадора уведомили Еврокомиссию о намерении до конца 2026 года закрыть программу Freedom Visa, предусматривающую ускоренное получение гражданства за инвестиции в размере $1 млн в биткоине или USDT. Инициативу запустили в декабре 2023 года совместно с Tether. При ежегодной квоте в 1000 участников на начальном этапе власти выдали менее 10 паспортов.",
+   "link": "https://forklog.com/salvador-planiruet-otmenit-vydachu-grazhdanstva-za-kriptovalyutu"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "bingx добавила режим сверхузких спредов и центовые счета для торговли cfd",
   "с ранних адресов перевели ethereum на 133 млн",
   "биржи потеряли 28 000 btc после декабрьского обвала куда перемещали активы",
   "доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума",
@@ -561,6 +566,7 @@
   "coinbases christmas exploit bitcoins santa rally hodlers digest",
   "israeli officer indicted for iran strike polymarket bets also wagered on yemen strike 23 minutes before public warning",
   "биткоин опустился до 485 тыс поскольку рождественское ралли снова теряет импульс",
-  "no merry christmas for crypto as holiday hacks hit record high"
+  "no merry christmas for crypto as holiday hacks hit record high",
+  "сальвадор планирует отменить выдачу гражданства за криптовалюту"
  ]
 }
