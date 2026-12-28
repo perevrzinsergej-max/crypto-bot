@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/": 1798127012.792944,
   "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/": 1798129711.6083083,
   "https://cointelegraph-ru.com/magazine/rasstrel-1-yanvarya": 1798132521.1395748,
   "https://cointelegraph-ru.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798134964.9870877,
@@ -105,7 +104,8 @@
   "https://incrypted.com/bytkoyn-ostanovylsya-nyzhe-51-000-ethereum-operezhaet-rynok-treyder-otsenyl-stsenaryy-v-kontse-hoda/": 1798460252.4118838,
   "https://cointelegraph-ru.com/features/kto-vyigral-i-kto-proigral": 1798465113.8260474,
   "https://incrypted.com/polzovateli-velo-stolknulis-s-poterej-tokenov-v-rezultate-nesankcionirovannyh-tranzakcij/": 1798468321.92132,
-  "https://incrypted.com/persony-goda-po-versii-incrypted/": 1798471701.2631762
+  "https://incrypted.com/persony-goda-po-versii-incrypted/": 1798471701.2631762,
+  "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo": 1798474788.2109916
  },
  "day_items": [
   {
@@ -215,12 +215,17 @@
    "title": "От первого триллионера до создателей новой экономики: персоны 2026 года по версии Incrypted",
    "summary": "В 2026 году в мире появился первый триллионер, искусственный интеллект начал самостоятельно распоряжаться финансовыми активами, а традиционные рынки все активнее переходили на блокчейн. В то же время криптоиндустрия оставалась чувствительной к политическим заявлениям, решениям центробанков и геополитическим конфликтам.",
    "link": "https://incrypted.com/persony-goda-po-versii-incrypted/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В Velo Finance заявили о компрометации 733 кошельков с токенами VELO",
+   "summary": "Команда Velo Finance сообщила о несанкционированных переводах из пользовательских кошельков. По предварительным данным, инцидент затронул 733 адреса, с которых вывели около 220 млн токенов VELO (~$264 000). Расследование продолжается, поэтому цифры могут измениться.",
+   "link": "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "bitcoin treasury firm sold 275 million in btc and is now raising thousands to buy it back",
   "ииагента opencode научили красть данные криптоинвесторов кошелек bitkey столкнулся с утечками и другие события кибербезопасности",
   "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more",
   "what would happen to bitcoin if satoshis 1 million btc were stolen and dumped",
@@ -620,6 +625,7 @@
   "биткоин остановился ниже 51 000 ethereum опережает рынок  трейдер оценил сценарии в конце года",
   "эпоха легких денег закончилась итоги 2026 года для криптоetf и квантовый риск",
   "пользователи velo столкнулись с потерей токенов в результате несанкционированных транзакций",
-  "от первого триллионера до создателей новой экономики персоны 2026 года по версии incrypted"
+  "от первого триллионера до создателей новой экономики персоны 2026 года по версии incrypted",
+  "в velo finance заявили о компрометации 733 кошельков с токенами velo"
  ]
 }
