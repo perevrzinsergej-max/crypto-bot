@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln": 1798117794.5403,
   "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc": 1798121306.447623,
   "https://incrypted.com/kyrgyzstan-nameren-dobytsja-peresmotra-sanktsyj-protyv-kryptosektora/": 1798124279.8115492,
   "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/": 1798127012.792944,
@@ -105,7 +104,8 @@
   "https://incrypted.com/slozhnost-majninga-bitkoina-vpervye-v-istorii-zavershit-god-snizheniem/": 1798450863.0163262,
   "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/": 1798453937.9554007,
   "https://incrypted.com/yuzhnaya-koreya-vnedrit-ocenku-kvantovoj-bezopasnosti-pri-listinge-kriptoaktivov/": 1798457324.1011608,
-  "https://incrypted.com/bytkoyn-ostanovylsya-nyzhe-51-000-ethereum-operezhaet-rynok-treyder-otsenyl-stsenaryy-v-kontse-hoda/": 1798460252.4118838
+  "https://incrypted.com/bytkoyn-ostanovylsya-nyzhe-51-000-ethereum-operezhaet-rynok-treyder-otsenyl-stsenaryy-v-kontse-hoda/": 1798460252.4118838,
+  "https://cointelegraph-ru.com/features/kto-vyigral-i-kto-proigral": 1798465113.8260474
  },
  "day_items": [
   {
@@ -197,12 +197,17 @@
    "title": "Биткоин остановился ниже $51 000, Ethereum опережает рынок — трейдер оценил сценарии в конце года",
    "summary": "Биткоин восстановился до $50 669,7, но не смог закрепиться выше $51 000. Спотовые биткоин-ETF завершили неделю с притоком $7,6 млн. Ethereum опередил биткоин по темпам восстановления, однако четкои точки входа пока нет. Индекс доллара остается в узком диапазоне перед публикациеи протоколов ФРС. Дисклеймер: материал не является финансовой рекомендацией или призывом к действию.",
    "link": "https://incrypted.com/bytkoyn-ostanovylsya-nyzhe-51-000-ethereum-operezhaet-rynok-treyder-otsenyl-stsenaryy-v-kontse-hoda/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Эпоха «легких денег» закончилась: итоги 2026 года для крипто-ETF и квантовый риск",
+   "summary": "Для крипто-ETF 2026 год обернулся разрывом между предложением индустрии и настроением рынка. Из американских спотовых биткоин- и эфир-ETF вывели более $9,3 млрд, и для биткоин-фондов этот годовой отток стал первым с запуска в 2024-м. Однако интерес сместился: ETF на альткоины собрали около $2,5 млрд, а европейские крипто-ETP – примерно $1,5 млрд.",
+   "link": "https://cointelegraph-ru.com/features/kto-vyigral-i-kto-proigral"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "nyse and nasdaq reveal the cost of bringing wall street onchain",
   "ethereum whale wakes up after 10 years to move massive holdings details inside",
   "со дна уже постучали прогнозы для рынка криптовалют",
   "bitcoin treasury firm sold 275 million in btc and is now raising thousands to buy it back",
@@ -602,6 +607,7 @@
   "сложность майнинга биткоина впервые в истории завершит год снижением",
   "сенатор сша заподозрил главу openai и других миллиардеров в подготовке к концу света",
   "южная корея внедрит оценку квантовой безопасности при листинге криптоактивов",
-  "биткоин остановился ниже 51 000 ethereum опережает рынок  трейдер оценил сценарии в конце года"
+  "биткоин остановился ниже 51 000 ethereum опережает рынок  трейдер оценил сценарии в конце года",
+  "эпоха легких денег закончилась итоги 2026 года для криптоetf и квантовый риск"
  ]
 }
