@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/sem-altman-predlozhil-pyat-printsipov-raboty-budushhego-federalnogo-regulyatora-ii": 1798093831.4027317,
   "https://forklog.com/utexo-zapustil-obespechennyj-usdt-token-v-mejnnete-bitkoina": 1798098615.2178376,
   "https://incrypted.com/v-project-eleven-vyjavyly-kvantovuju-ujazvymost-u-80-yz-100-krupnejshyh-tokenov-erc-20/": 1798102082.9810545,
   "https://incrypted.com/immersivnye-audioobzory-gemini-notebook/": 1798105385.8663478,
@@ -106,7 +105,8 @@
   "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798426092.423349,
   "https://cointelegraph-ru.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 1798429780.6717327,
   "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high": 1798433880.885961,
-  "https://forklog.com/salvador-planiruet-otmenit-vydachu-grazhdanstva-za-kriptovalyutu": 1798437377.4921744
+  "https://forklog.com/salvador-planiruet-otmenit-vydachu-grazhdanstva-za-kriptovalyutu": 1798437377.4921744,
+  "https://cointelegraph-ru.com/learn/santa-ralli-stoit-li-pokupat-bitkoiny-na-novogodnih-kanikulah": 1798441667.4494538
  },
  "day_items": [
   {
@@ -162,12 +162,17 @@
    "title": "Сальвадор планирует отменить выдачу гражданства за криптовалюту",
    "summary": "Власти Сальвадора уведомили Еврокомиссию о намерении до конца 2026 года закрыть программу Freedom Visa, предусматривающую ускоренное получение гражданства за инвестиции в размере $1 млн в биткоине или USDT. Инициативу запустили в декабре 2023 года совместно с Tether. При ежегодной квоте в 1000 участников на начальном этапе власти выдали менее 10 паспортов.",
    "link": "https://forklog.com/salvador-planiruet-otmenit-vydachu-grazhdanstva-za-kriptovalyutu"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Санта-ралли: стоит ли покупать биткоины на новогодних каникулах",
+   "summary": "На финансовых рынках существует популярный сезонный эффект - «Санта-ралли» (Santa Claus Rally). Так называют рост котировок в последние пять торговых дней декабря и первые два рабочих дня января. Но сработает ли магия праздников в этот раз, когда после декабрьского обвала на рынке биржевые стаканы пустеют заметно быстрее бокалов с шампанским?",
+   "link": "https://cointelegraph-ru.com/learn/santa-ralli-stoit-li-pokupat-bitkoiny-na-novogodnih-kanikulah"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "с ранних адресов перевели ethereum на 133 млн",
   "биржи потеряли 28 000 btc после декабрьского обвала куда перемещали активы",
   "доходы блокчейнов от комиссий за транзакции упали до шестилетнего минимума",
   "us regulators push 2027 crypto rules even after senate stalls clarity act",
@@ -567,6 +572,7 @@
   "israeli officer indicted for iran strike polymarket bets also wagered on yemen strike 23 minutes before public warning",
   "биткоин опустился до 485 тыс поскольку рождественское ралли снова теряет импульс",
   "no merry christmas for crypto as holiday hacks hit record high",
-  "сальвадор планирует отменить выдачу гражданства за криптовалюту"
+  "сальвадор планирует отменить выдачу гражданства за криптовалюту",
+  "сантаралли стоит ли покупать биткоины на новогодних каникулах"
  ]
 }
