@@ -103,7 +103,8 @@
   "https://incrypted.com/persony-goda-po-versii-incrypted/": 1798471701.2631762,
   "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo": 1798474788.2109916,
   "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc": 1798478185.829249,
-  "https://cointelegraph-ru.com/markets/coinbase-2026-market-outlook": 1798481196.9294035
+  "https://cointelegraph-ru.com/markets/coinbase-2026-market-outlook": 1798481196.9294035,
+  "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/": 1798484336.9712248
  },
  "day_items": [
   {
@@ -231,6 +232,12 @@
    "title": "Coinbase оценила перспективы биткоина, Ethereum и Solana на 2027 год",
    "summary": "Coinbase представила ежегодный отчет 2027 Crypto Market Outlook, в котором аналитики компании оценили состояние крипторынка и выделили факторы, способные повлиять на его развитие в следующем году. Документ объединяет анализ макроэкономики, институционального спроса, рыночных индикаторов и технологических изменений в крупнейших блокчейн-экосистемах.",
    "link": "https://cointelegraph-ru.com/markets/coinbase-2026-market-outlook"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Стала известна дата вступления в силу уголовного наказания за майнинг",
+   "summary": "Российский президент Владимир Путин подписал закон об уголовной ответственности за майнинг криптовалют без разрешения государства. Максимальное наказание, согласно тексту документа, — штраф 2,5 млн рублей или пять лет колонии.",
+   "link": "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/"
   }
  ],
  "day": "2026-12-28",
@@ -635,6 +642,7 @@
   "от первого триллионера до создателей новой экономики персоны 2026 года по версии incrypted",
   "в velo finance заявили о компрометации 733 кошельков с токенами velo",
   "strive довела биткоинрезерв до 44 444 btc",
-  "coinbase оценила перспективы биткоина ethereum и solana на 2027 год"
+  "coinbase оценила перспективы биткоина ethereum и solana на 2027 год",
+  "стала известна дата вступления в силу уголовного наказания за майнинг"
  ]
 }
