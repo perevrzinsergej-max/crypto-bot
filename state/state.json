@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/telegram-v-rossii": 1798108580.7113767,
-  "https://forklog.com/news/ai/openai-raskryla-novye-sluchai-neobychnogo-povedeniya-ii-agentov-pomimo-svadby": 1798111701.6184618,
   "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov": 1798114280.1141083,
   "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln": 1798117794.5403,
   "https://forklog.com/news/issledovateli-predupredili-o-kvantovoj-ugroze-dlya-usdt-i-usdc": 1798121306.447623,
@@ -106,7 +104,8 @@
   "https://cointelegraph-ru.com/learn/santa-ralli-stoit-li-pokupat-bitkoiny-na-novogodnih-kanikulah": 1798441667.4494538,
   "https://forklog.com/mt-gox-perevela-bitkoiny-na-1-66-mlrd-posle-polugoda-bezdejstviya": 1798446756.2996104,
   "https://incrypted.com/slozhnost-majninga-bitkoina-vpervye-v-istorii-zavershit-god-snizheniem/": 1798450863.0163262,
-  "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/": 1798453937.9554007
+  "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/": 1798453937.9554007,
+  "https://incrypted.com/yuzhnaya-koreya-vnedrit-ocenku-kvantovoj-bezopasnosti-pri-listinge-kriptoaktivov/": 1798457324.1011608
  },
  "day_items": [
   {
@@ -186,12 +185,17 @@
    "title": "Сенатор США заподозрил главу OpenAI и других миллиардеров в подготовке к концу света",
    "summary": "Берни Сандерс обратил внимание на подготовку технологических миллиардеров к потенциальным катастрофам. Глава OpenAI Сэм Альтман потратил десятки миллионов долларов на приобретение и обустройство поместья в Калифорнии. В OpenAI назвали спекуляциями предположения о подготовке бизнесмена к катастрофе, связанной с развитием ИИ.",
    "link": "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Южная Корея внедрит оценку квантовой безопасности при листинге криптоактивов",
+   "summary": "Власти Южной Кореи представили план перехода финансового сектора на постквантовую криптографию. Криптобиржи будут учитывать устойчивость цифровых активов к квантовым атакам при листинге. Переход инфраструктуры криптовалютных компаний на новые стандарты безопасности начнется в 2027 году.",
+   "link": "https://incrypted.com/yuzhnaya-koreya-vnedrit-ocenku-kvantovoj-bezopasnosti-pri-listinge-kriptoaktivov/"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "банк россии не готов начислять проценты на цифровые рубли",
   "доход майнеров упал до четырехлетнего минимума",
   "nyse and nasdaq reveal the cost of bringing wall street onchain",
   "ethereum whale wakes up after 10 years to move massive holdings details inside",
@@ -591,6 +595,7 @@
   "сантаралли стоит ли покупать биткоины на новогодних каникулах",
   "mt gox перевела биткоины на 166 млрд после полугода бездействия",
   "сложность майнинга биткоина впервые в истории завершит год снижением",
-  "сенатор сша заподозрил главу openai и других миллиардеров в подготовке к концу света"
+  "сенатор сша заподозрил главу openai и других миллиардеров в подготовке к концу света",
+  "южная корея внедрит оценку квантовой безопасности при листинге криптоактивов"
  ]
 }
