@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/immersivnye-audioobzory-gemini-notebook/": 1798105385.8663478,
   "https://cointelegraph-ru.com/news/telegram-v-rossii": 1798108580.7113767,
   "https://forklog.com/news/ai/openai-raskryla-novye-sluchai-neobychnogo-povedeniya-ii-agentov-pomimo-svadby": 1798111701.6184618,
   "https://forklog.com/vlasti-ssha-opredelili-trebovaniya-k-regulirovaniyu-stejblkoinov-na-urovne-shtatov": 1798114280.1141083,
@@ -106,7 +105,8 @@
   "https://forklog.com/salvador-planiruet-otmenit-vydachu-grazhdanstva-za-kriptovalyutu": 1798437377.4921744,
   "https://cointelegraph-ru.com/learn/santa-ralli-stoit-li-pokupat-bitkoiny-na-novogodnih-kanikulah": 1798441667.4494538,
   "https://forklog.com/mt-gox-perevela-bitkoiny-na-1-66-mlrd-posle-polugoda-bezdejstviya": 1798446756.2996104,
-  "https://incrypted.com/slozhnost-majninga-bitkoina-vpervye-v-istorii-zavershit-god-snizheniem/": 1798450863.0163262
+  "https://incrypted.com/slozhnost-majninga-bitkoina-vpervye-v-istorii-zavershit-god-snizheniem/": 1798450863.0163262,
+  "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/": 1798453937.9554007
  },
  "day_items": [
   {
@@ -180,12 +180,17 @@
    "title": "Сложность майнинга биткоина впервые в истории завершит год снижением",
    "summary": "Сложность майнинга биткоина снизилась на 5,94%, до 126,67 T. С начала 2026 года показатель сократился на 14,6%. В течение года сложность снижалась 14 раз — больше, чем когда-либо в истории сети. 27 декабря 2026 года сложность майнинга биткоина снизилась на 5,94%, до 126,67 T. Предыдущий перерасчет состоялся 12 декабря, когда показатель опустился до 134,68 T.",
    "link": "https://incrypted.com/slozhnost-majninga-bitkoina-vpervye-v-istorii-zavershit-god-snizheniem/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Сенатор США заподозрил главу OpenAI и других миллиардеров в подготовке к концу света",
+   "summary": "Берни Сандерс обратил внимание на подготовку технологических миллиардеров к потенциальным катастрофам. Глава OpenAI Сэм Альтман потратил десятки миллионов долларов на приобретение и обустройство поместья в Калифорнии. В OpenAI назвали спекуляциями предположения о подготовке бизнесмена к катастрофе, связанной с развитием ИИ.",
+   "link": "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "us regulators push 2027 crypto rules even after senate stalls clarity act",
   "банк россии не готов начислять проценты на цифровые рубли",
   "доход майнеров упал до четырехлетнего минимума",
   "nyse and nasdaq reveal the cost of bringing wall street onchain",
@@ -585,6 +590,7 @@
   "сальвадор планирует отменить выдачу гражданства за криптовалюту",
   "сантаралли стоит ли покупать биткоины на новогодних каникулах",
   "mt gox перевела биткоины на 166 млрд после полугода бездействия",
-  "сложность майнинга биткоина впервые в истории завершит год снижением"
+  "сложность майнинга биткоина впервые в истории завершит год снижением",
+  "сенатор сша заподозрил главу openai и других миллиардеров в подготовке к концу света"
  ]
 }
