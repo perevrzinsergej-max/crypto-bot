@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798149996.1097064,
   "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/": 1798152701.0755515,
   "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/": 1798155014.2163448,
   "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/": 1798157171.653369,
@@ -104,7 +103,8 @@
   "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798487177.7821543,
   "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/": 1798489784.8049018,
   "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/": 1798492317.4987469,
-  "https://bits.media/bitmine-prodolzhila-pokupat-efir/": 1798494627.8334343
+  "https://bits.media/bitmine-prodolzhila-pokupat-efir/": 1798494627.8334343,
+  "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798497029.5722852
  },
  "day_items": [
   {
@@ -118,12 +118,17 @@
    "title": "Bitmine продолжила покупать эфир",
    "summary": "Компания Bitmine Immersion Technologies, самый крупный держатель эфира из торгующихся на фондовой бирже, продолжила покупать вторую по капитализации криптовалюту. Однако за последнюю неделю Bitmine приобрела всего 1106 ETH ($1,7 млн) — почти в шесть раз меньше, чем неделей ранее (6548 ETH).",
    "link": "https://bits.media/bitmine-prodolzhila-pokupat-efir/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Aave одобрил до $63 млн на погашение долга Kelp из-за эксплойта в Ethereum",
+   "summary": "Эта сумма может сократить объем активов казначейства Aave, не номинированных в собственном токене, что вызывает вопросы о финансировании будущего роста и обратного выкупа токенов.",
+   "link": "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "доходность биткоинмайнинга упала до рекордного минимума",
   "echotrade completed 200 token launches in 2026 numbers and growth report",
   "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds",
   "the secs own restrictions could make blockchain stock trading more expensive",
@@ -523,6 +528,7 @@
   "золото переживает худший год с 2013 года а биткоин готовится к двум годовым потерям подряд",
   "на github распространяют поддельные инструменты для ииагентов bitget wallet",
   "coinbase closes third solana transfer alert since christmas day",
-  "bitmine продолжила покупать эфир"
+  "bitmine продолжила покупать эфир",
+  "aave одобрил до 63 млн на погашение долга kelp изза эксплойта в ethereum"
  ]
 }
