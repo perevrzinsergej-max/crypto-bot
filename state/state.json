@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798080172.3257284,
   "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798083119.2870996,
   "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/": 1798086849.1892552,
   "https://cointelegraph-ru.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals": 1798090288.956251,
@@ -106,7 +105,8 @@
   "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798407708.792414,
   "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/": 1798409704.8185997,
   "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413848.0691767,
-  "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157
+  "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157,
+  "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798426092.423349
  },
  "day_items": [
   {
@@ -138,12 +138,17 @@
    "title": "Рождественский подвиг Coinbase, биткойн-митинг Санта-Клауса: дайджест Ходлера",
    "summary": "Крипто-хакеры не отказались от Рождества, и Coinbase оказалась в числе фирм, пострадавших в праздники. Тем временем Биткойн ненадолго вернул себе 50 000 долларов, а разработчики Ethereum выдвинули планы по борьбе с квантовыми угрозами.",
    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest"
+  },
+  {
+   "source": "The Block",
+   "title": "Израильскому офицеру предъявлено обвинение в ударе по Ирану Polymarket также сделал ставку на удар в Йемене за 23 минуты до публичного предупреждения",
+   "summary": "Ставки на Йемен, очевидно, остались незамеченными израильскими СМИ, освещающими обвинительное заключение солдата, выдвинутое израильской прокуратурой.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "объем ликвидаций биткоинлонгов за квартал достиг почти 10 млрд",
   "инвестиции sbi в xrpказначейство evernorth обесценились на 111 млн",
   "журналисты узнали о хакерских атаках на киберкомандование сша фбр и агентство оон",
   "bingx добавила режим сверхузких спредов и центовые счета для торговли cfd",
@@ -543,6 +548,7 @@
   "bitcoin mining difficulty drops 59 making 2026 its first down year ever",
   "disconnected your wallet from pala your nfts could still be at risk",
   "how did stablecoin transfers hit 885 trillion in 11 months as supply shrank",
-  "coinbases christmas exploit bitcoins santa rally hodlers digest"
+  "coinbases christmas exploit bitcoins santa rally hodlers digest",
+  "israeli officer indicted for iran strike polymarket bets also wagered on yemen strike 23 minutes before public warning"
  ]
 }
