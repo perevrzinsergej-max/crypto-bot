@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same": 1798073715.8445385,
-  "https://cointelegraph-ru.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798077229.3553007,
   "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": 1798080172.3257284,
   "https://cointelegraph-ru.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": 1798083119.2870996,
   "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/": 1798086849.1892552,
@@ -107,7 +105,8 @@
   "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/": 1798405495.7808795,
   "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798407708.792414,
   "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/": 1798409704.8185997,
-  "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413848.0691767
+  "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413848.0691767,
+  "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157
  },
  "day_items": [
   {
@@ -133,6 +132,12 @@
    "title": "Как переводы стейблкоинов достигли $88,5 трлн за 11 месяцев на фоне сокращения предложения?",
    "summary": "Coinbase обнаружила, что каждый доллар в среднем перемещался чаще. Один своп показывает, почему увеличение трудно перевести в выплаты. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Рождественский подвиг Coinbase, биткойн-митинг Санта-Клауса: дайджест Ходлера",
+   "summary": "Крипто-хакеры не отказались от Рождества, и Coinbase оказалась в числе фирм, пострадавших в праздники. Тем временем Биткойн ненадолго вернул себе 50 000 долларов, а разработчики Ethereum выдвинули планы по борьбе с квантовыми угрозами.",
+   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest"
   }
  ],
  "day": "2026-12-28",
@@ -537,6 +542,7 @@
   "chatgpt arrived after young workers had already lost ground in aiexposed jobs",
   "bitcoin mining difficulty drops 59 making 2026 its first down year ever",
   "disconnected your wallet from pala your nfts could still be at risk",
-  "how did stablecoin transfers hit 885 trillion in 11 months as supply shrank"
+  "how did stablecoin transfers hit 885 trillion in 11 months as supply shrank",
+  "coinbases christmas exploit bitcoins santa rally hodlers digest"
  ]
 }
