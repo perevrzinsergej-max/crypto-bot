@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/": 1798129711.6083083,
-  "https://cointelegraph-ru.com/magazine/rasstrel-1-yanvarya": 1798132521.1395748,
   "https://cointelegraph-ru.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": 1798134964.9870877,
   "https://cointelegraph-ru.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": 1798137261.156735,
   "https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/": 1798140447.9983623,
@@ -105,7 +103,8 @@
   "https://cointelegraph-ru.com/features/kto-vyigral-i-kto-proigral": 1798465113.8260474,
   "https://incrypted.com/polzovateli-velo-stolknulis-s-poterej-tokenov-v-rezultate-nesankcionirovannyh-tranzakcij/": 1798468321.92132,
   "https://incrypted.com/persony-goda-po-versii-incrypted/": 1798471701.2631762,
-  "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo": 1798474788.2109916
+  "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo": 1798474788.2109916,
+  "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc": 1798478185.829249
  },
  "day_items": [
   {
@@ -221,12 +220,17 @@
    "title": "В Velo Finance заявили о компрометации 733 кошельков с токенами VELO",
    "summary": "Команда Velo Finance сообщила о несанкционированных переводах из пользовательских кошельков. По предварительным данным, инцидент затронул 733 адреса, с которых вывели около 220 млн токенов VELO (~$264 000). Расследование продолжается, поэтому цифры могут измениться.",
    "link": "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Strive довела биткоин-резерв до 44 444 BTC",
+   "summary": "С 19 по 24 декабря Strive купила 94 BTC в среднем по $48 344 за монету с учетом комиссий и расходов. На 24 декабря компания владела 44 444 BTC.",
+   "link": "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "ииагента opencode научили красть данные криптоинвесторов кошелек bitkey столкнулся с утечками и другие события кибербезопасности",
   "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more",
   "what would happen to bitcoin if satoshis 1 million btc were stolen and dumped",
   "16 лет без сатоши поиски создателя биткоина борьба за его монеты и обвал рынка",
@@ -626,6 +630,7 @@
   "эпоха легких денег закончилась итоги 2026 года для криптоetf и квантовый риск",
   "пользователи velo столкнулись с потерей токенов в результате несанкционированных транзакций",
   "от первого триллионера до создателей новой экономики персоны 2026 года по версии incrypted",
-  "в velo finance заявили о компрометации 733 кошельков с токенами velo"
+  "в velo finance заявили о компрометации 733 кошельков с токенами velo",
+  "strive довела биткоинрезерв до 44 444 btc"
  ]
 }
