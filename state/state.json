@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": 1798142872.3078048,
   "https://bits.media/kriptoinvestory-zhdut-ralli-santa-klausa-na-140-aktivnee-nesmotrya-na-plokhoy-dlya-bitkoina-god/": 1798145431.4574347,
   "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/": 1798147654.4956036,
   "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798149996.1097064,
@@ -104,7 +103,8 @@
   "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc": 1798478185.829249,
   "https://cointelegraph-ru.com/markets/coinbase-2026-market-outlook": 1798481196.9294035,
   "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/": 1798484336.9712248,
-  "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798487177.7821543
+  "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798487177.7821543,
+  "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/": 1798489784.8049018
  },
  "day_items": [
   {
@@ -244,12 +244,17 @@
    "title": "Золото переживает худший год с 2013 года, а биткоин готовится к двум годовым потерям подряд",
    "summary": "Покупки центральных банков и приток средств в ETF смягчили снижение золота, тогда как американские спотовые ETF на биткоин столкнулись с первым годом чистого оттока средств.",
    "link": "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
+  },
+  {
+   "source": "Bits.media",
+   "title": "На GitHub распространяют поддельные инструменты для ИИ-агентов Bitget Wallet",
+   "summary": "Неизвестные выложили на Github код пяти пакетов на языке Python, выдающих себя за инструменты с открытым исходным кодом для ИИ-агента Bitget Wallet. Программы предназначены для кражи приватных ключей и перенаправления переводов на кошельки злоумышленников.",
+   "link": "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "follow the money сделка metaplanet на 129 млн раунд justoken и активность в секторе ma",
   "ledger нашла уязвимость еще в семи приложениях",
   "lbank раздает ваучеры на оплату криптовалютой пользователи могут получить до 4235 usdt",
   "доходность биткоинмайнинга упала до рекордного минимума",
@@ -649,6 +654,7 @@
   "strive довела биткоинрезерв до 44 444 btc",
   "coinbase оценила перспективы биткоина ethereum и solana на 2027 год",
   "стала известна дата вступления в силу уголовного наказания за майнинг",
-  "золото переживает худший год с 2013 года а биткоин готовится к двум годовым потерям подряд"
+  "золото переживает худший год с 2013 года а биткоин готовится к двум годовым потерям подряд",
+  "на github распространяют поддельные инструменты для ииагентов bitget wallet"
  ]
 }
