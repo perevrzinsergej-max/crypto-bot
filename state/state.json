@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/zombi-etf-mogut-zanyat-dve-treti-rynka-kriptofondov/": 1798140447.9983623,
   "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": 1798142872.3078048,
   "https://bits.media/kriptoinvestory-zhdut-ralli-santa-klausa-na-140-aktivnee-nesmotrya-na-plokhoy-dlya-bitkoina-god/": 1798145431.4574347,
   "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/": 1798147654.4956036,
@@ -104,7 +103,8 @@
   "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo": 1798474788.2109916,
   "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc": 1798478185.829249,
   "https://cointelegraph-ru.com/markets/coinbase-2026-market-outlook": 1798481196.9294035,
-  "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/": 1798484336.9712248
+  "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/": 1798484336.9712248,
+  "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798487177.7821543
  },
  "day_items": [
   {
@@ -238,12 +238,17 @@
    "title": "Стала известна дата вступления в силу уголовного наказания за майнинг",
    "summary": "Российский президент Владимир Путин подписал закон об уголовной ответственности за майнинг криптовалют без разрешения государства. Максимальное наказание, согласно тексту документа, — штраф 2,5 млн рублей или пять лет колонии.",
    "link": "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Золото переживает худший год с 2013 года, а биткоин готовится к двум годовым потерям подряд",
+   "summary": "Покупки центральных банков и приток средств в ETF смягчили снижение золота, тогда как американские спотовые ETF на биткоин столкнулись с первым годом чистого оттока средств.",
+   "link": "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "16 лет без сатоши поиски создателя биткоина борьба за его монеты и обвал рынка",
   "follow the money сделка metaplanet на 129 млн раунд justoken и активность в секторе ma",
   "ledger нашла уязвимость еще в семи приложениях",
   "lbank раздает ваучеры на оплату криптовалютой пользователи могут получить до 4235 usdt",
@@ -643,6 +648,7 @@
   "в velo finance заявили о компрометации 733 кошельков с токенами velo",
   "strive довела биткоинрезерв до 44 444 btc",
   "coinbase оценила перспективы биткоина ethereum и solana на 2027 год",
-  "стала известна дата вступления в силу уголовного наказания за майнинг"
+  "стала известна дата вступления в силу уголовного наказания за майнинг",
+  "золото переживает худший год с 2013 года а биткоин готовится к двум годовым потерям подряд"
  ]
 }
