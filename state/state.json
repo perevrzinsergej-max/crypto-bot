@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/kyrgyzstan-nameren-dobytsja-peresmotra-sanktsyj-protyv-kryptosektora/": 1798124279.8115492,
   "https://incrypted.com/grayscale-vydelyla-pyat-sposobov-zarabotka-na-kryptovalyutakh-kakye-proekty-popaly-v-spysok/": 1798127012.792944,
   "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/": 1798129711.6083083,
   "https://cointelegraph-ru.com/magazine/rasstrel-1-yanvarya": 1798132521.1395748,
@@ -105,7 +104,8 @@
   "https://incrypted.com/yuzhnaya-koreya-vnedrit-ocenku-kvantovoj-bezopasnosti-pri-listinge-kriptoaktivov/": 1798457324.1011608,
   "https://incrypted.com/bytkoyn-ostanovylsya-nyzhe-51-000-ethereum-operezhaet-rynok-treyder-otsenyl-stsenaryy-v-kontse-hoda/": 1798460252.4118838,
   "https://cointelegraph-ru.com/features/kto-vyigral-i-kto-proigral": 1798465113.8260474,
-  "https://incrypted.com/polzovateli-velo-stolknulis-s-poterej-tokenov-v-rezultate-nesankcionirovannyh-tranzakcij/": 1798468321.92132
+  "https://incrypted.com/polzovateli-velo-stolknulis-s-poterej-tokenov-v-rezultate-nesankcionirovannyh-tranzakcij/": 1798468321.92132,
+  "https://incrypted.com/persony-goda-po-versii-incrypted/": 1798471701.2631762
  },
  "day_items": [
   {
@@ -209,12 +209,17 @@
    "title": "Пользователи Velo столкнулись с потерей токенов в результате несанкционированных транзакций",
    "summary": "Инцидент затронул 733 криптовалютных кошелька. Злоумышленники воспользовались ранее выданными разрешениями на управление токенами. Команда Velo призвала пользователей отозвать разрешения для смарт-контракта Velo Finance. 28 декабря 2026 года команда платежного протокола Velo сообщила о несанкционированном выводе около 220 млн токенов VELO с 733 криптовалютных кошельков.",
    "link": "https://incrypted.com/polzovateli-velo-stolknulis-s-poterej-tokenov-v-rezultate-nesankcionirovannyh-tranzakcij/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "От первого триллионера до создателей новой экономики: персоны 2026 года по версии Incrypted",
+   "summary": "В 2026 году в мире появился первый триллионер, искусственный интеллект начал самостоятельно распоряжаться финансовыми активами, а традиционные рынки все активнее переходили на блокчейн. В то же время криптоиндустрия оставалась чувствительной к политическим заявлениям, решениям центробанков и геополитическим конфликтам.",
+   "link": "https://incrypted.com/persony-goda-po-versii-incrypted/"
   }
  ],
  "day": "2026-12-28",
  "last_digest": "2026-12-27",
  "posted_titles": [
-  "со дна уже постучали прогнозы для рынка криптовалют",
   "bitcoin treasury firm sold 275 million in btc and is now raising thousands to buy it back",
   "ииагента opencode научили красть данные криптоинвесторов кошелек bitkey столкнулся с утечками и другие события кибербезопасности",
   "ledger confirms bitcoin app flaw bitgo ceo on a satoshi coin dump and more",
@@ -614,6 +619,7 @@
   "южная корея внедрит оценку квантовой безопасности при листинге криптоактивов",
   "биткоин остановился ниже 51 000 ethereum опережает рынок  трейдер оценил сценарии в конце года",
   "эпоха легких денег закончилась итоги 2026 года для криптоetf и квантовый риск",
-  "пользователи velo столкнулись с потерей токенов в результате несанкционированных транзакций"
+  "пользователи velo столкнулись с потерей токенов в результате несанкционированных транзакций",
+  "от первого триллионера до создателей новой экономики персоны 2026 года по версии incrypted"
  ]
 }
