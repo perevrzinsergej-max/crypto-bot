@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798164875.8665354,
-  "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf": 1798167843.6286843,
   "https://forklog.com/tencent-otkryla-vesa-ii-modeli-hy4-1-flash": 1798171156.2395961,
   "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe": 1798180728.704794,
   "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335,
@@ -104,7 +102,8 @@
   "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798497029.5722852,
   "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/": 1798500260.797183,
   "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/": 1798502555.5324981,
-  "https://cointelegraph-ru.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509503.4053602
+  "https://cointelegraph-ru.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509503.4053602,
+  "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/": 1798516683.265019
  },
  "day_items": [
   {
@@ -142,12 +141,17 @@
    "title": "Предложение Aave призвано ускорить сворачивание кредитов на $477 млн в ETH с кредитным плечом",
    "summary": "Почти две трети кредитов обеспечены rsETH от Kelp DAO — токеном, оказавшимся в центре апрельского эксплойта на $292 млн.",
    "link": "https://cointelegraph-ru.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Владельцы биткойнов могут активировать два поля налоговой отчетности ЕС, не продавая ни единого сатоши.",
+   "summary": "Правила Ирландии показывают, как одно снятие средств может увеличить годовую сумму на две суммы, в то время как биржа сохраняет адрес кошелька в файле. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "bitcoin etfs snap sixweek outflow streak with 571 million weekly inflow despite friday losses",
   "hyperliquids entry into crypto etfs reveals who decides which tokens investors own",
   "bitcoin cryptographer says moving to new signature cryptography has to be bitcoins top priority",
   "ethereums quantum proposal could leave smaller validators without a vote on transaction finality",
@@ -547,6 +551,7 @@
   "aave одобрил до 63 млн на погашение долга kelp изза эксплойта в ethereum",
   "turbos finance calls it quits is suis defi ecosystem running out of steam",
   "one day of zcash etf net inflows beat a whole christmas week for bitcoin etfs",
-  "предложение aave призвано ускорить сворачивание кредитов на 477 млн в eth с кредитным плечом"
+  "предложение aave призвано ускорить сворачивание кредитов на 477 млн в eth с кредитным плечом",
+  "bitcoin holders can trigger two eu tax reporting fields without selling a single satoshi"
  ]
 }
