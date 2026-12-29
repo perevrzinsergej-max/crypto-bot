@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335,
   "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324,
   "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948,
   "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123,
@@ -103,7 +102,8 @@
   "https://cointelegraph-ru.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509503.4053602,
   "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/": 1798516683.265019,
   "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798523183.262261,
-  "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln": 1798527899.7121994
+  "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln": 1798527899.7121994,
+  "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563
  },
  "day_items": [
   {
@@ -159,12 +159,17 @@
    "title": "Аналитики оценили ущерб от атаки на Coinbase в $87,6 млн",
    "summary": "Предварительный объем похищенных у криптовалютной биржи Coinbase средств оценивается в $87,56 млн. К такому выводу пришли специалисты аналитической компании BitOK.",
    "link": "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Glassnode: отскок биткоина до $50 000 произошел без восстановления ончейн-активности",
+   "summary": "За неделю биткоин подорожал примерно на 6% и на Рождество ненадолго превысил $50 000. Восстановление поддержали спотовые покупатели и участники рынка бессрочных фьючерсов, которые перешли к чистым покупкам. Активность в сети упала до минимумов за несколько лет, а капитал продолжает выходить из нее.",
+   "link": "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "ethereums quantum proposal could leave smaller validators without a vote on transaction finality",
   "в дагестане уничтожили майнинговую ферму на 14 устройств",
   "биткоинразработчики провели первую квантовоустойчивую транзакцию",
   "bitcoin selling pressure eases short term holder inflows drop 77",
@@ -564,6 +569,7 @@
   "предложение aave призвано ускорить сворачивание кредитов на 477 млн в eth с кредитным плечом",
   "bitcoin holders can trigger two eu tax reporting fields without selling a single satoshi",
   "хакер coinbase исследовал криптобиржи в течение 19 месяцев до атаки",
-  "аналитики оценили ущерб от атаки на coinbase в 876 млн"
+  "аналитики оценили ущерб от атаки на coinbase в 876 млн",
+  "glassnode отскок биткоина до 50 000 произошел без восстановления ончейнактивности"
  ]
 }
