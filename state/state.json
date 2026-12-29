@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472,
   "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331,
   "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/": 1798211666.1773212,
   "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252,
@@ -102,7 +101,8 @@
   "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii": 1798539498.1917212,
   "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/": 1798542959.1944902,
   "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/": 1798546112.4586601,
-  "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659
+  "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659,
+  "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami": 1798553281.7216427
  },
  "day_items": [
   {
@@ -194,12 +194,17 @@
    "title": "Artemis закрыла криптовалютное направление после сделки с Token Terminal",
    "summary": "28 декабря аналитическая компания Artemis прекратила работу сервисов Classic Terminal, Artemis Sheets Plugin, API и Snowflake. Криптовалютное подразделение просуществовало более четырех лет. В начале декабря Token Terminal объявила о его приобретении и переводе клиентов на свою платформу.",
    "link": "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В Калифорнии запретят игрушки с ИИ-компаньонами",
+   "summary": "С 1 января в Калифорнии запретят производить и продавать игрушки с ИИ-компаньонами, которые имитируют живое общение и выстраивают отношения с пользователем. Ограничение касается товаров для детей младше 16 лет и продлится четыре года. Губернатор Гэвин Ньюсом подписал закон SB 867 10 сентября.",
+   "link": "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "разработчики conflux готовят экстренный хардфорк после сбоя в блокчейне",
   "майнер забрал 232 btc на 11 млн изза ошибки при переводе",
   "австралийское криптоприложение заморозило вывод средств под угрозой деньги 10 тысяч клиентов",
   "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс",
@@ -599,6 +604,7 @@
   "децентрализованная биржа turbos finance в сети sui объявила о закрытии",
   "месячный доход криптоприложений удерживался на уровне 108 млрд несмотря на медвежий рынок  рейтинг 2026 года",
   "аналитики выявили признаки инсайдерской торговли на polymarket перед ударом сша по кубе",
-  "artemis закрыла криптовалютное направление после сделки с token terminal"
+  "artemis закрыла криптовалютное направление после сделки с token terminal",
+  "в калифорнии запретят игрушки с иикомпаньонами"
  ]
 }
