@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/": 1798231613.4156227,
   "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/": 1798234097.619787,
   "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/": 1798236324.033932,
   "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach": 1798238783.29925,
@@ -101,158 +100,20 @@
   "https://cointelegraph-ru.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": 1798567848.2274532,
   "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004": 1798570917.7886345,
   "https://cointelegraph-ru.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798574233.5848513,
-  "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/": 1798576687.947332
+  "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/": 1798576687.947332,
+  "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/": 1798579339.4254477
  },
  "day_items": [
   {
-   "source": "CryptoSlate",
-   "title": "Coinbase закрывает третье уведомление о переводе Solana со дня Рождества",
-   "summary": "Последнее предупреждение оставалось активным 15 часов 4 минуты. На странице статуса Соланы не было указано ни одного сетевого инцидента за три дня. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/"
-  },
-  {
    "source": "Bits.media",
-   "title": "Bitmine продолжила покупать эфир",
-   "summary": "Компания Bitmine Immersion Technologies, самый крупный держатель эфира из торгующихся на фондовой бирже, продолжила покупать вторую по капитализации криптовалюту. Однако за последнюю неделю Bitmine приобрела всего 1106 ETH ($1,7 млн) — почти в шесть раз меньше, чем неделей ранее (6548 ETH).",
-   "link": "https://bits.media/bitmine-prodolzhila-pokupat-efir/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Aave одобрил до $63 млн на погашение долга Kelp из-за эксплойта в Ethereum",
-   "summary": "Эта сумма может сократить объем активов казначейства Aave, не номинированных в собственном токене, что вызывает вопросы о финансировании будущего роста и обратного выкупа токенов.",
-   "link": "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Turbos Finance объявляет о прекращении деятельности: экосистема DeFi Sui выдыхается?",
-   "summary": "Спад DeFi наносит еще один удар, поскольку компания Turbos Finance из Суи объявляет о закрытии.",
-   "link": "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "За один день чистый приток средств в ETF Zcash превысил показатель за всю рождественскую неделю для ETF биткоина",
-   "summary": "На среду пришлись все чистые притоки ZCSH, но благодаря росту в канун Рождества обе категории оказались в плюсе. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Предложение Aave призвано ускорить сворачивание кредитов на $477 млн в ETH с кредитным плечом",
-   "summary": "Почти две трети кредитов обеспечены rsETH от Kelp DAO — токеном, оказавшимся в центре апрельского эксплойта на $292 млн.",
-   "link": "https://cointelegraph-ru.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Владельцы биткойнов могут активировать два поля налоговой отчетности ЕС, не продавая ни единого сатоши.",
-   "summary": "Правила Ирландии показывают, как одно снятие средств может увеличить годовую сумму на две суммы, в то время как биржа сохраняет адрес кошелька в файле. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Хакер Coinbase исследовал криптобиржи в течение 19 месяцев до атаки",
-   "summary": "По оценке аналитической блокчейн-компании BitOK, злоумышленник похитил у Coinbase $87,6 млн, используя всего $409 тыс. в стейблкоинах.",
-   "link": "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Аналитики оценили ущерб от атаки на Coinbase в $87,6 млн",
-   "summary": "Предварительный объем похищенных у криптовалютной биржи Coinbase средств оценивается в $87,56 млн. К такому выводу пришли специалисты аналитической компании BitOK.",
-   "link": "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Glassnode: отскок биткоина до $50 000 произошел без восстановления ончейн-активности",
-   "summary": "За неделю биткоин подорожал примерно на 6% и на Рождество ненадолго превысил $50 000. Восстановление поддержали спотовые покупатели и участники рынка бессрочных фьючерсов, которые перешли к чистым покупкам. Активность в сети упала до минимумов за несколько лет, а капитал продолжает выходить из нее.",
-   "link": "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "SCEX стала первой лицензированной биржей криптоактивов во Вьетнаме",
-   "summary": "Министерство финансов Вьетнама выдало SCEX лицензию на организацию торговли криптоактивами. Уставный капитал компании составляет 10 трлн донгов. Еще четыре компании претендуют на участие в пилотном запуске рынка. SCEX отдельно объявит дату начала работы и перечень активов, доступных для торговли.",
-   "link": "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Децентрализованная биржа Turbos Finance в сети Sui объявила о закрытии",
-   "summary": "Команда Turbos Finance прекратила разработку, техническое обслуживание и поддержку пользователей. Платформа отключила депозиты, обмены и запуск новых токенов. Интерфейс для вывода активов останется доступен до 26 февраля 2027 года. Причины закрытия DEX не раскрыла.",
-   "link": "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Месячный доход криптоприложений удерживался на уровне $1,08 млрд, несмотря на медвежий рынок — рейтинг 2026 года",
-   "summary": "Рынки прогнозов Polymarket и Kalshi стали одними из главных финансовых продуктов года. Robinhood запустил собственный блокчейн и расширил направление токенизированных акций. Hyperliquid привлек традиционные финансовые рынки благодаря торговле акциями, индексами и сырьем. Uniswap и Fomo также вошли в пятерку самых влиятельных приложений.",
-   "link": "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Аналитики выявили признаки инсайдерской торговли на Polymarket перед ударом США по Кубе",
-   "summary": "61 новый аккаунт на Polymarket сделал ставки на удар США по Кубе. Совокупный потенциальный объем выплат по этим позициям составил около $143 000. Аналитики BETINT допустили использование закрытой информации. Аналитики BETINT выявили признаки потенциальной инсайдерской торговли на платформе прогнозов Polymarket в преддверии военной операции США против Кубы.",
-   "link": "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Artemis закрыла криптовалютное направление после сделки с Token Terminal",
-   "summary": "28 декабря аналитическая компания Artemis прекратила работу сервисов Classic Terminal, Artemis Sheets Plugin, API и Snowflake. Криптовалютное подразделение просуществовало более четырех лет. В начале декабря Token Terminal объявила о его приобретении и переводе клиентов на свою платформу.",
-   "link": "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В Калифорнии запретят игрушки с ИИ-компаньонами",
-   "summary": "С 1 января в Калифорнии запретят производить и продавать игрушки с ИИ-компаньонами, которые имитируют живое общение и выстраивают отношения с пользователем. Ограничение касается товаров для детей младше 16 лет и продлится четыре года. Губернатор Гэвин Ньюсом подписал закон SB 867 10 сентября.",
-   "link": "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Россиянка продала дом ради криптоинвестиций и потеряла 50 млн рублей",
-   "summary": "Жительница села Михайловка Волгоградской области решила заработать с помощью криптовалют и зарегистрировалась на инвестиционной платформе. Россиянка вложила в общей сложности около 50 млн рублей, но теперь не может забрать свои деньги назад.",
-   "link": "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Израиль запустил полигон для квантовых технологий в финансах и выделил $75 млн на вычислительный центр",
-   "summary": "Банк Израиля и Израильское управление инноваций запустили совместную программу тестирования квантовых технологий в финансовом секторе. Регуляторный полигон позволит местным компаниям проверять разработки в условиях, приближенных к работе банковской системы, и заранее оценивать требования к их внедрению.",
-   "link": "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Каждый восьмой британец готов доверить инвестиции ИИ-агенту — опрос",
-   "summary": "12% опрошенных британцев готовы разрешить ИИ-агентам самостоятельно совершать инвестиционные сделки. Среди респондентов в возрасте 18-24 лет 30% уже пользовались персональными ИИ-агентами. Финансовый регулятор Великобритании предупредил о рисках предоставления таким системам доступа к банковским счетам.",
-   "link": "https://incrypted.com/kazhdyj-vosmoj-britanec-gotov-doverit-investicii-ii-agentu-opros/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Metaplanet анонсировала кредитную карту с кешбэком в биткоинах",
-   "summary": "Японская Metaplanet открыла предварительную регистрацию на кредитную карту с кешбэком в биткоинах. Карту выпустит финтех-компания Nudge. Среди способов погашения долга — банковский перевод и оплата в стейблкоине JPYC.",
-   "link": "https://forklog.com/metaplanet-anonsirovala-kreditnuyu-kartu-s-keshbekom-v-bitkoinah"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Криптобиржа Brasil Bitcoin приостановила работу после предполагаемого взлома на $6,7 млн",
-   "summary": "Инцидент произошел менее чем через три недели после того, как бразильская биржа опубликовала свой первый отчет о подтверждении резервов по решению суда.",
-   "link": "https://cointelegraph-ru.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
-  },
-  {
-   "source": "The Block",
-   "title": "Судья приостановил одобрение CFTC бессрочных фьючерсов на отдельные акции, заявив, что агентство «действовало незаконно»",
-   "summary": "После того, как CFTC дал зеленый свет бессрочным облигациям с одиночными акциями, Capital Markets Alliance, включая Citadel Securities, подал в суд на агентство.",
-   "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Аргентина исключила криптоплатежи за гражданство на фоне экономической рецессии",
-   "summary": "Решение принято в период, когда биткоин движется ко второму подряд годовому снижению, а Аргентина ищет иностранный капитал для выполнения долговых обязательств.",
-   "link": "https://cointelegraph-ru.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Казахстанский госкрипторезерв впервые пополнили за счет майнинга",
-   "summary": "Казахстанский проект, по условиям которого доля от добытой майнерами криптовалюты поступает государству, начал приносить биткоины в госкрипторезерв, заявил министр искусственного интеллекта и цифрового развития республики Жаслан Мадиев.",
-   "link": "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/"
+   "title": "Биткоин впервые преодолел планку в 1 млн ежедневных транзакций",
+   "summary": "Впервые за сутки, 28 декабря, сеть Биткоина подтвердила более 1 млн транзакций. Большинство транзакций в тот день была связана с Runes — токенами, выпущенными в рамках сети первой криптовалюты, показывают данные Coin Metrics.",
+   "link": "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/"
   }
  ],
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "optimism cuts about half its staff says laidoff op labs engineer",
   "vitalik not selling og bitcoin devs back urgent fork and p521 hodlers digest",
   "bitcoin snaps 9week losing streak with nearly 3 gain",
   "bitcoin holders moved 30b out of quantumvulnerable addresses in a week",
@@ -652,6 +513,7 @@
   "криптобиржа brasil bitcoin приостановила работу после предполагаемого взлома на 67 млн",
   "judge halts cftc approval of singlestock perpetual futures says agency acted unlawfully",
   "аргентина исключила криптоплатежи за гражданство на фоне экономической рецессии",
-  "казахстанский госкрипторезерв впервые пополнили за счет майнинга"
+  "казахстанский госкрипторезерв впервые пополнили за счет майнинга",
+  "биткоин впервые преодолел планку в 1 млн ежедневных транзакций"
  ]
 }
