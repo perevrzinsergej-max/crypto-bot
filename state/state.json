@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/": 1798241207.4284062,
   "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti": 1798258397.827426,
   "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/": 1798261088.658265,
   "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256,
@@ -101,7 +100,8 @@
   "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/": 1798579339.4254477,
   "https://cointelegraph-ru.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581848.0682955,
   "https://cointelegraph-ru.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798584269.961126,
-  "https://cointelegraph-ru.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798586237.8237596
+  "https://cointelegraph-ru.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798586237.8237596,
+  "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798588768.8789372
  },
  "day_items": [
   {
@@ -127,12 +127,17 @@
    "title": "Strategy добавила 2 500 BTC, но количество биткоинов на акцию снизилось на 5%",
    "summary": "Strategy потратила $1,17 млрд на выкуп привилегированных акций за четыре недели — более чем в 10 раз больше, чем на инвестиции в биткоин.",
    "link": "https://cointelegraph-ru.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Кредитор Solana Save прекратит работу после эксплойта, сославшись на риски безопасности, связанные с ИИ",
+   "summary": "Save сворачивает деятельность после более чем пяти лет работы из-за эксплойта на сумму $10 000, затронувшего три его кредитных пула.",
+   "link": "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "bitcoin og wallet moves 186 million worth of btc after six years of dormancy",
   "глава bitgo предупредил о рисках постквантовых подписей для биткоина",
   "трамп подписал меморандум об использовании ии для защиты федеральных сетей и расширения обмена данными о кибератаках",
   "сми врачам начали платить за обучение собственных ииклонов",
@@ -532,6 +537,7 @@
   "биткоин впервые преодолел планку в 1 млн ежедневных транзакций",
   "ликвидаторы bitmart и основатель биржи спорят изза несанкционированных переводов криптовалюты",
   "год стейблкоинов polygon на 1 трлн последовал за поворотом к платежам",
-  "strategy добавила 2 500 btc но количество биткоинов на акцию снизилось на 5"
+  "strategy добавила 2 500 btc но количество биткоинов на акцию снизилось на 5",
+  "кредитор solana save прекратит работу после эксплойта сославшись на риски безопасности связанные с ии"
  ]
 }
