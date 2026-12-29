@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/": 1798234097.619787,
   "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/": 1798236324.033932,
   "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach": 1798238783.29925,
   "https://bits.media/santa-klaus-proekhal-mimo-vot-chto-proiskhodit-s-kriptorynkom/": 1798241207.4284062,
@@ -101,7 +100,8 @@
   "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004": 1798570917.7886345,
   "https://cointelegraph-ru.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798574233.5848513,
   "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/": 1798576687.947332,
-  "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/": 1798579339.4254477
+  "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/": 1798579339.4254477,
+  "https://cointelegraph-ru.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581848.0682955
  },
  "day_items": [
   {
@@ -109,12 +109,17 @@
    "title": "Биткоин впервые преодолел планку в 1 млн ежедневных транзакций",
    "summary": "Впервые за сутки, 28 декабря, сеть Биткоина подтвердила более 1 млн транзакций. Большинство транзакций в тот день была связана с Runes — токенами, выпущенными в рамках сети первой криптовалюты, показывают данные Coin Metrics.",
    "link": "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Ликвидаторы BitMart и основатель биржи спорят из-за несанкционированных переводов криптовалюты",
+   "summary": "Поскольку вывод средств клиентов приостановлен с августа, неопределенность относительно оставшихся активов BitMart растет в преддверии январского судебного заседания.",
+   "link": "https://cointelegraph-ru.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "vitalik not selling og bitcoin devs back urgent fork and p521 hodlers digest",
   "bitcoin snaps 9week losing streak with nearly 3 gain",
   "bitcoin holders moved 30b out of quantumvulnerable addresses in a week",
   "bitcoin og wallet moves 186 million worth of btc after six years of dormancy",
@@ -514,6 +519,7 @@
   "judge halts cftc approval of singlestock perpetual futures says agency acted unlawfully",
   "аргентина исключила криптоплатежи за гражданство на фоне экономической рецессии",
   "казахстанский госкрипторезерв впервые пополнили за счет майнинга",
-  "биткоин впервые преодолел планку в 1 млн ежедневных транзакций"
+  "биткоин впервые преодолел планку в 1 млн ежедневных транзакций",
+  "ликвидаторы bitmart и основатель биржи спорят изза несанкционированных переводов криптовалюты"
  ]
 }
