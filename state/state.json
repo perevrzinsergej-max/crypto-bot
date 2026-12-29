@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252,
   "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798216646.9270859,
   "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/": 1798219305.4038155,
   "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/": 1798221589.8177652,
@@ -102,7 +101,8 @@
   "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659,
   "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami": 1798553281.7216427,
   "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/": 1798556270.0308685,
-  "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr": 1798559042.7016468
+  "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr": 1798559042.7016468,
+  "https://incrypted.com/kazhdyj-vosmoj-britanec-gotov-doverit-investicii-ii-agentu-opros/": 1798561893.8649685
  },
  "day_items": [
   {
@@ -212,12 +212,17 @@
    "title": "Израиль запустил полигон для квантовых технологий в финансах и выделил $75 млн на вычислительный центр",
    "summary": "Банк Израиля и Израильское управление инноваций запустили совместную программу тестирования квантовых технологий в финансовом секторе. Регуляторный полигон позволит местным компаниям проверять разработки в условиях, приближенных к работе банковской системы, и заранее оценивать требования к их внедрению.",
    "link": "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Каждый восьмой британец готов доверить инвестиции ИИ-агенту — опрос",
+   "summary": "12% опрошенных британцев готовы разрешить ИИ-агентам самостоятельно совершать инвестиционные сделки. Среди респондентов в возрасте 18-24 лет 30% уже пользовались персональными ИИ-агентами. Финансовый регулятор Великобритании предупредил о рисках предоставления таким системам доступа к банковским счетам.",
+   "link": "https://incrypted.com/kazhdyj-vosmoj-britanec-gotov-doverit-investicii-ii-agentu-opros/"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс",
   "why moving 340526 bitcoin may have said little about selling",
   "crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
   "lnd moves closer to letting bitcoin merchants reuse one lightning qr code at checkout",
@@ -617,6 +622,7 @@
   "artemis закрыла криптовалютное направление после сделки с token terminal",
   "в калифорнии запретят игрушки с иикомпаньонами",
   "россиянка продала дом ради криптоинвестиций и потеряла 50 млн рублей",
-  "израиль запустил полигон для квантовых технологий в финансах и выделил 75 млн на вычислительный центр"
+  "израиль запустил полигон для квантовых технологий в финансах и выделил 75 млн на вычислительный центр",
+  "каждый восьмой британец готов доверить инвестиции ииагенту  опрос"
  ]
 }
