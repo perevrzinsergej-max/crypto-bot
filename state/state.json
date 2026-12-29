@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/tencent-otkryla-vesa-ii-modeli-hy4-1-flash": 1798171156.2395961,
   "https://forklog.com/fiziki-sozdali-kvantovyj-kanal-svyazi-mezhdu-kubitami-na-almaznom-chipe": 1798180728.704794,
   "https://forklog.com/news/ai/sotrudniki-meta-preduprezhdali-o-riske-ottoka-trafika-u-izdatelej-iz-za-ii": 1798185098.6953335,
   "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324,
@@ -103,7 +102,8 @@
   "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/": 1798500260.797183,
   "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/": 1798502555.5324981,
   "https://cointelegraph-ru.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509503.4053602,
-  "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/": 1798516683.265019
+  "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/": 1798516683.265019,
+  "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798523183.262261
  },
  "day_items": [
   {
@@ -147,12 +147,17 @@
    "title": "Владельцы биткойнов могут активировать два поля налоговой отчетности ЕС, не продавая ни единого сатоши.",
    "summary": "Правила Ирландии показывают, как одно снятие средств может увеличить годовую сумму на две суммы, в то время как биржа сохраняет адрес кошелька в файле. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Хакер Coinbase исследовал криптобиржи в течение 19 месяцев до атаки",
+   "summary": "По оценке аналитической блокчейн-компании BitOK, злоумышленник похитил у Coinbase $87,6 млн, используя всего $409 тыс. в стейблкоинах.",
+   "link": "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "hyperliquids entry into crypto etfs reveals who decides which tokens investors own",
   "bitcoin cryptographer says moving to new signature cryptography has to be bitcoins top priority",
   "ethereums quantum proposal could leave smaller validators without a vote on transaction finality",
   "в дагестане уничтожили майнинговую ферму на 14 устройств",
@@ -552,6 +557,7 @@
   "turbos finance calls it quits is suis defi ecosystem running out of steam",
   "one day of zcash etf net inflows beat a whole christmas week for bitcoin etfs",
   "предложение aave призвано ускорить сворачивание кредитов на 477 млн в eth с кредитным плечом",
-  "bitcoin holders can trigger two eu tax reporting fields without selling a single satoshi"
+  "bitcoin holders can trigger two eu tax reporting fields without selling a single satoshi",
+  "хакер coinbase исследовал криптобиржи в течение 19 месяцев до атаки"
  ]
 }
