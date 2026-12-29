@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948,
   "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123,
   "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896,
   "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383,
@@ -103,7 +102,8 @@
   "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798523183.262261,
   "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln": 1798527899.7121994,
   "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563,
-  "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/": 1798536055.651435
+  "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/": 1798536055.651435,
+  "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii": 1798539498.1917212
  },
  "day_items": [
   {
@@ -171,12 +171,17 @@
    "title": "SCEX стала первой лицензированной биржей криптоактивов во Вьетнаме",
    "summary": "Министерство финансов Вьетнама выдало SCEX лицензию на организацию торговли криптоактивами. Уставный капитал компании составляет 10 трлн донгов. Еще четыре компании претендуют на участие в пилотном запуске рынка. SCEX отдельно объявит дату начала работы и перечень активов, доступных для торговли.",
    "link": "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Децентрализованная биржа Turbos Finance в сети Sui объявила о закрытии",
+   "summary": "Команда Turbos Finance прекратила разработку, техническое обслуживание и поддержку пользователей. Платформа отключила депозиты, обмены и запуск новых токенов. Интерфейс для вывода активов останется доступен до 26 февраля 2027 года. Причины закрытия DEX не раскрыла.",
+   "link": "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "биткоинразработчики провели первую квантовоустойчивую транзакцию",
   "bitcoin selling pressure eases short term holder inflows drop 77",
   "инвесторы переместили более 30 млрд в биткоинах с уязвимых к квантовым атакам адресов  chainalysis",
   "grayscale назвала ключевые тренды и перспективные криптопроекты 2027 года",
@@ -576,6 +581,7 @@
   "хакер coinbase исследовал криптобиржи в течение 19 месяцев до атаки",
   "аналитики оценили ущерб от атаки на coinbase в 876 млн",
   "glassnode отскок биткоина до 50 000 произошел без восстановления ончейнактивности",
-  "scex стала первой лицензированной биржей криптоактивов во вьетнаме"
+  "scex стала первой лицензированной биржей криптоактивов во вьетнаме",
+  "децентрализованная биржа turbos finance в сети sui объявила о закрытии"
  ]
 }
