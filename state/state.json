@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd": 1798188309.8369324,
   "https://incrypted.com/majkl-sejlor-sprognozyroval-budushchee-bytkoyna-posle-zavershenyja-emyssyy/": 1798191121.3170948,
   "https://cointelegraph-ru.com/features/czena-bitcoina-25-dec": 1798194463.9467123,
   "https://incrypted.com/evernode-objavyl-o-zakrytyy-y-perezapuske-sety-posle-vzloma/": 1798197083.409896,
@@ -103,7 +102,8 @@
   "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/": 1798516683.265019,
   "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798523183.262261,
   "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln": 1798527899.7121994,
-  "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563
+  "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563,
+  "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/": 1798536055.651435
  },
  "day_items": [
   {
@@ -165,12 +165,17 @@
    "title": "Glassnode: отскок биткоина до $50 000 произошел без восстановления ончейн-активности",
    "summary": "За неделю биткоин подорожал примерно на 6% и на Рождество ненадолго превысил $50 000. Восстановление поддержали спотовые покупатели и участники рынка бессрочных фьючерсов, которые перешли к чистым покупкам. Активность в сети упала до минимумов за несколько лет, а капитал продолжает выходить из нее.",
    "link": "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "SCEX стала первой лицензированной биржей криптоактивов во Вьетнаме",
+   "summary": "Министерство финансов Вьетнама выдало SCEX лицензию на организацию торговли криптоактивами. Уставный капитал компании составляет 10 трлн донгов. Еще четыре компании претендуют на участие в пилотном запуске рынка. SCEX отдельно объявит дату начала работы и перечень активов, доступных для торговли.",
+   "link": "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "в дагестане уничтожили майнинговую ферму на 14 устройств",
   "биткоинразработчики провели первую квантовоустойчивую транзакцию",
   "bitcoin selling pressure eases short term holder inflows drop 77",
   "инвесторы переместили более 30 млрд в биткоинах с уязвимых к квантовым атакам адресов  chainalysis",
@@ -570,6 +575,7 @@
   "bitcoin holders can trigger two eu tax reporting fields without selling a single satoshi",
   "хакер coinbase исследовал криптобиржи в течение 19 месяцев до атаки",
   "аналитики оценили ущерб от атаки на coinbase в 876 млн",
-  "glassnode отскок биткоина до 50 000 произошел без восстановления ончейнактивности"
+  "glassnode отскок биткоина до 50 000 произошел без восстановления ончейнактивности",
+  "scex стала первой лицензированной биржей криптоактивов во вьетнаме"
  ]
 }
