@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/artur-kheys-zhdet-k-martu-bitkoin-po-90-000/": 1798229246.6053073,
   "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/": 1798231613.4156227,
   "https://bits.media/bitkoin-na-rossiyskikh-birzhakh-dorozhe-mirovogo-rynka/": 1798234097.619787,
   "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/": 1798236324.033932,
@@ -101,7 +100,8 @@
   "https://forklog.com/metaplanet-anonsirovala-kreditnuyu-kartu-s-keshbekom-v-bitkoinah": 1798565288.125242,
   "https://cointelegraph-ru.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": 1798567848.2274532,
   "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004": 1798570917.7886345,
-  "https://cointelegraph-ru.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798574233.5848513
+  "https://cointelegraph-ru.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798574233.5848513,
+  "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/": 1798576687.947332
  },
  "day_items": [
   {
@@ -241,12 +241,17 @@
    "title": "Аргентина исключила криптоплатежи за гражданство на фоне экономической рецессии",
    "summary": "Решение принято в период, когда биткоин движется ко второму подряд годовому снижению, а Аргентина ищет иностранный капитал для выполнения долговых обязательств.",
    "link": "https://cointelegraph-ru.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Казахстанский госкрипторезерв впервые пополнили за счет майнинга",
+   "summary": "Казахстанский проект, по условиям которого доля от добытой майнерами криптовалюты поступает государству, начал приносить биткоины в госкрипторезерв, заявил министр искусственного интеллекта и цифрового развития республики Жаслан Мадиев.",
+   "link": "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "tokenized stocks face new test in 2027 as analyst flags key hurdles",
   "optimism cuts about half its staff says laidoff op labs engineer",
   "vitalik not selling og bitcoin devs back urgent fork and p521 hodlers digest",
   "bitcoin snaps 9week losing streak with nearly 3 gain",
@@ -646,6 +651,7 @@
   "metaplanet анонсировала кредитную карту с кешбэком в биткоинах",
   "криптобиржа brasil bitcoin приостановила работу после предполагаемого взлома на 67 млн",
   "judge halts cftc approval of singlestock perpetual futures says agency acted unlawfully",
-  "аргентина исключила криптоплатежи за гражданство на фоне экономической рецессии"
+  "аргентина исключила криптоплатежи за гражданство на фоне экономической рецессии",
+  "казахстанский госкрипторезерв впервые пополнили за счет майнинга"
  ]
 }
