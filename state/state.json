@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/": 1798155014.2163448,
   "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/": 1798157171.653369,
   "https://cointelegraph-ru.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798164875.8665354,
   "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf": 1798167843.6286843,
@@ -104,7 +103,8 @@
   "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/": 1798492317.4987469,
   "https://bits.media/bitmine-prodolzhila-pokupat-efir/": 1798494627.8334343,
   "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798497029.5722852,
-  "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/": 1798500260.797183
+  "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/": 1798500260.797183,
+  "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/": 1798502555.5324981
  },
  "day_items": [
   {
@@ -130,12 +130,17 @@
    "title": "Turbos Finance объявляет о прекращении деятельности: экосистема DeFi Sui выдыхается?",
    "summary": "Спад DeFi наносит еще один удар, поскольку компания Turbos Finance из Суи объявляет о закрытии.",
    "link": "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "За один день чистый приток средств в ETF Zcash превысил показатель за всю рождественскую неделю для ETF биткоина",
+   "summary": "На среду пришлись все чистые притоки ZCSH, но благодаря росту в канун Рождества обе категории оказались в плюсе. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "gg no re hacker nets 52 million from solana protocol hylo in 12 seconds",
   "the secs own restrictions could make blockchain stock trading more expensive",
   "bitcoin etfs snap sixweek outflow streak with 571 million weekly inflow despite friday losses",
   "hyperliquids entry into crypto etfs reveals who decides which tokens investors own",
@@ -535,6 +540,7 @@
   "coinbase closes third solana transfer alert since christmas day",
   "bitmine продолжила покупать эфир",
   "aave одобрил до 63 млн на погашение долга kelp изза эксплойта в ethereum",
-  "turbos finance calls it quits is suis defi ecosystem running out of steam"
+  "turbos finance calls it quits is suis defi ecosystem running out of steam",
+  "one day of zcash etf net inflows beat a whole christmas week for bitcoin etfs"
  ]
 }
