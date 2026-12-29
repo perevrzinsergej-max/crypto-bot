@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/kryptosanktsyy-ssha-brytanyy-y-es-vyrosly-na-70-podsanktsyonnye-struktury-poluchyly-599-mlrd/": 1798211666.1773212,
   "https://incrypted.com/holosovanye-valydatorov-za-perekhod-xrp-ledger-na-postkvantovuyu-kryptohrafyyu-zaplanyrovaly-na-mart-2027-hoda/": 1798214172.3372252,
   "https://cointelegraph-ru.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798216646.9270859,
   "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/": 1798219305.4038155,
@@ -102,7 +101,8 @@
   "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/": 1798546112.4586601,
   "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659,
   "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami": 1798553281.7216427,
-  "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/": 1798556270.0308685
+  "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/": 1798556270.0308685,
+  "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr": 1798559042.7016468
  },
  "day_items": [
   {
@@ -206,12 +206,17 @@
    "title": "Россиянка продала дом ради криптоинвестиций и потеряла 50 млн рублей",
    "summary": "Жительница села Михайловка Волгоградской области решила заработать с помощью криптовалют и зарегистрировалась на инвестиционной платформе. Россиянка вложила в общей сложности около 50 млн рублей, но теперь не может забрать свои деньги назад.",
    "link": "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Израиль запустил полигон для квантовых технологий в финансах и выделил $75 млн на вычислительный центр",
+   "summary": "Банк Израиля и Израильское управление инноваций запустили совместную программу тестирования квантовых технологий в финансовом секторе. Регуляторный полигон позволит местным компаниям проверять разработки в условиях, приближенных к работе банковской системы, и заранее оценивать требования к их внедрению.",
+   "link": "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "австралийское криптоприложение заморозило вывод средств под угрозой деньги 10 тысяч клиентов",
   "итоги недели неудачный тест биткоином 50 000 и ястребиная фрс",
   "why moving 340526 bitcoin may have said little about selling",
   "crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
@@ -611,6 +616,7 @@
   "аналитики выявили признаки инсайдерской торговли на polymarket перед ударом сша по кубе",
   "artemis закрыла криптовалютное направление после сделки с token terminal",
   "в калифорнии запретят игрушки с иикомпаньонами",
-  "россиянка продала дом ради криптоинвестиций и потеряла 50 млн рублей"
+  "россиянка продала дом ради криптоинвестиций и потеряла 50 млн рублей",
+  "израиль запустил полигон для квантовых технологий в финансах и выделил 75 млн на вычислительный центр"
  ]
 }
