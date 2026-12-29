@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/glava-signal-dopustila-ischeznovenie-privatnyh-perepisok-cherez-dva-goda": 1798199391.5129383,
   "https://forklog.com/papa-rimskij-predupredil-o-rastushhih-riskah-ii": 1798202232.074595,
   "https://forklog.com/walletconnect-soobshhila-ob-utechke-dannyh-polzovatelej": 1798205844.0060472,
   "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv": 1798208926.6545331,
@@ -102,7 +101,8 @@
   "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563,
   "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/": 1798536055.651435,
   "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii": 1798539498.1917212,
-  "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/": 1798542959.1944902
+  "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/": 1798542959.1944902,
+  "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/": 1798546112.4586601
  },
  "day_items": [
   {
@@ -182,12 +182,17 @@
    "title": "Месячный доход криптоприложений удерживался на уровне $1,08 млрд, несмотря на медвежий рынок — рейтинг 2026 года",
    "summary": "Рынки прогнозов Polymarket и Kalshi стали одними из главных финансовых продуктов года. Robinhood запустил собственный блокчейн и расширил направление токенизированных акций. Hyperliquid привлек традиционные финансовые рынки благодаря торговле акциями, индексами и сырьем. Uniswap и Fomo также вошли в пятерку самых влиятельных приложений.",
    "link": "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Аналитики выявили признаки инсайдерской торговли на Polymarket перед ударом США по Кубе",
+   "summary": "61 новый аккаунт на Polymarket сделал ставки на удар США по Кубе. Совокупный потенциальный объем выплат по этим позициям составил около $143 000. Аналитики BETINT допустили использование закрытой информации. Аналитики BETINT выявили признаки потенциальной инсайдерской торговли на платформе прогнозов Polymarket в преддверии военной операции США против Кубы.",
+   "link": "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/"
   }
  ],
  "day": "2026-12-29",
  "last_digest": "2026-12-28",
  "posted_titles": [
-  "инвесторы переместили более 30 млрд в биткоинах с уязвимых к квантовым атакам адресов  chainalysis",
   "grayscale назвала ключевые тренды и перспективные криптопроекты 2027 года",
   "разработчики conflux готовят экстренный хардфорк после сбоя в блокчейне",
   "майнер забрал 232 btc на 11 млн изза ошибки при переводе",
@@ -587,6 +592,7 @@
   "glassnode отскок биткоина до 50 000 произошел без восстановления ончейнактивности",
   "scex стала первой лицензированной биржей криптоактивов во вьетнаме",
   "децентрализованная биржа turbos finance в сети sui объявила о закрытии",
-  "месячный доход криптоприложений удерживался на уровне 108 млрд несмотря на медвежий рынок  рейтинг 2026 года"
+  "месячный доход криптоприложений удерживался на уровне 108 млрд несмотря на медвежий рынок  рейтинг 2026 года",
+  "аналитики выявили признаки инсайдерской торговли на polymarket перед ударом сша по кубе"
  ]
 }
