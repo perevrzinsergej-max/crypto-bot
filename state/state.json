@@ -102,7 +102,8 @@
   "https://incrypted.com/glassnode-uvydela-pryznaky-vozvrashchenyja-sprosa-na-bytkoyn/": 1798641287.2120242,
   "https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter": 1798644603.2488272,
   "https://incrypted.com/binance-research-podvela-ytohy-2026-hoda-y-proanalyzyrovala-klyuchevye-tendentsyy-kryptoyndustryy/": 1798647702.8487043,
-  "https://cointelegraph-ru.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798650820.7625597
+  "https://cointelegraph-ru.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798650820.7625597,
+  "https://bits.media/oleg-tinkov-padenie-bitkoina-s-khayev-dokazalo-moyu-pravotu/": 1798653330.859048
  },
  "day_items": [
   {
@@ -248,12 +249,17 @@
    "title": "Почему Coinbase может понадобиться новый клиринговый центр для бессрочных фьючерсов на биткоин",
    "summary": "Юридический иск CME может вынудить Coinbase искать нового клирингового партнера для бизнеса по торговле бессрочными фьючерсами на биткоин с кредитным плечом в США.",
    "link": "https://cointelegraph-ru.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Олег Тиньков: Падение биткоина с хаёв доказало мою правоту",
+   "summary": "Создатель «Тинькофф Банка» предприниматель Олег Тиньков увидел в происходящем на крипторынке подтверждение правоты его давнего неверия в криптовалюты. Признанный российским властями «иноагентом» 59-летний бизнесмен в интервью признанной «иноагентом» журналистке-ютуберу Ирине Шихман рассказал о своем взгляде на крипторынок и банковское дело.",
+   "link": "https://bits.media/oleg-tinkov-padenie-bitkoina-s-khayev-dokazalo-moyu-pravotu/"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "openai предложила создать федерального регулятора ии",
   "euroclear и банк франции запустили инфраструктуру для токенизации коммерческих бумаг",
   "swissquote провел транзакцию usdc с постквантовой подписью",
   "российские операторы крипомиксеров пытаются оспорить экстрадицию в сша",
@@ -653,6 +659,7 @@
   "glassnode увидела признаки возвращения спроса на биткоин",
   "rigetti поставила в индию 108кубитный квантовый компьютер",
   "binance research подвела итоги 2026 года и проанализировала ключевые тенденции криптоиндустрии",
-  "почему coinbase может понадобиться новый клиринговый центр для бессрочных фьючерсов на биткоин"
+  "почему coinbase может понадобиться новый клиринговый центр для бессрочных фьючерсов на биткоин",
+  "олег тиньков падение биткоина с хаёв доказало мою правоту"
  ]
 }
