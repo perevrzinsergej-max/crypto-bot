@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/": 1798261088.658265,
   "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256,
   "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392,
   "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744,
@@ -105,7 +104,8 @@
   "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/": 1798595587.1575072,
   "https://cointelegraph-ru.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798598569.8765101,
   "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/": 1798601727.7328763,
-  "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605456.0403662
+  "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605456.0403662,
+  "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/": 1798608952.8667054
  },
  "day_items": [
   {
@@ -167,12 +167,17 @@
    "title": "Coinbase подтверждает убыток в размере $87,5 млн из-за эксплойта в Рождество",
    "summary": "Coinbase заявила, что обнаружила мошеннические депозиты в течение восьми минут и с тех пор внедрила автоматическую защиту для остановки обработки Solana.",
    "link": "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Россия усиливает давление на криптомайнеров новыми уголовными наказаниями",
+   "summary": "Нелегальные майнеры криптовалюты в России вскоре могут заплатить миллионы штрафов или оказаться в тюрьме, поскольку Путин вводит более жесткие правила в отрасли.",
+   "link": "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "кыргызстанские банки срочно закрывают счета криптокомпаниям",
   "bitcoins postquantum upgrade faces debate over signature safety",
   "polymarket launches nex a rebuilt exchange that places orders about 200x faster",
   "tether заморозила 37 млрд",
@@ -572,6 +577,7 @@
   "claude collected hardware serial numbers and vpn information in fraud detection tests",
   "глава microsoft ai призвал к полному запрету самоподдерживающихся ииагентов",
   "aave restricts chainlink deposits while expanding capacity for coinbases wrapped bitcoin",
-  "coinbase подтверждает убыток в размере 875 млн изза эксплойта в рождество"
+  "coinbase подтверждает убыток в размере 875 млн изза эксплойта в рождество",
+  "russia turns up the heat on crypto miners with new criminal penalties"
  ]
 }
