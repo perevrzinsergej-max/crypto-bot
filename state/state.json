@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/chetyrekhletnyy-tsykl-bytkoyna-okazalsya-pod-uhrozoy-chto-mozhet-yzmenytsya-v-2027-hodu/": 1798284610.1040654,
   "https://incrypted.com/charles-schwab-otsenyla-shest-kryptosetey/": 1798286528.285888,
   "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury": 1798289784.9836862,
   "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov": 1798292342.369598,
@@ -105,7 +104,8 @@
   "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3": 1798620382.6580403,
   "https://incrypted.com/seti-dlya-perevoda-steyblkoinov/": 1798623733.7061913,
   "https://forklog.com/news/ethereum-peresmotrit-mehanizm-sleshinga-na-fone-ugroz-so-storony-ii": 1798626581.5862417,
-  "https://incrypted.com/sud-ssha-zablokyroval-bessrochnye-fyuchersy-na-aktsyy-na-coinbase-y-kalshi-cftc-hotovyt-apellyatsyyu/": 1798629272.02799
+  "https://incrypted.com/sud-ssha-zablokyroval-bessrochnye-fyuchersy-na-aktsyy-na-coinbase-y-kalshi-cftc-hotovyt-apellyatsyyu/": 1798629272.02799,
+  "https://cointelegraph-ru.com/news/ya-ne-kupil-ni-odnogo-tokena-v-svoej-zhizni-oleg-tinkov": 1798631734.0532317
  },
  "day_items": [
   {
@@ -209,12 +209,17 @@
    "title": "Суд США заблокировал бессрочные фьючерсы на акции на Coinbase и Kalshi. CFTC готовит апелляцию",
    "summary": "Суд в Нью-Йорке приостановил действие разрешений CFTC на торговлю бессрочными фьючерсами на отдельные акции на Kalshi, Coinbase и Bitnomial. Регулятор должен выполнить постановление до 5 января 2027 года. Глава ведомства Майкл Селиг объявил о намерении подать апелляцию. Только на Kalshi номинальный объем торгов такими контрактами в ноябре достиг $10,75 млрд.",
    "link": "https://incrypted.com/sud-ssha-zablokyroval-bessrochnye-fyuchersy-na-aktsyy-na-coinbase-y-kalshi-cftc-hotovyt-apellyatsyyu/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "«Я не купил ни одного токена в своей жизни»: Олег Тиньков заявил о фундаментальном недоверии к крипте",
+   "summary": "Основатель Тинькофф Банка признался, что не вложил в цифровые активы ни цента, а текущее падение биткоина и альткоинов считает закономерным.",
+   "link": "https://cointelegraph-ru.com/news/ya-ne-kupil-ni-odnogo-tokena-v-svoej-zhizni-oleg-tinkov"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "businesses using multiple ai models may be diversifying less than they think",
   "bitcoin price crashes below 45000 wiping out most of decembers gains",
   "утечка у службы доставки trezor затронула еще более 114 000 клиентов",
   "solana отчиталась о прогрессе в переходе на постквантовую криптографию",
@@ -614,6 +619,7 @@
   "мнение сатоши накамото майнил биткоин на playstation 3",
   "как выбрать сеть для usdt и почему комиссии различаются в десятки раз",
   "ethereum пересмотрит механизм слэшинга на фоне угроз со стороны ии",
-  "суд сша заблокировал бессрочные фьючерсы на акции на coinbase и kalshi cftc готовит апелляцию"
+  "суд сша заблокировал бессрочные фьючерсы на акции на coinbase и kalshi cftc готовит апелляцию",
+  "я не купил ни одного токена в своей жизни олег тиньков заявил о фундаментальном недоверии к крипте"
  ]
 }
