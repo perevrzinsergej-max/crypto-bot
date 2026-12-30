@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://decrypt.co/385526/every-ai-tool-you-need-2027": 1798302663.8291628,
-  "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798305143.908013,
   "https://cointelegraph-ru.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798308821.7688162,
   "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/": 1798311457.333683,
   "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798313444.5940974,
@@ -103,7 +101,8 @@
   "https://cointelegraph-ru.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi": 1798638147.2910888,
   "https://incrypted.com/glassnode-uvydela-pryznaky-vozvrashchenyja-sprosa-na-bytkoyn/": 1798641287.2120242,
   "https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter": 1798644603.2488272,
-  "https://incrypted.com/binance-research-podvela-ytohy-2026-hoda-y-proanalyzyrovala-klyuchevye-tendentsyy-kryptoyndustryy/": 1798647702.8487043
+  "https://incrypted.com/binance-research-podvela-ytohy-2026-hoda-y-proanalyzyrovala-klyuchevye-tendentsyy-kryptoyndustryy/": 1798647702.8487043,
+  "https://cointelegraph-ru.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798650820.7625597
  },
  "day_items": [
   {
@@ -243,12 +242,17 @@
    "title": "Binance Research подвела итоги 2026 года и проанализировала ключевые тенденции криптоиндустрии",
    "summary": "Binance Research подготовила свой ежегодный отчет Year in Review 2026. Объем токенизированных реальных активов вырос в четыре раза — до $41,4 млрд. Сети со встроенной аудиторией увеличили долю DEX-торговли до 42%. Binance Research опубликовала ежегодный отчет Year in Review 2026, в котором проанализировала ключевые тенденции криптоиндустрии за год.",
    "link": "https://incrypted.com/binance-research-podvela-ytohy-2026-hoda-y-proanalyzyrovala-klyuchevye-tendentsyy-kryptoyndustryy/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Почему Coinbase может понадобиться новый клиринговый центр для бессрочных фьючерсов на биткоин",
+   "summary": "Юридический иск CME может вынудить Coinbase искать нового клирингового партнера для бизнеса по торговле бессрочными фьючерсами на биткоин с кредитным плечом в США.",
+   "link": "https://cointelegraph-ru.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "бутерин призвал поднять планку защиты ethereum до 160 бит",
   "openai предложила создать федерального регулятора ии",
   "euroclear и банк франции запустили инфраструктуру для токенизации коммерческих бумаг",
   "swissquote провел транзакцию usdc с постквантовой подписью",
@@ -648,6 +652,7 @@
   "судья в сша приостановил одобрение бессрочных фьючерсов на акции для coinbase и kalshi",
   "glassnode увидела признаки возвращения спроса на биткоин",
   "rigetti поставила в индию 108кубитный квантовый компьютер",
-  "binance research подвела итоги 2026 года и проанализировала ключевые тенденции криптоиндустрии"
+  "binance research подвела итоги 2026 года и проанализировала ключевые тенденции криптоиндустрии",
+  "почему coinbase может понадобиться новый клиринговый центр для бессрочных фьючерсов на биткоин"
  ]
 }
