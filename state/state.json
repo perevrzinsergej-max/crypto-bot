@@ -101,7 +101,8 @@
   "https://bits.media/oleg-tinkov-padenie-bitkoina-s-khayev-dokazalo-moyu-pravotu/": 1798653330.859048,
   "https://cointelegraph-ru.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography": 1798659245.8558543,
   "https://cointelegraph-ru.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout": 1798662392.0443785,
-  "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/": 1798665065.6962688
+  "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/": 1798665065.6962688,
+  "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/": 1798667481.6384454
  },
  "day_items": [
   {
@@ -109,12 +110,17 @@
    "title": "21Shares отключила еще три крипто-ETF с совокупной стоимостью $16,14 млн.",
    "summary": "21Shares сокращает свою линейку криптовалютных ETF в США, поскольку девять из 15 ее фондов в настоящее время подлежат закрытию.",
    "link": "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Сатоши Накамото может владеть еще 1 миллиардом долларов в биткойнах, и 50 BTC раскрывают, почему их так сложно подсчитать",
+   "summary": "Конор Гроган из Coinbase оценивает неизрасходованное вознаграждение Сатоши за майнинг на 20 800 BTC выше широко используемой оценки. Его аргументы в пользу отказа от одного конкретного вознаграждения в размере 50 BTC могут иметь большее значение. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "вывести эфир из стейкинга теперь можно не раньше будущего года",
   "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear",
   "circle plans quantumproof wallet registry with no guarantee of usdc recovery",
   "kraken warns liquidation alerts for its new bitcoin loans may come too late",
@@ -514,6 +520,7 @@
   "олег тиньков падение биткоина с хаёв доказало мою правоту",
   "исследователь ethereum заявил о достижении в области ии которое может ослабить безопасность криптокошельков",
   "ньюйорк обновляет правила для стейблкоинов перед вступлением в силу genius act",
-  "21shares pulls the plug on three more crypto etfs with combined 1614 million aum"
+  "21shares pulls the plug on three more crypto etfs with combined 1614 million aum",
+  "satoshi nakamoto may own another 1 billion in bitcoin and 50 btc reveal why counting it is so difficult"
  ]
 }
