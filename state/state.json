@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/": 1798300698.0641522,
   "https://decrypt.co/385526/every-ai-tool-you-need-2027": 1798302663.8291628,
   "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798305143.908013,
   "https://cointelegraph-ru.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": 1798308821.7688162,
@@ -103,7 +102,8 @@
   "https://incrypted.com/zoloto-vkhodyt-v-samyy-sylnyy-mesyats-hoda-posle-padenyya-na-33/": 1798634483.121075,
   "https://cointelegraph-ru.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi": 1798638147.2910888,
   "https://incrypted.com/glassnode-uvydela-pryznaky-vozvrashchenyja-sprosa-na-bytkoyn/": 1798641287.2120242,
-  "https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter": 1798644603.2488272
+  "https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter": 1798644603.2488272,
+  "https://incrypted.com/binance-research-podvela-ytohy-2026-hoda-y-proanalyzyrovala-klyuchevye-tendentsyy-kryptoyndustryy/": 1798647702.8487043
  },
  "day_items": [
   {
@@ -237,12 +237,17 @@
    "title": "Rigetti поставила в Индию 108-кубитный квантовый компьютер",
    "summary": "Американская компания Rigetti Computing сообщила об установке и приемке заказчиком 108-кубитного квантового компьютера в Индии.",
    "link": "https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Binance Research подвела итоги 2026 года и проанализировала ключевые тенденции криптоиндустрии",
+   "summary": "Binance Research подготовила свой ежегодный отчет Year in Review 2026. Объем токенизированных реальных активов вырос в четыре раза — до $41,4 млрд. Сети со встроенной аудиторией увеличили долю DEX-торговли до 42%. Binance Research опубликовала ежегодный отчет Year in Review 2026, в котором проанализировала ключевые тенденции криптоиндустрии за год.",
+   "link": "https://incrypted.com/binance-research-podvela-ytohy-2026-hoda-y-proanalyzyrovala-klyuchevye-tendentsyy-kryptoyndustryy/"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "фбр изъяло 3 млн usdt у обвиненных в связях с россией хакеров",
   "бутерин призвал поднять планку защиты ethereum до 160 бит",
   "openai предложила создать федерального регулятора ии",
   "euroclear и банк франции запустили инфраструктуру для токенизации коммерческих бумаг",
@@ -642,6 +647,7 @@
   "золото входит в самый сильный месяц года после падения на 33",
   "судья в сша приостановил одобрение бессрочных фьючерсов на акции для coinbase и kalshi",
   "glassnode увидела признаки возвращения спроса на биткоин",
-  "rigetti поставила в индию 108кубитный квантовый компьютер"
+  "rigetti поставила в индию 108кубитный квантовый компьютер",
+  "binance research подвела итоги 2026 года и проанализировала ключевые тенденции криптоиндустрии"
  ]
 }
