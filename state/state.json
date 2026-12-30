@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256,
   "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392,
   "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744,
   "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/": 1798278410.4361923,
@@ -106,7 +105,8 @@
   "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/": 1798601727.7328763,
   "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605456.0403662,
   "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/": 1798608952.8667054,
-  "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4": 1798612425.133049
+  "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4": 1798612425.133049,
+  "https://forklog.com/news/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah": 1798617076.4594681
  },
  "day_items": [
   {
@@ -180,12 +180,17 @@
    "title": "Google сообщила о краже кода двух моделей Gemini 4",
    "summary": "Неизвестный хакер проник в облачную тестовую среду Google и скопировал код ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon. Об этом говорится в блоге компании.",
    "link": "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4"
+  },
+  {
+   "source": "ForkLog",
+   "title": "КНДР похитила рекордные $6,3 млрд в криптовалютах",
+   "summary": "Северокорейские хакеры похитили цифровые активы на 9,3 трлн вон (~$6,3 млрд). По данным Национальной разведывательной службы Южной Кореи, этот объем ущерба стал рекордным за все время наблюдений.",
+   "link": "https://forklog.com/news/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "polymarket launches nex a rebuilt exchange that places orders about 200x faster",
   "tether заморозила 37 млрд",
   "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt",
   "trezor says more data leaked from skladon affecting 114k customers",
@@ -585,6 +590,7 @@
   "aave restricts chainlink deposits while expanding capacity for coinbases wrapped bitcoin",
   "coinbase подтверждает убыток в размере 875 млн изза эксплойта в рождество",
   "russia turns up the heat on crypto miners with new criminal penalties",
-  "google сообщила о краже кода двух моделей gemini 4"
+  "google сообщила о краже кода двух моделей gemini 4",
+  "кндр похитила рекордные 63 млрд в криптовалютах"
  ]
 }
