@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744,
   "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/": 1798278410.4361923,
   "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/": 1798280767.1203504,
   "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov": 1798282760.6603947,
@@ -106,7 +105,8 @@
   "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/": 1798608952.8667054,
   "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4": 1798612425.133049,
   "https://forklog.com/news/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah": 1798617076.4594681,
-  "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3": 1798620382.6580403
+  "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3": 1798620382.6580403,
+  "https://incrypted.com/seti-dlya-perevoda-steyblkoinov/": 1798623733.7061913
  },
  "day_items": [
   {
@@ -192,12 +192,17 @@
    "title": "Мнение: Сатоши Накамото майнил биткоин на PlayStation 3",
    "summary": "В X разошлась версия о том, что Сатоши Накамото добывал первые биткоины на нескольких PlayStation 3. Вывод связали с исследованием топ-менеджера Coinbase Конора Грогана, но игровые консоли в своей работе он не упоминал.",
    "link": "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Как выбрать сеть для USDT и почему комиссии различаются в десятки раз",
+   "summary": "Допустим, вам нужно отправить 100 USDT знакомому. Биржа предлагает на выбор несколько сетей, причем комиссии за вывод в них различаются. Самый дешевый вариант кажется очевидным, но сначала нужно выяснить, сможет ли адресат получить и использовать токены в выбранном блокчейне. В противном случае экономия может обернуться дополнительными расходами или даже потерей средств.",
+   "link": "https://incrypted.com/seti-dlya-perevoda-steyblkoinov/"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt",
   "trezor says more data leaked from skladon affecting 114k customers",
   "etherscan confirms server exploitation as ethereum users await answers on data exposure",
   "businesses using multiple ai models may be diversifying less than they think",
@@ -597,6 +602,7 @@
   "russia turns up the heat on crypto miners with new criminal penalties",
   "google сообщила о краже кода двух моделей gemini 4",
   "кндр похитила рекордные 63 млрд в криптовалютах",
-  "мнение сатоши накамото майнил биткоин на playstation 3"
+  "мнение сатоши накамото майнил биткоин на playstation 3",
+  "как выбрать сеть для usdt и почему комиссии различаются в десятки раз"
  ]
 }
