@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/": 1798317874.6904728,
   "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798322327.0819335,
   "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484,
   "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656,
@@ -101,176 +100,20 @@
   "https://cointelegraph-ru.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798650820.7625597,
   "https://bits.media/oleg-tinkov-padenie-bitkoina-s-khayev-dokazalo-moyu-pravotu/": 1798653330.859048,
   "https://cointelegraph-ru.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography": 1798659245.8558543,
-  "https://cointelegraph-ru.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout": 1798662392.0443785
+  "https://cointelegraph-ru.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout": 1798662392.0443785,
+  "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/": 1798665065.6962688
  },
  "day_items": [
   {
-   "source": "Bits.media",
-   "title": "Биткоин впервые преодолел планку в 1 млн ежедневных транзакций",
-   "summary": "Впервые за сутки, 28 декабря, сеть Биткоина подтвердила более 1 млн транзакций. Большинство транзакций в тот день была связана с Runes — токенами, выпущенными в рамках сети первой криптовалюты, показывают данные Coin Metrics.",
-   "link": "https://bits.media/bitkoin-vpervye-preodolel-planku-v-1-mln-ezhednevnykh-tranzaktsiy/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Ликвидаторы BitMart и основатель биржи спорят из-за несанкционированных переводов криптовалюты",
-   "summary": "Поскольку вывод средств клиентов приостановлен с августа, неопределенность относительно оставшихся активов BitMart растет в преддверии январского судебного заседания.",
-   "link": "https://cointelegraph-ru.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Год стейблкоинов Polygon на $1 трлн последовал за поворотом к платежам",
-   "summary": "В 2026 году Polygon обработал рекордные 2,4 млрд транзакций, расширив платежный бизнес на развивающихся рынках и ища новые источники дохода.",
-   "link": "https://cointelegraph-ru.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Strategy добавила 2 500 BTC, но количество биткоинов на акцию снизилось на 5%",
-   "summary": "Strategy потратила $1,17 млрд на выкуп привилегированных акций за четыре недели — более чем в 10 раз больше, чем на инвестиции в биткоин.",
-   "link": "https://cointelegraph-ru.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Кредитор Solana Save прекратит работу после эксплойта, сославшись на риски безопасности, связанные с ИИ",
-   "summary": "Save сворачивает деятельность после более чем пяти лет работы из-за эксплойта на сумму $10 000, затронувшего три его кредитных пула.",
-   "link": "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Предложение Aave может подвергнуть стратегию ставок Ethereum стоимостью $139,6 млн преждевременной ликвидации",
-   "summary": "План LlamaRisk снизит порог ликвидации затронутых кредитов Ethereum до 93,5%, что ниже задокументированного триггера выхода StakeWise в 94,5%. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "В ходе тестов по выявлению мошенничества Claude собирал серийные номера оборудования и информацию о VPN.",
-   "summary": "Компания заявляет, что удаляет данные устройств отдельно и будет хранить информацию, если этого требует закон. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Глава Microsoft AI призвал к «полному запрету» самоподдерживающихся ИИ-агентов",
-   "summary": "Мустафа Сулейман прогнозирует, что в 2027 году ИИ-агенты смогут управлять целыми компаниями, самостоятельно зарабатывать себе на жизнь и покупать ресурсы, необходимые для поддержания собственной работы.",
-   "link": "https://cointelegraph-ru.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Aave ограничивает депозиты в Chainlink, расширяя возможности для обёрнутого биткоина Coinbase",
-   "summary": "Aave Tracker показал, что рынок Ethereum Core может принять еще около 60 000 LINK, которые будут распределены между новыми вкладчиками и существующими заемщиками. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Coinbase подтверждает убыток в размере $87,5 млн из-за эксплойта в Рождество",
-   "summary": "Coinbase заявила, что обнаружила мошеннические депозиты в течение восьми минут и с тех пор внедрила автоматическую защиту для остановки обработки Solana.",
-   "link": "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
-  },
-  {
    "source": "CryptoPotato",
-   "title": "Россия усиливает давление на криптомайнеров новыми уголовными наказаниями",
-   "summary": "Нелегальные майнеры криптовалюты в России вскоре могут заплатить миллионы штрафов или оказаться в тюрьме, поскольку Путин вводит более жесткие правила в отрасли.",
-   "link": "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Google сообщила о краже кода двух моделей Gemini 4",
-   "summary": "Неизвестный хакер проник в облачную тестовую среду Google и скопировал код ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon. Об этом говорится в блоге компании.",
-   "link": "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4"
-  },
-  {
-   "source": "ForkLog",
-   "title": "КНДР похитила рекордные $6,3 млрд в криптовалютах",
-   "summary": "Северокорейские хакеры похитили цифровые активы на 9,3 трлн вон (~$6,3 млрд). По данным Национальной разведывательной службы Южной Кореи, этот объем ущерба стал рекордным за все время наблюдений.",
-   "link": "https://forklog.com/news/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Мнение: Сатоши Накамото майнил биткоин на PlayStation 3",
-   "summary": "В X разошлась версия о том, что Сатоши Накамото добывал первые биткоины на нескольких PlayStation 3. Вывод связали с исследованием топ-менеджера Coinbase Конора Грогана, но игровые консоли в своей работе он не упоминал.",
-   "link": "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Как выбрать сеть для USDT и почему комиссии различаются в десятки раз",
-   "summary": "Допустим, вам нужно отправить 100 USDT знакомому. Биржа предлагает на выбор несколько сетей, причем комиссии за вывод в них различаются. Самый дешевый вариант кажется очевидным, но сначала нужно выяснить, сможет ли адресат получить и использовать токены в выбранном блокчейне. В противном случае экономия может обернуться дополнительными расходами или даже потерей средств.",
-   "link": "https://incrypted.com/seti-dlya-perevoda-steyblkoinov/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Ethereum пересмотрит механизм слэшинга на фоне угроз со стороны ИИ",
-   "summary": "Разработчики Ethereum временно отключат автоматический слэшинг валидаторов за противоречивые голоса. 7 января 2027 года в 09:27 МСК (08:27 по Киеву) изменение вступит в силу в основной сети, заявили в Ethereum Foundation.",
-   "link": "https://forklog.com/news/ethereum-peresmotrit-mehanizm-sleshinga-na-fone-ugroz-so-storony-ii"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Суд США заблокировал бессрочные фьючерсы на акции на Coinbase и Kalshi. CFTC готовит апелляцию",
-   "summary": "Суд в Нью-Йорке приостановил действие разрешений CFTC на торговлю бессрочными фьючерсами на отдельные акции на Kalshi, Coinbase и Bitnomial. Регулятор должен выполнить постановление до 5 января 2027 года. Глава ведомства Майкл Селиг объявил о намерении подать апелляцию. Только на Kalshi номинальный объем торгов такими контрактами в ноябре достиг $10,75 млрд.",
-   "link": "https://incrypted.com/sud-ssha-zablokyroval-bessrochnye-fyuchersy-na-aktsyy-na-coinbase-y-kalshi-cftc-hotovyt-apellyatsyyu/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "«Я не купил ни одного токена в своей жизни»: Олег Тиньков заявил о фундаментальном недоверии к крипте",
-   "summary": "Основатель Тинькофф Банка признался, что не вложил в цифровые активы ни цента, а текущее падение биткоина и альткоинов считает закономерным.",
-   "link": "https://cointelegraph-ru.com/news/ya-ne-kupil-ni-odnogo-tokena-v-svoej-zhizni-oleg-tinkov"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Золото входит в самый сильный месяц года после падения на 33%",
-   "summary": "Январь исторически является одним из наиболее благоприятных месяцев для золота, а с 2000 года его средняя доходность в этот период составляет 3%. Драгоценный металл приближается к худшему годовому результату с 2013 года. Опрошенные Financial Times аналитики прогнозируют восстановление цены золота до $4500 за унцию к концу 2027 года.",
-   "link": "https://incrypted.com/zoloto-vkhodyt-v-samyy-sylnyy-mesyats-hoda-posle-padenyya-na-33/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Судья в США приостановил одобрение бессрочных фьючерсов на акции для Coinbase и Kalshi",
-   "summary": "Председатель CFTC Майкл Селиг заявил, что ведомство планирует обжаловать решение, затрагивающее контракты Coinbase, Bitnomial и Kalshi.",
-   "link": "https://cointelegraph-ru.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Glassnode увидела признаки возвращения спроса на биткоин",
-   "summary": "После рождественского роста почти до $50 700 биткоин откатился до $48 000, но удержался в верхней части декабрьского диапазона. Американские спотовые ETF привлекли $449 млн за три торговые сессии подряд после предыдущего оттока $1,4 млрд.",
-   "link": "https://incrypted.com/glassnode-uvydela-pryznaky-vozvrashchenyja-sprosa-na-bytkoyn/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Rigetti поставила в Индию 108-кубитный квантовый компьютер",
-   "summary": "Американская компания Rigetti Computing сообщила об установке и приемке заказчиком 108-кубитного квантового компьютера в Индии.",
-   "link": "https://forklog.com/news/rigetti-postavila-v-indiyu-108-kubitnyj-kvantovyj-kompyuter"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Binance Research подвела итоги 2026 года и проанализировала ключевые тенденции криптоиндустрии",
-   "summary": "Binance Research подготовила свой ежегодный отчет Year in Review 2026. Объем токенизированных реальных активов вырос в четыре раза — до $41,4 млрд. Сети со встроенной аудиторией увеличили долю DEX-торговли до 42%. Binance Research опубликовала ежегодный отчет Year in Review 2026, в котором проанализировала ключевые тенденции криптоиндустрии за год.",
-   "link": "https://incrypted.com/binance-research-podvela-ytohy-2026-hoda-y-proanalyzyrovala-klyuchevye-tendentsyy-kryptoyndustryy/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Почему Coinbase может понадобиться новый клиринговый центр для бессрочных фьючерсов на биткоин",
-   "summary": "Юридический иск CME может вынудить Coinbase искать нового клирингового партнера для бизнеса по торговле бессрочными фьючерсами на биткоин с кредитным плечом в США.",
-   "link": "https://cointelegraph-ru.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Олег Тиньков: Падение биткоина с хаёв доказало мою правоту",
-   "summary": "Создатель «Тинькофф Банка» предприниматель Олег Тиньков увидел в происходящем на крипторынке подтверждение правоты его давнего неверия в криптовалюты. Признанный российским властями «иноагентом» 59-летний бизнесмен в интервью признанной «иноагентом» журналистке-ютуберу Ирине Шихман рассказал о своем взгляде на крипторынок и банковское дело.",
-   "link": "https://bits.media/oleg-tinkov-padenie-bitkoina-s-khayev-dokazalo-moyu-pravotu/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Исследователь Ethereum заявил о достижении в области ИИ, которое может ослабить безопасность криптокошельков",
-   "summary": "Исследователи заявили, что разработали более быстрый метод атаки на две эллиптические кривые с использованием обычных компьютеров, однако биткоин и Ethereum непосредственной угрозе не подвергаются.",
-   "link": "https://cointelegraph-ru.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Нью-Йорк обновляет правила для стейблкоинов перед вступлением в силу GENIUS Act",
-   "summary": "Штат обновил нормативную базу, стремясь получить федеральную сертификацию для продолжения надзора за эмитентами стейблкоинов.",
-   "link": "https://cointelegraph-ru.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout"
+   "title": "21Shares отключила еще три крипто-ETF с совокупной стоимостью $16,14 млн.",
+   "summary": "21Shares сокращает свою линейку криптовалютных ETF в США, поскольку девять из 15 ее фондов в настоящее время подлежат закрытию.",
+   "link": "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/"
   }
  ],
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "российские операторы крипомиксеров пытаются оспорить экстрадицию в сша",
   "вывести эфир из стейкинга теперь можно не раньше будущего года",
   "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear",
   "circle plans quantumproof wallet registry with no guarantee of usdc recovery",
@@ -670,6 +513,7 @@
   "почему coinbase может понадобиться новый клиринговый центр для бессрочных фьючерсов на биткоин",
   "олег тиньков падение биткоина с хаёв доказало мою правоту",
   "исследователь ethereum заявил о достижении в области ии которое может ослабить безопасность криптокошельков",
-  "ньюйорк обновляет правила для стейблкоинов перед вступлением в силу genius act"
+  "ньюйорк обновляет правила для стейблкоинов перед вступлением в силу genius act",
+  "21shares pulls the plug on three more crypto etfs with combined 1614 million aum"
  ]
 }
