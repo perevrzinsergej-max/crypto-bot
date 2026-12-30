@@ -102,7 +102,8 @@
   "https://cointelegraph-ru.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798584269.961126,
   "https://cointelegraph-ru.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798586237.8237596,
   "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798588768.8789372,
-  "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/": 1798592041.6136026
+  "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/": 1798592041.6136026,
+  "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/": 1798595587.1575072
  },
  "day_items": [
   {
@@ -140,12 +141,17 @@
    "title": "Предложение Aave может подвергнуть стратегию ставок Ethereum стоимостью $139,6 млн преждевременной ликвидации",
    "summary": "План LlamaRisk снизит порог ликвидации затронутых кредитов Ethereum до 93,5%, что ниже задокументированного триггера выхода StakeWise в 94,5%. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "В ходе тестов по выявлению мошенничества Claude собирал серийные номера оборудования и информацию о VPN.",
+   "summary": "Компания заявляет, что удаляет данные устройств отдельно и будет хранить информацию, если этого требует закон. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "трамп подписал меморандум об использовании ии для защиты федеральных сетей и расширения обмена данными о кибератаках",
   "сми врачам начали платить за обучение собственных ииклонов",
   "сша ограничат экспорт технологий для создания квантовых компьютеров",
   "архитектура catqubits сократила потребность в ресурсах для квантовых вычислений в 39 раз",
@@ -545,6 +551,7 @@
   "год стейблкоинов polygon на 1 трлн последовал за поворотом к платежам",
   "strategy добавила 2 500 btc но количество биткоинов на акцию снизилось на 5",
   "кредитор solana save прекратит работу после эксплойта сославшись на риски безопасности связанные с ии",
-  "aave proposal could expose 1396 million ethereum staking strategy to premature liquidations"
+  "aave proposal could expose 1396 million ethereum staking strategy to premature liquidations",
+  "claude collected hardware serial numbers and vpn information in fraud detection tests"
  ]
 }
