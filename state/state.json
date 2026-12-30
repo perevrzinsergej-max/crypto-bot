@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392,
   "https://forklog.com/news/ai/bitkoin-majnery-zapustili-1-5-gvt-moshhnostej-dlya-ii-no-kontrakty-poka-operezhayut-vyruchku": 1798276010.0135744,
   "https://incrypted.com/strah-kvantovogo-vzloma-stoyl-bytkoynu-v-pjat-raz-bolshe-chem-potentsyalnaja-krazha-ekspert/": 1798278410.4361923,
   "https://incrypted.com/follow-the-money-1612-mln-u-web3-stavka-circle-na-variational-y-aktyvyzatsyya-akseleratorov/": 1798280767.1203504,
@@ -106,7 +105,8 @@
   "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605456.0403662,
   "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/": 1798608952.8667054,
   "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4": 1798612425.133049,
-  "https://forklog.com/news/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah": 1798617076.4594681
+  "https://forklog.com/news/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah": 1798617076.4594681,
+  "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3": 1798620382.6580403
  },
  "day_items": [
   {
@@ -186,12 +186,17 @@
    "title": "КНДР похитила рекордные $6,3 млрд в криптовалютах",
    "summary": "Северокорейские хакеры похитили цифровые активы на 9,3 трлн вон (~$6,3 млрд). По данным Национальной разведывательной службы Южной Кореи, этот объем ущерба стал рекордным за все время наблюдений.",
    "link": "https://forklog.com/news/kndr-pohitila-rekordnye-6-3-mlrd-v-kriptovalyutah"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Мнение: Сатоши Накамото майнил биткоин на PlayStation 3",
+   "summary": "В X разошлась версия о том, что Сатоши Накамото добывал первые биткоины на нескольких PlayStation 3. Вывод связали с исследованием топ-менеджера Coinbase Конора Грогана, но игровые консоли в своей работе он не упоминал.",
+   "link": "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "tether заморозила 37 млрд",
   "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt",
   "trezor says more data leaked from skladon affecting 114k customers",
   "etherscan confirms server exploitation as ethereum users await answers on data exposure",
@@ -591,6 +596,7 @@
   "coinbase подтверждает убыток в размере 875 млн изза эксплойта в рождество",
   "russia turns up the heat on crypto miners with new criminal penalties",
   "google сообщила о краже кода двух моделей gemini 4",
-  "кндр похитила рекордные 63 млрд в криптовалютах"
+  "кндр похитила рекордные 63 млрд в криптовалютах",
+  "мнение сатоши накамото майнил биткоин на playstation 3"
  ]
 }
