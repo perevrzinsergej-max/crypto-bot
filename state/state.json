@@ -105,7 +105,8 @@
   "https://cointelegraph-ru.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798598569.8765101,
   "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/": 1798601727.7328763,
   "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605456.0403662,
-  "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/": 1798608952.8667054
+  "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/": 1798608952.8667054,
+  "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4": 1798612425.133049
  },
  "day_items": [
   {
@@ -173,12 +174,17 @@
    "title": "Россия усиливает давление на криптомайнеров новыми уголовными наказаниями",
    "summary": "Нелегальные майнеры криптовалюты в России вскоре могут заплатить миллионы штрафов или оказаться в тюрьме, поскольку Путин вводит более жесткие правила в отрасли.",
    "link": "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Google сообщила о краже кода двух моделей Gemini 4",
+   "summary": "Неизвестный хакер проник в облачную тестовую среду Google и скопировал код ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon. Об этом говорится в блоге компании.",
+   "link": "https://forklog.com/news/ai/google-soobshhila-o-krazhe-koda-dvuh-modelej-gemini-4"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "bitcoins postquantum upgrade faces debate over signature safety",
   "polymarket launches nex a rebuilt exchange that places orders about 200x faster",
   "tether заморозила 37 млрд",
   "looksmaxxing influencer clavicular was about to unmask satoshi then he wasnt",
@@ -578,6 +584,7 @@
   "глава microsoft ai призвал к полному запрету самоподдерживающихся ииагентов",
   "aave restricts chainlink deposits while expanding capacity for coinbases wrapped bitcoin",
   "coinbase подтверждает убыток в размере 875 млн изза эксплойта в рождество",
-  "russia turns up the heat on crypto miners with new criminal penalties"
+  "russia turns up the heat on crypto miners with new criminal penalties",
+  "google сообщила о краже кода двух моделей gemini 4"
  ]
 }
