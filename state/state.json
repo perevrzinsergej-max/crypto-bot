@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484,
   "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656,
   "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/": 1798349269.394406,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/": 1798351769.0690055,
@@ -102,7 +101,8 @@
   "https://cointelegraph-ru.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout": 1798662392.0443785,
   "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/": 1798665065.6962688,
   "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/": 1798667481.6384454,
-  "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report": 1798669896.4181132
+  "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report": 1798669896.4181132,
+  "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/": 1798672585.6605604
  },
  "day_items": [
   {
@@ -122,12 +122,17 @@
    "title": "Трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов: СМИ",
    "summary": "Доходные ставки на Polymarket перед ударами американских военных по Кубе вновь вызвали обеспокоенность по поводу инсайдерской торговли, подчеркнув ограниченность действия нового закона.",
    "link": "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "В декабре отток Ethereum ETF упал на 85%, но все улучшение пришлось на BlackRock.",
+   "summary": "Данные Farside показывают более высокие объемы вывода средств в Fidelity, хотя фонды за пределами ETHA в целом получили деньги за десять сессий до 29 декабря. Прочтите полную историю на CryptoSlate. Узнайте, какие криптоистории имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "circle plans quantumproof wallet registry with no guarantee of usdc recovery",
   "kraken warns liquidation alerts for its new bitcoin loans may come too late",
   "rushing to quantumsafe wallets isnt worth the risk ethereum dev says",
   "the quantum selloff and whats next for crypto liquid funds",
@@ -527,6 +532,7 @@
   "ньюйорк обновляет правила для стейблкоинов перед вступлением в силу genius act",
   "21shares pulls the plug on three more crypto etfs with combined 1614 million aum",
   "satoshi nakamoto may own another 1 billion in bitcoin and 50 btc reveal why counting it is so difficult",
-  "трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов сми"
+  "трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов сми",
+  "ethereum etf outflows fell 85 in december but blackrock accounted for the entire improvement"
  ]
 }
