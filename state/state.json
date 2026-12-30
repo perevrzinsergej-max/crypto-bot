@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/fejkovye-novogodnie-korporativy-utechka-dannyh-klientov-coinbase-i-drugie-sobytiya-kiberbezopasnosti": 1798258397.827426,
   "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/": 1798261088.658265,
   "https://cointelegraph-ru.com/magazine/podarki-drugy-kriptany": 1798270228.8257256,
   "https://incrypted.com/yy-ataky-na-banky-rezko-uchastylys-ft/": 1798273447.7690392,
@@ -105,7 +104,8 @@
   "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/": 1798592041.6136026,
   "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/": 1798595587.1575072,
   "https://cointelegraph-ru.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798598569.8765101,
-  "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/": 1798601727.7328763
+  "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/": 1798601727.7328763,
+  "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": 1798605456.0403662
  },
  "day_items": [
   {
@@ -161,12 +161,17 @@
    "title": "Aave ограничивает депозиты в Chainlink, расширяя возможности для обёрнутого биткоина Coinbase",
    "summary": "Aave Tracker показал, что рынок Ethereum Core может принять еще около 60 000 LINK, которые будут распределены между новыми вкладчиками и существующими заемщиками. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Coinbase подтверждает убыток в размере $87,5 млн из-за эксплойта в Рождество",
+   "summary": "Coinbase заявила, что обнаружила мошеннические депозиты в течение восьми минут и с тех пор внедрила автоматическую защиту для остановки обработки Solana.",
+   "link": "https://cointelegraph-ru.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "архитектура catqubits сократила потребность в ресурсах для квантовых вычислений в 39 раз",
   "кыргызстанские банки срочно закрывают счета криптокомпаниям",
   "bitcoins postquantum upgrade faces debate over signature safety",
   "polymarket launches nex a rebuilt exchange that places orders about 200x faster",
@@ -566,6 +571,7 @@
   "aave proposal could expose 1396 million ethereum staking strategy to premature liquidations",
   "claude collected hardware serial numbers and vpn information in fraud detection tests",
   "глава microsoft ai призвал к полному запрету самоподдерживающихся ииагентов",
-  "aave restricts chainlink deposits while expanding capacity for coinbases wrapped bitcoin"
+  "aave restricts chainlink deposits while expanding capacity for coinbases wrapped bitcoin",
+  "coinbase подтверждает убыток в размере 875 млн изза эксплойта в рождество"
  ]
 }
