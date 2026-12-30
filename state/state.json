@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury": 1798289784.9836862,
-  "https://forklog.com/irlandiya-privlekla-predstavitelej-ripple-blackrock-i-kraken-k-razrabotke-politiki-v-sfere-tsifrovyh-aktivov": 1798292342.369598,
   "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/": 1798294517.6613965,
   "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/": 1798296673.6454504,
   "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/": 1798298702.9634612,
@@ -105,7 +103,8 @@
   "https://forklog.com/news/ethereum-peresmotrit-mehanizm-sleshinga-na-fone-ugroz-so-storony-ii": 1798626581.5862417,
   "https://incrypted.com/sud-ssha-zablokyroval-bessrochnye-fyuchersy-na-aktsyy-na-coinbase-y-kalshi-cftc-hotovyt-apellyatsyyu/": 1798629272.02799,
   "https://cointelegraph-ru.com/news/ya-ne-kupil-ni-odnogo-tokena-v-svoej-zhizni-oleg-tinkov": 1798631734.0532317,
-  "https://incrypted.com/zoloto-vkhodyt-v-samyy-sylnyy-mesyats-hoda-posle-padenyya-na-33/": 1798634483.121075
+  "https://incrypted.com/zoloto-vkhodyt-v-samyy-sylnyy-mesyats-hoda-posle-padenyya-na-33/": 1798634483.121075,
+  "https://cointelegraph-ru.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi": 1798638147.2910888
  },
  "day_items": [
   {
@@ -221,12 +220,17 @@
    "title": "Золото входит в самый сильный месяц года после падения на 33%",
    "summary": "Январь исторически является одним из наиболее благоприятных месяцев для золота, а с 2000 года его средняя доходность в этот период составляет 3%. Драгоценный металл приближается к худшему годовому результату с 2013 года. Опрошенные Financial Times аналитики прогнозируют восстановление цены золота до $4500 за унцию к концу 2027 года.",
    "link": "https://incrypted.com/zoloto-vkhodyt-v-samyy-sylnyy-mesyats-hoda-posle-padenyya-na-33/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Судья в США приостановил одобрение бессрочных фьючерсов на акции для Coinbase и Kalshi",
+   "summary": "Председатель CFTC Майкл Селиг заявил, что ведомство планирует обжаловать решение, затрагивающее контракты Coinbase, Bitnomial и Kalshi.",
+   "link": "https://cointelegraph-ru.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "утечка у службы доставки trezor затронула еще более 114 000 клиентов",
   "solana отчиталась о прогрессе в переходе на постквантовую криптографию",
   "исследователи вычислили по открытым подписям ключи от кошельков с активами на 66 млн",
   "фбр изъяло 3 млн usdt у обвиненных в связях с россией хакеров",
@@ -626,6 +630,7 @@
   "ethereum пересмотрит механизм слэшинга на фоне угроз со стороны ии",
   "суд сша заблокировал бессрочные фьючерсы на акции на coinbase и kalshi cftc готовит апелляцию",
   "я не купил ни одного токена в своей жизни олег тиньков заявил о фундаментальном недоверии к крипте",
-  "золото входит в самый сильный месяц года после падения на 33"
+  "золото входит в самый сильный месяц года после падения на 33",
+  "судья в сша приостановил одобрение бессрочных фьючерсов на акции для coinbase и kalshi"
  ]
 }
