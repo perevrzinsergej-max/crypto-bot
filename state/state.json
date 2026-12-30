@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798322327.0819335,
   "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": 1798326099.1531484,
   "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/": 1798328417.578656,
   "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/": 1798349269.394406,
@@ -102,7 +101,8 @@
   "https://cointelegraph-ru.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography": 1798659245.8558543,
   "https://cointelegraph-ru.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout": 1798662392.0443785,
   "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/": 1798665065.6962688,
-  "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/": 1798667481.6384454
+  "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/": 1798667481.6384454,
+  "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report": 1798669896.4181132
  },
  "day_items": [
   {
@@ -116,12 +116,17 @@
    "title": "Сатоши Накамото может владеть еще 1 миллиардом долларов в биткойнах, и 50 BTC раскрывают, почему их так сложно подсчитать",
    "summary": "Конор Гроган из Coinbase оценивает неизрасходованное вознаграждение Сатоши за майнинг на 20 800 BTC выше широко используемой оценки. Его аргументы в пользу отказа от одного конкретного вознаграждения в размере 50 BTC могут иметь большее значение. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов: СМИ",
+   "summary": "Доходные ставки на Polymarket перед ударами американских военных по Кубе вновь вызвали обеспокоенность по поводу инсайдерской торговли, подчеркнув ограниченность действия нового закона.",
+   "link": "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "nearly 20 million xrp left franklin templetons etf holdings and their destination remains unclear",
   "circle plans quantumproof wallet registry with no guarantee of usdc recovery",
   "kraken warns liquidation alerts for its new bitcoin loans may come too late",
   "rushing to quantumsafe wallets isnt worth the risk ethereum dev says",
@@ -521,6 +526,7 @@
   "исследователь ethereum заявил о достижении в области ии которое может ослабить безопасность криптокошельков",
   "ньюйорк обновляет правила для стейблкоинов перед вступлением в силу genius act",
   "21shares pulls the plug on three more crypto etfs with combined 1614 million aum",
-  "satoshi nakamoto may own another 1 billion in bitcoin and 50 btc reveal why counting it is so difficult"
+  "satoshi nakamoto may own another 1 billion in bitcoin and 50 btc reveal why counting it is so difficult",
+  "трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов сми"
  ]
 }
