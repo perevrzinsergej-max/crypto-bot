@@ -103,7 +103,8 @@
   "https://cointelegraph-ru.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798586237.8237596,
   "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798588768.8789372,
   "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/": 1798592041.6136026,
-  "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/": 1798595587.1575072
+  "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/": 1798595587.1575072,
+  "https://cointelegraph-ru.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents": 1798598569.8765101
  },
  "day_items": [
   {
@@ -147,12 +148,17 @@
    "title": "В ходе тестов по выявлению мошенничества Claude собирал серийные номера оборудования и информацию о VPN.",
    "summary": "Компания заявляет, что удаляет данные устройств отдельно и будет хранить информацию, если этого требует закон. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, на что обратить внимание в будущем. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Глава Microsoft AI призвал к «полному запрету» самоподдерживающихся ИИ-агентов",
+   "summary": "Мустафа Сулейман прогнозирует, что в 2027 году ИИ-агенты смогут управлять целыми компаниями, самостоятельно зарабатывать себе на жизнь и покупать ресурсы, необходимые для поддержания собственной работы.",
+   "link": "https://cointelegraph-ru.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "сми врачам начали платить за обучение собственных ииклонов",
   "сша ограничат экспорт технологий для создания квантовых компьютеров",
   "архитектура catqubits сократила потребность в ресурсах для квантовых вычислений в 39 раз",
   "кыргызстанские банки срочно закрывают счета криптокомпаниям",
@@ -552,6 +558,7 @@
   "strategy добавила 2 500 btc но количество биткоинов на акцию снизилось на 5",
   "кредитор solana save прекратит работу после эксплойта сославшись на риски безопасности связанные с ии",
   "aave proposal could expose 1396 million ethereum staking strategy to premature liquidations",
-  "claude collected hardware serial numbers and vpn information in fraud detection tests"
+  "claude collected hardware serial numbers and vpn information in fraud detection tests",
+  "глава microsoft ai призвал к полному запрету самоподдерживающихся ииагентов"
  ]
 }
