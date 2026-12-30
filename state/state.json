@@ -101,7 +101,8 @@
   "https://cointelegraph-ru.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": 1798581848.0682955,
   "https://cointelegraph-ru.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798584269.961126,
   "https://cointelegraph-ru.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798586237.8237596,
-  "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798588768.8789372
+  "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798588768.8789372,
+  "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/": 1798592041.6136026
  },
  "day_items": [
   {
@@ -133,12 +134,17 @@
    "title": "Кредитор Solana Save прекратит работу после эксплойта, сославшись на риски безопасности, связанные с ИИ",
    "summary": "Save сворачивает деятельность после более чем пяти лет работы из-за эксплойта на сумму $10 000, затронувшего три его кредитных пула.",
    "link": "https://cointelegraph-ru.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Предложение Aave может подвергнуть стратегию ставок Ethereum стоимостью $139,6 млн преждевременной ликвидации",
+   "summary": "План LlamaRisk снизит порог ликвидации затронутых кредитов Ethereum до 93,5%, что ниже задокументированного триггера выхода StakeWise в 94,5%. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/"
   }
  ],
  "day": "2026-12-30",
  "last_digest": "2026-12-29",
  "posted_titles": [
-  "глава bitgo предупредил о рисках постквантовых подписей для биткоина",
   "трамп подписал меморандум об использовании ии для защиты федеральных сетей и расширения обмена данными о кибератаках",
   "сми врачам начали платить за обучение собственных ииклонов",
   "сша ограничат экспорт технологий для создания квантовых компьютеров",
@@ -538,6 +544,7 @@
   "ликвидаторы bitmart и основатель биржи спорят изза несанкционированных переводов криптовалюты",
   "год стейблкоинов polygon на 1 трлн последовал за поворотом к платежам",
   "strategy добавила 2 500 btc но количество биткоинов на акцию снизилось на 5",
-  "кредитор solana save прекратит работу после эксплойта сославшись на риски безопасности связанные с ии"
+  "кредитор solana save прекратит работу после эксплойта сославшись на риски безопасности связанные с ии",
+  "aave proposal could expose 1396 million ethereum staking strategy to premature liquidations"
  ]
 }
