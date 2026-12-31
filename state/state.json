@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/": 1798409704.8185997,
   "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413848.0691767,
   "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157,
   "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798426092.423349,
@@ -99,7 +98,8 @@
   "https://incrypted.com/summary-2026-incrypted/": 1798743308.5219188,
   "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": 1798745829.9107082,
   "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/": 1798751113.6422021,
-  "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/": 1798753531.6249
+  "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/": 1798753531.6249,
+  "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/": 1798756131.0501785
  },
  "day_items": [
   {
@@ -113,12 +113,17 @@
    "title": "Виталик Бутерин подробно рассказал о плане перевода кошельков Ethereum на квантовобезопасные ключи за одну транзакцию",
    "summary": "Переключатель навсегда отключает старый ключ кошелька, но только на одной цепочке. В текущем тексте EIP-8141 говорится, что ключ по-прежнему контролирует тот же адрес в других цепочках.",
    "link": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Адам Бэк хочет, чтобы Биткойн защищал небольшие активы, как если бы они могли стать состояниями",
+   "summary": "Бэк говорит, что дополнительная защита может дать владельцам время для переключения, если алгоритм ослабнет, а их ключи будут вне досягаемости. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "у спрятавшего ферму на своем участке майнера отобрали asic и деньги",
   "в грузии снижают налог для избранных криптокомпаний",
   "bitcoin mining could make a comeback as ai economics shift schwab strategist",
   "sec clarifies certain lending pools fall outside securities registration requirements",
@@ -518,6 +523,7 @@
   "итоги 2026 года в материалах incrypted",
   "новогодние обещания криптоиндустрии что лидеры отрасли хотят увидеть в 2027 году",
   "coinbase can put bitcoin purchase costs on your tax form without reporting them to the irs",
-  "vitalik buterin details plan to move ethereum wallets to quantumsafe keys in one transaction"
+  "vitalik buterin details plan to move ethereum wallets to quantumsafe keys in one transaction",
+  "adam back wants bitcoin to protect small holdings as if they could become fortunes"
  ]
 }
