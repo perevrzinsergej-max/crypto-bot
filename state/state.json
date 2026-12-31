@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/": 1798365916.5083401,
   "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216,
   "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237,
   "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/": 1798372767.2810023,
@@ -104,7 +103,8 @@
   "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god": 1798698984.9046502,
   "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok": 1798703614.8195798,
   "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati": 1798706685.640131,
-  "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov": 1798709806.5655894
+  "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov": 1798709806.5655894,
+  "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki": 1798713098.8878956
  },
  "day_items": [
   {
@@ -184,12 +184,17 @@
    "title": "СМИ указали на зависимость Китая от зарубежных технологий в производстве чипов",
    "summary": "Китай наращивает усилия по созданию собственной полупроводниковой отрасли, однако пока не может полностью отказаться от иностранных технологий. Зависимость сохраняется как на этапе проектирования микросхем с помощью искусственного интеллекта, так и при их производстве.",
    "link": "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Биткоин-кошелек Bither прекратит работу после более чем десяти лет разработки",
+   "summary": "Команда биткоин-кошелька Bither объявила о прекращении его работы, выпуска обновлений и технического обслуживания с 1 января 2027 года. Разработчики объяснили решение изменениями в инфраструктуре сети и ростом затрат на обеспечение безопасности в эпоху ИИ.",
+   "link": "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "страховщики оценят квантовые риски при продлении полисов криптобизнесу",
   "metaplanet перевела на coinbase биткоины на 381 млн",
   "gemini допустила продажу биткоинов для выполнения обязательств перед инвесторами",
   "anthropic openai и meta раскрыли схему вербовки иностранцев в армию рф для войны против украины с помощью ии",
@@ -589,6 +594,7 @@
   "цена легализации как российский крипторынок входит в 2027 год",
   "nyt spacex больше года использовала claude для обучения чатбота grok",
   "китайский конкурент nvidia представил видеокарты с 96 гб и 192 гб памяти",
-  "сми указали на зависимость китая от зарубежных технологий в производстве чипов"
+  "сми указали на зависимость китая от зарубежных технологий в производстве чипов",
+  "биткоинкошелек bither прекратит работу после более чем десяти лет разработки"
  ]
 }
