@@ -100,7 +100,8 @@
   "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/": 1798731907.8439362,
   "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026": 1798734699.5721312,
   "https://cointelegraph-ru.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk": 1798738069.271269,
-  "https://cointelegraph-ru.com/features/kakim-byl-2026-god-dlya-kripty-i-chto-nas-zhdet-v-2027-m": 1798740554.1976154
+  "https://cointelegraph-ru.com/features/kakim-byl-2026-god-dlya-kripty-i-chto-nas-zhdet-v-2027-m": 1798740554.1976154,
+  "https://incrypted.com/summary-2026-incrypted/": 1798743308.5219188
  },
  "day_items": [
   {
@@ -240,6 +241,12 @@
    "title": "Каким был 2026 год для крипты и что нас ждет в 2027-м",
    "summary": "Уходящий год перекроил крипторынок. Индустрия пережила рекордные взломы, появление правил в России, рекордные оттоки из ETF и закрытие целых экосистем. Мы собрали выводы наших экспертов и ориентиры на новый год.",
    "link": "https://cointelegraph-ru.com/features/kakim-byl-2026-god-dlya-kripty-i-chto-nas-zhdet-v-2027-m"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Итоги 2026 года в материалах Incrypted",
+   "summary": "Все, что было важным и актуальным в 2026 году, собрали на одной странице.",
+   "link": "https://incrypted.com/summary-2026-incrypted/"
   }
  ],
  "day": "2026-12-31",
@@ -644,6 +651,7 @@
   "1800 weekly surge why is this altcoin exploding and what are traders doing",
   "how ai and quantum fears crashed bitcoin in 2026",
   "исследователь ethereum призвал вывести средства из протоколов конфиденциальности предупредив об угрозе для 500 млн",
-  "каким был 2026 год для крипты и что нас ждет в 2027м"
+  "каким был 2026 год для крипты и что нас ждет в 2027м",
+  "итоги 2026 года в материалах incrypted"
  ]
 }
