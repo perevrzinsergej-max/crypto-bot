@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/medvezhyy-rynok-bytkoyna-stal-samym-dolhym-v-ystoryy-aktyva/": 1798381014.144373,
   "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/": 1798383563.3677967,
   "https://forklog.com/news/itogi-nedeli-bitkoin-vernulsya-k-50-000-v-ukraine-podpisali-zakon-o-kriptovalyutah": 1798385401.0497336,
   "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/": 1798387519.9324975,
@@ -103,7 +102,8 @@
   "https://incrypted.com/three-questions-2027/": 1798716510.1594036,
   "https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash": 1798719009.3953254,
   "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd": 1798722180.7689528,
-  "https://cointelegraph-ru.com/news/bittensor-exploit-points-serial-hacker-19-incidents": 1798725986.162326
+  "https://cointelegraph-ru.com/news/bittensor-exploit-points-serial-hacker-19-incidents": 1798725986.162326,
+  "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087": 1798729139.1234975
  },
  "day_items": [
   {
@@ -213,12 +213,17 @@
    "title": "Серийный хакер? Кошельки атакующего Bittensor связаны с 19 инцидентами",
    "summary": "Arisk отследила средства до кошельков, связанных с 19 инцидентами начиная с сентября; доходы от более ранних эксплойтов помогали финансировать последующие атаки.",
    "link": "https://cointelegraph-ru.com/news/bittensor-exploit-points-serial-hacker-19-incidents"
+  },
+  {
+   "source": "The Block",
+   "title": "Поддельное Android-приложение VPN дает хакерам доступ к закрытым ключам криптокошелька: Касперский",
+   "summary": "«Лаборатория Касперского» заявила, что обнаружила бэкдор Android, замаскированный под VPN-приложение, которое может позволить хакерам украсть ключи криптокошелька.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "пентагон запросил 50 млрд на вычислительные мощности для ии",
   "certik призвала защитить биткоины от квантовых атак",
   "майнер hut 8 переместил биткоины на 213 млн из кредитного залога что известно",
   "initia остановила блокчейн после третьего взлома за два месяца",
@@ -618,6 +623,7 @@
   "три вопроса к будущемукакой будет криптоиндустрияв 2027 году",
   "джастин дрейк в третий раз за месяц призвал вывести средства из tornado cash",
   "в камбодже задержали северокорейца по делу о криптооперациях на 12 млрд",
-  "серийный хакер кошельки атакующего bittensor связаны с 19 инцидентами"
+  "серийный хакер кошельки атакующего bittensor связаны с 19 инцидентами",
+  "fake android vpn app gives hackers access to crypto wallet private keys kaspersky"
  ]
 }
