@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114,
-  "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": 1798392258.6794667,
   "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/": 1798394230.263335,
   "https://cointelegraph-ru.com/magazine/the-10b-question-where-crypto-safe-after-2026": 1798396308.923301,
   "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/": 1798399302.045729,
@@ -102,7 +100,8 @@
   "https://cointelegraph-ru.com/news/bittensor-exploit-points-serial-hacker-19-incidents": 1798725986.162326,
   "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087": 1798729139.1234975,
   "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/": 1798731907.8439362,
-  "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026": 1798734699.5721312
+  "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026": 1798734699.5721312,
+  "https://cointelegraph-ru.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk": 1798738069.271269
  },
  "day_items": [
   {
@@ -230,12 +229,17 @@
    "title": "Как искусственный интеллект и квантовые страхи обрушили биткойн в 2026 году",
    "summary": "За одну неделю декабря предупреждение правительства и расплывчатое раскрытие информации лабораториями искусственного интеллекта опустили биткойн ниже 50 000 долларов. Вот что произошло, что на самом деле находится под угрозой и что будет дальше.",
    "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Исследователь Ethereum призвал вывести средства из протоколов конфиденциальности, предупредив об угрозе для $500 млн",
+   "summary": "Джастин Дрейк предупредил, что пулы, использующие эллиптическую кривую BN254, могут быть опустошены за несколько дней или недель, хотя не предоставил публично проверяемых доказательств.",
+   "link": "https://cointelegraph-ru.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "initia остановила блокчейн после третьего взлома за два месяца",
   "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей",
   "убытки strategy от вложений в биткоин превысили капитализацию компании",
   "us justice department hit by aipowered hackers exploiting microsoft flaw",
@@ -635,6 +639,7 @@
   "серийный хакер кошельки атакующего bittensor связаны с 19 инцидентами",
   "fake android vpn app gives hackers access to crypto wallet private keys kaspersky",
   "1800 weekly surge why is this altcoin exploding and what are traders doing",
-  "how ai and quantum fears crashed bitcoin in 2026"
+  "how ai and quantum fears crashed bitcoin in 2026",
+  "исследователь ethereum призвал вывести средства из протоколов конфиденциальности предупредив об угрозе для 500 млн"
  ]
 }
