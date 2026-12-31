@@ -99,7 +99,8 @@
   "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": 1798745829.9107082,
   "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/": 1798751113.6422021,
   "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/": 1798753531.6249,
-  "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/": 1798756131.0501785
+  "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/": 1798756131.0501785,
+  "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/": 1798758454.812558
  },
  "day_items": [
   {
@@ -119,12 +120,17 @@
    "title": "Адам Бэк хочет, чтобы Биткойн защищал небольшие активы, как если бы они могли стать состояниями",
    "summary": "Бэк говорит, что дополнительная защита может дать владельцам время для переключения, если алгоритм ослабнет, а их ключи будут вне досягаемости. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Биржам в Иране теперь грозит обязательное лицензирование Центрального банка",
+   "summary": "После нескольких месяцев регуляторного вмешательства Иран продвигается вперед в области обязательного лицензирования криптовалютных бирж, работающих в пределах его границ.",
+   "link": "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "в грузии снижают налог для избранных криптокомпаний",
   "bitcoin mining could make a comeback as ai economics shift schwab strategist",
   "sec clarifies certain lending pools fall outside securities registration requirements",
   "cftc plan for leveraged crypto trading wins coinbase support",
@@ -524,6 +530,7 @@
   "новогодние обещания криптоиндустрии что лидеры отрасли хотят увидеть в 2027 году",
   "coinbase can put bitcoin purchase costs on your tax form without reporting them to the irs",
   "vitalik buterin details plan to move ethereum wallets to quantumsafe keys in one transaction",
-  "adam back wants bitcoin to protect small holdings as if they could become fortunes"
+  "adam back wants bitcoin to protect small holdings as if they could become fortunes",
+  "exchanges in iran now face mandatory central bank licensing"
  ]
 }
