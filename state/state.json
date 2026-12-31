@@ -104,7 +104,8 @@
   "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/": 1798672585.6605604,
   "https://cointelegraph-ru.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances": 1798675111.2332513,
   "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/": 1798681883.255481,
-  "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": 1798684939.9122367
+  "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": 1798684939.9122367,
+  "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/": 1798688013.8278694
  },
  "day_items": [
   {
@@ -148,12 +149,17 @@
    "title": "Биткоин ненадолго превысил $51 тыс. после ликвидации шортов по BTC на $350 млн",
    "summary": "Ранний рост биткоина в четверг произошел на фоне событий в сфере квантовой безопасности и жесткой риторики в протоколе заседания ФРС.",
    "link": "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Фонды с кредитным плечом увеличили чистую медвежью подверженность XRP почти до 46 миллионов токенов.",
+   "summary": "Компенсирующие позиции по контрактным месяцам составили 63% прироста накануне истечения рождественских сроков. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "kalshi agrees to pay 150000 to settle michigan contempt motion as sports betting lawsuit continues",
   "crypto insurers could scrutinize postquantum plans at next renewals",
   "from 80 drawdown to potential 10 analyst maps xrps multiyear roadmap",
   "ethereum futures buying on binance plunges 50 to a four month low",
@@ -553,6 +559,7 @@
   "ethereum etf outflows fell 85 in december but blackrock accounted for the entire improvement",
   "агентства сша назвали криптографические алгоритмы которым угрожают достижения ии",
   "zcash and near captured 97 of december trading among 11 new us altcoin etfs",
-  "биткоин ненадолго превысил 51 тыс после ликвидации шортов по btc на 350 млн"
+  "биткоин ненадолго превысил 51 тыс после ликвидации шортов по btc на 350 млн",
+  "leveraged funds increased their net bearish xrp exposure to nearly 46 million tokens"
  ]
 }
