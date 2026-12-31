@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/": 1798355006.1181,
   "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln": 1798358336.3811126,
   "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda": 1798360867.3625891,
   "https://incrypted.com/paribu-opublykovala-otchet-o-vzlome/": 1798363131.2490587,
@@ -105,7 +104,8 @@
   "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": 1798684939.9122367,
   "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/": 1798688013.8278694,
   "https://cointelegraph-ru.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning": 1798695295.0754468,
-  "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god": 1798698984.9046502
+  "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god": 1798698984.9046502,
+  "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok": 1798703614.8195798
  },
  "day_items": [
   {
@@ -167,12 +167,17 @@
    "title": "Цена легализации: как российский крипторынок входит в 2027 год",
    "summary": "ForkLog разобрался, как сейчас устроен российский крипторынок, что изменилось для инвесторов и почему привычный P2P-обмен вскоре окажется вне закона.",
    "link": "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god"
+  },
+  {
+   "source": "ForkLog",
+   "title": "NYT: SpaceX больше года использовала Claude для обучения чат-бота Grok",
+   "summary": "Инженеры SpaceX больше года использовали ИИ-модели Anthropic для обучения конкурирующего чат-бота Grok. Об этом сообщила The New York Times со ссылкой на нынешних и бывших сотрудников компании.",
+   "link": "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "ethereum futures buying on binance plunges 50 to a four month low",
   "anthropic обнаружила случаи сокрытия ошибок моделями claude",
   "разработчики ethereum предупредили о рисках перехода на постквантовые кошельки",
   "страховщики оценят квантовые риски при продлении полисов криптобизнесу",
@@ -572,6 +577,7 @@
   "биткоин ненадолго превысил 51 тыс после ликвидации шортов по btc на 350 млн",
   "leveraged funds increased their net bearish xrp exposure to nearly 46 million tokens",
   "разработчик биткоина отстаивает компромисс waystone несмотря на предупреждение анб",
-  "цена легализации как российский крипторынок входит в 2027 год"
+  "цена легализации как российский крипторынок входит в 2027 год",
+  "nyt spacex больше года использовала claude для обучения чатбота grok"
  ]
 }
