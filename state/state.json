@@ -1,8 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/news/ripple/xrp-deposits-binance-tracking-gap/": 1798401526.7071235,
-  "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/": 1798403409.7345898,
-  "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/": 1798405495.7808795,
   "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798407708.792414,
   "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/": 1798409704.8185997,
   "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413848.0691767,
@@ -101,164 +98,20 @@
   "https://cointelegraph-ru.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk": 1798738069.271269,
   "https://cointelegraph-ru.com/features/kakim-byl-2026-god-dlya-kripty-i-chto-nas-zhdet-v-2027-m": 1798740554.1976154,
   "https://incrypted.com/summary-2026-incrypted/": 1798743308.5219188,
-  "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": 1798745829.9107082
+  "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": 1798745829.9107082,
+  "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/": 1798751113.6422021
  },
  "day_items": [
   {
-   "source": "CryptoPotato",
-   "title": "21Shares отключила еще три крипто-ETF с совокупной стоимостью $16,14 млн.",
-   "summary": "21Shares сокращает свою линейку криптовалютных ETF в США, поскольку девять из 15 ее фондов в настоящее время подлежат закрытию.",
-   "link": "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/"
-  },
-  {
    "source": "CryptoSlate",
-   "title": "Сатоши Накамото может владеть еще 1 миллиардом долларов в биткойнах, и 50 BTC раскрывают, почему их так сложно подсчитать",
-   "summary": "Конор Гроган из Coinbase оценивает неизрасходованное вознаграждение Сатоши за майнинг на 20 800 BTC выше широко используемой оценки. Его аргументы в пользу отказа от одного конкретного вознаграждения в размере 50 BTC могут иметь большее значение. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов: СМИ",
-   "summary": "Доходные ставки на Polymarket перед ударами американских военных по Кубе вновь вызвали обеспокоенность по поводу инсайдерской торговли, подчеркнув ограниченность действия нового закона.",
-   "link": "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "В декабре отток Ethereum ETF упал на 85%, но все улучшение пришлось на BlackRock.",
-   "summary": "Данные Farside показывают более высокие объемы вывода средств в Fidelity, хотя фонды за пределами ETHA в целом получили деньги за десять сессий до 29 декабря. Прочтите полную историю на CryptoSlate. Узнайте, какие криптоистории имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Агентства США назвали криптографические алгоритмы, которым угрожают достижения ИИ",
-   "summary": "Пять агентств призвали ускорить переход от уязвимой криптографии после математических открытий, сделанных лабораториями ИИ.",
-   "link": "https://cointelegraph-ru.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Zcash и NEAR составили 97% от объёма торгов 11 новыми ETF на альткоины в США в декабре",
-   "summary": "По оценкам CryptoSlate, в течение 20 торговых сессий с 1 по 29 декабря средний дневной оборот шести фондов составлял менее 100 000 долларов США. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Биткоин ненадолго превысил $51 тыс. после ликвидации шортов по BTC на $350 млн",
-   "summary": "Ранний рост биткоина в четверг произошел на фоне событий в сфере квантовой безопасности и жесткой риторики в протоколе заседания ФРС.",
-   "link": "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Фонды с кредитным плечом увеличили чистую медвежью подверженность XRP почти до 46 миллионов токенов.",
-   "summary": "Компенсирующие позиции по контрактным месяцам составили 63% прироста накануне истечения рождественских сроков. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Разработчик биткоина отстаивает компромисс Waystone, несмотря на предупреждение АНБ",
-   "summary": "Мэтт Коралло считает, что новым биткоин-кошелькам не следует полагаться исключительно на secp256k1, даже несмотря на то, что обновлённое предложение Waystone допускает этот вариант как самостоятельный.",
-   "link": "https://cointelegraph-ru.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Цена легализации: как российский крипторынок входит в 2027 год",
-   "summary": "ForkLog разобрался, как сейчас устроен российский крипторынок, что изменилось для инвесторов и почему привычный P2P-обмен вскоре окажется вне закона.",
-   "link": "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god"
-  },
-  {
-   "source": "ForkLog",
-   "title": "NYT: SpaceX больше года использовала Claude для обучения чат-бота Grok",
-   "summary": "Инженеры SpaceX больше года использовали ИИ-модели Anthropic для обучения конкурирующего чат-бота Grok. Об этом сообщила The New York Times со ссылкой на нынешних и бывших сотрудников компании.",
-   "link": "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Китайский конкурент Nvidia представил видеокарты с 96 ГБ и 192 ГБ памяти",
-   "summary": "29 декабря на конференции MUSA в Пекине китайская компания Moore Threads представила игровую видеокарту MTT S180 и профессиональную MTT X500. Обе новинки поддерживают локальный запуск ИИ-моделей.",
-   "link": "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati"
-  },
-  {
-   "source": "ForkLog",
-   "title": "СМИ указали на зависимость Китая от зарубежных технологий в производстве чипов",
-   "summary": "Китай наращивает усилия по созданию собственной полупроводниковой отрасли, однако пока не может полностью отказаться от иностранных технологий. Зависимость сохраняется как на этапе проектирования микросхем с помощью искусственного интеллекта, так и при их производстве.",
-   "link": "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Биткоин-кошелек Bither прекратит работу после более чем десяти лет разработки",
-   "summary": "Команда биткоин-кошелька Bither объявила о прекращении его работы, выпуска обновлений и технического обслуживания с 1 января 2027 года. Разработчики объяснили решение изменениями в инфраструктуре сети и ростом затрат на обеспечение безопасности в эпоху ИИ.",
-   "link": "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Три вопроса к будущему:какой будет криптоиндустрияв 2027 году",
-   "summary": "Редакция Incrypted обратилась к представителям индустрии с тремя вопросами: какие тренды будут определять ее развитие, какие нарративы рынок переоценивает или недооценивает и к каким вызовам предстоит готовиться в ближайший год.",
-   "link": "https://incrypted.com/three-questions-2027/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Джастин Дрейк в третий раз за месяц призвал вывести средства из Tornado Cash",
-   "summary": "Исследователь Ethereum Foundation Джастин Дрейк вновь призвал пользователей Tornado Cash, RAILGUN и Privacy Pools вывести средства из-за угрозы взлома. Он назвал использующие BN254 пулы «бомбами замедленного действия», которые злоумышленники могут опустошить «в ближайшие дни или недели».",
-   "link": "https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash"
-  },
-  {
-   "source": "ForkLog",
-   "title": "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
-   "summary": "В Камбодже поместили под предварительное заключение 25-летнего гражданина КНДР Тонг Кан Река, обвиняемого в организации онлайн-мошенничества и отмывании денег. По данным суда, за год и семь месяцев он провел 1154 криптовалютные транзакции на общую сумму около $1,21 млрд. По версии следствия, схема была нацелена на инвесторов из США и Канады.",
-   "link": "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Серийный хакер? Кошельки атакующего Bittensor связаны с 19 инцидентами",
-   "summary": "Arisk отследила средства до кошельков, связанных с 19 инцидентами начиная с сентября; доходы от более ранних эксплойтов помогали финансировать последующие атаки.",
-   "link": "https://cointelegraph-ru.com/news/bittensor-exploit-points-serial-hacker-19-incidents"
-  },
-  {
-   "source": "The Block",
-   "title": "Поддельное Android-приложение VPN дает хакерам доступ к закрытым ключам криптокошелька: Касперский",
-   "summary": "«Лаборатория Касперского» заявила, что обнаружила бэкдор Android, замаскированный под VPN-приложение, которое может позволить хакерам украсть ключи криптокошелька.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Еженедельный всплеск на 1800%: почему этот альткоин стремительно растет и что делают трейдеры?",
-   "summary": "MAGMA, несомненно, была выдающимся лидером среди 100 лучших криптовалют за последнюю неделю.",
-   "link": "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Как искусственный интеллект и квантовые страхи обрушили биткойн в 2026 году",
-   "summary": "За одну неделю декабря предупреждение правительства и расплывчатое раскрытие информации лабораториями искусственного интеллекта опустили биткойн ниже 50 000 долларов. Вот что произошло, что на самом деле находится под угрозой и что будет дальше.",
-   "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Исследователь Ethereum призвал вывести средства из протоколов конфиденциальности, предупредив об угрозе для $500 млн",
-   "summary": "Джастин Дрейк предупредил, что пулы, использующие эллиптическую кривую BN254, могут быть опустошены за несколько дней или недель, хотя не предоставил публично проверяемых доказательств.",
-   "link": "https://cointelegraph-ru.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Каким был 2026 год для крипты и что нас ждет в 2027-м",
-   "summary": "Уходящий год перекроил крипторынок. Индустрия пережила рекордные взломы, появление правил в России, рекордные оттоки из ETF и закрытие целых экосистем. Мы собрали выводы наших экспертов и ориентиры на новый год.",
-   "link": "https://cointelegraph-ru.com/features/kakim-byl-2026-god-dlya-kripty-i-chto-nas-zhdet-v-2027-m"
-  },
-  {
-   "source": "Incrypted",
-   "title": "Итоги 2026 года в материалах Incrypted",
-   "summary": "Все, что было важным и актуальным в 2026 году, собрали на одной странице.",
-   "link": "https://incrypted.com/summary-2026-incrypted/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Новогодние обещания криптоиндустрии: что лидеры отрасли хотят увидеть в 2027 году",
-   "summary": "От превращения стейблкоинов в часть повседневной жизни до подготовки блокчейнов к квантовым вычислениям — руководители криптоиндустрии делятся приоритетами на предстоящий год.",
-   "link": "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027"
+   "title": "Coinbase может указать затраты на покупку биткойнов в вашей налоговой форме, не сообщая о них в IRS.",
+   "summary": "Coinbase сообщает, что клиенты из США могут добавить недостающие расходы к 31 декабря для своей собственной копии. Биржа по-прежнему сообщает о выручке от продажи. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
   }
  ],
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "robinhood seeks occ national trust bank charter to provide crypto custody",
   "уход биткоина с бирж поставил рекорд года",
   "у спрятавшего ферму на своем участке майнера отобрали asic и деньги",
   "в грузии снижают налог для избранных криптокомпаний",
@@ -658,6 +511,7 @@
   "исследователь ethereum призвал вывести средства из протоколов конфиденциальности предупредив об угрозе для 500 млн",
   "каким был 2026 год для крипты и что нас ждет в 2027м",
   "итоги 2026 года в материалах incrypted",
-  "новогодние обещания криптоиндустрии что лидеры отрасли хотят увидеть в 2027 году"
+  "новогодние обещания криптоиндустрии что лидеры отрасли хотят увидеть в 2027 году",
+  "coinbase can put bitcoin purchase costs on your tax form without reporting them to the irs"
  ]
 }
