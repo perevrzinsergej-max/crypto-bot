@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/": 1798349269.394406,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/": 1798351769.0690055,
   "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/": 1798355006.1181,
   "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln": 1798358336.3811126,
@@ -105,7 +104,8 @@
   "https://cointelegraph-ru.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances": 1798675111.2332513,
   "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/": 1798681883.255481,
   "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": 1798684939.9122367,
-  "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/": 1798688013.8278694
+  "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/": 1798688013.8278694,
+  "https://cointelegraph-ru.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning": 1798695295.0754468
  },
  "day_items": [
   {
@@ -155,6 +155,12 @@
    "title": "Фонды с кредитным плечом увеличили чистую медвежью подверженность XRP почти до 46 миллионов токенов.",
    "summary": "Компенсирующие позиции по контрактным месяцам составили 63% прироста накануне истечения рождественских сроков. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Разработчик биткоина отстаивает компромисс Waystone, несмотря на предупреждение АНБ",
+   "summary": "Мэтт Коралло считает, что новым биткоин-кошелькам не следует полагаться исключительно на secp256k1, даже несмотря на то, что обновлённое предложение Waystone допускает этот вариант как самостоятельный.",
+   "link": "https://cointelegraph-ru.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
   }
  ],
  "day": "2026-12-31",
@@ -559,6 +565,7 @@
   "агентства сша назвали криптографические алгоритмы которым угрожают достижения ии",
   "zcash and near captured 97 of december trading among 11 new us altcoin etfs",
   "биткоин ненадолго превысил 51 тыс после ликвидации шортов по btc на 350 млн",
-  "leveraged funds increased their net bearish xrp exposure to nearly 46 million tokens"
+  "leveraged funds increased their net bearish xrp exposure to nearly 46 million tokens",
+  "разработчик биткоина отстаивает компромисс waystone несмотря на предупреждение анб"
  ]
 }
