@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/": 1798387519.9324975,
   "https://www.newsbtc.com/altcoin-news/zcash-price-rally-shielded-balances/": 1798389946.0128114,
   "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": 1798392258.6794667,
   "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/": 1798394230.263335,
@@ -102,7 +101,8 @@
   "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd": 1798722180.7689528,
   "https://cointelegraph-ru.com/news/bittensor-exploit-points-serial-hacker-19-incidents": 1798725986.162326,
   "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087": 1798729139.1234975,
-  "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/": 1798731907.8439362
+  "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/": 1798731907.8439362,
+  "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026": 1798734699.5721312
  },
  "day_items": [
   {
@@ -224,12 +224,17 @@
    "title": "Еженедельный всплеск на 1800%: почему этот альткоин стремительно растет и что делают трейдеры?",
    "summary": "MAGMA, несомненно, была выдающимся лидером среди 100 лучших криптовалют за последнюю неделю.",
    "link": "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Как искусственный интеллект и квантовые страхи обрушили биткойн в 2026 году",
+   "summary": "За одну неделю декабря предупреждение правительства и расплывчатое раскрытие информации лабораториями искусственного интеллекта опустили биткойн ниже 50 000 долларов. Вот что произошло, что на самом деле находится под угрозой и что будет дальше.",
+   "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "майнер hut 8 переместил биткоины на 213 млн из кредитного залога что известно",
   "initia остановила блокчейн после третьего взлома за два месяца",
   "четыре штата сша подали иск против openai и других иикомпаний с требованием остановить разработку новых моделей",
   "убытки strategy от вложений в биткоин превысили капитализацию компании",
@@ -629,6 +634,7 @@
   "в камбодже задержали северокорейца по делу о криптооперациях на 12 млрд",
   "серийный хакер кошельки атакующего bittensor связаны с 19 инцидентами",
   "fake android vpn app gives hackers access to crypto wallet private keys kaspersky",
-  "1800 weekly surge why is this altcoin exploding and what are traders doing"
+  "1800 weekly surge why is this altcoin exploding and what are traders doing",
+  "how ai and quantum fears crashed bitcoin in 2026"
  ]
 }
