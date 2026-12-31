@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216,
-  "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/": 1798370609.188237,
   "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/": 1798372767.2810023,
   "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/": 1798375547.1688716,
   "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/": 1798378795.2756462,
@@ -104,7 +102,8 @@
   "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok": 1798703614.8195798,
   "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati": 1798706685.640131,
   "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov": 1798709806.5655894,
-  "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki": 1798713098.8878956
+  "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki": 1798713098.8878956,
+  "https://incrypted.com/three-questions-2027/": 1798716510.1594036
  },
  "day_items": [
   {
@@ -190,12 +189,17 @@
    "title": "Биткоин-кошелек Bither прекратит работу после более чем десяти лет разработки",
    "summary": "Команда биткоин-кошелька Bither объявила о прекращении его работы, выпуска обновлений и технического обслуживания с 1 января 2027 года. Разработчики объяснили решение изменениями в инфраструктуре сети и ростом затрат на обеспечение безопасности в эпоху ИИ.",
    "link": "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Три вопроса к будущему:какой будет криптоиндустрияв 2027 году",
+   "summary": "Редакция Incrypted обратилась к представителям индустрии с тремя вопросами: какие тренды будут определять ее развитие, какие нарративы рынок переоценивает или недооценивает и к каким вызовам предстоит готовиться в ближайший год.",
+   "link": "https://incrypted.com/three-questions-2027/"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "metaplanet перевела на coinbase биткоины на 381 млн",
   "gemini допустила продажу биткоинов для выполнения обязательств перед инвесторами",
   "anthropic openai и meta раскрыли схему вербовки иностранцев в армию рф для войны против украины с помощью ии",
   "в турции арестовали девять человек по делу о рынках предсказаний",
@@ -595,6 +599,7 @@
   "nyt spacex больше года использовала claude для обучения чатбота grok",
   "китайский конкурент nvidia представил видеокарты с 96 гб и 192 гб памяти",
   "сми указали на зависимость китая от зарубежных технологий в производстве чипов",
-  "биткоинкошелек bither прекратит работу после более чем десяти лет разработки"
+  "биткоинкошелек bither прекратит работу после более чем десяти лет разработки",
+  "три вопроса к будущемукакой будет криптоиндустрияв 2027 году"
  ]
 }
