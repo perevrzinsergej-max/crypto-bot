@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln": 1798358336.3811126,
-  "https://forklog.com/usdc-poteryal-pochti-40-kapitalizatsii-v-seti-solana-s-nachala-goda": 1798360867.3625891,
   "https://incrypted.com/paribu-opublykovala-otchet-o-vzlome/": 1798363131.2490587,
   "https://incrypted.com/cloudflare-zafyksyrovala-skachok-obrashchenyy-yz-za-kyberatak-na-3000/": 1798365916.5083401,
   "https://incrypted.com/top-10-kryptoaktyvov-za-nedelyu-starknet-vyros-na-36-a-pieverse-snova-sredy-lyderov/": 1798368265.114216,
@@ -105,7 +103,8 @@
   "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/": 1798688013.8278694,
   "https://cointelegraph-ru.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning": 1798695295.0754468,
   "https://forklog.com/exclusive/tsena-legalizatsii-kak-rossijskij-kriptorynok-vhodit-v-2027-god": 1798698984.9046502,
-  "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok": 1798703614.8195798
+  "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok": 1798703614.8195798,
+  "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati": 1798706685.640131
  },
  "day_items": [
   {
@@ -173,12 +172,17 @@
    "title": "NYT: SpaceX больше года использовала Claude для обучения чат-бота Grok",
    "summary": "Инженеры SpaceX больше года использовали ИИ-модели Anthropic для обучения конкурирующего чат-бота Grok. Об этом сообщила The New York Times со ссылкой на нынешних и бывших сотрудников компании.",
    "link": "https://forklog.com/news/ai/nyt-spacex-bolshe-goda-ispolzovala-claude-dlya-obucheniya-chat-bota-grok"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Китайский конкурент Nvidia представил видеокарты с 96 ГБ и 192 ГБ памяти",
+   "summary": "29 декабря на конференции MUSA в Пекине китайская компания Moore Threads представила игровую видеокарту MTT S180 и профессиональную MTT X500. Обе новинки поддерживают локальный запуск ИИ-моделей.",
+   "link": "https://forklog.com/news/ai/kitajskij-konkurent-nvidia-predstavil-videokarty-s-96-gb-i-192-gb-pamyati"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "anthropic обнаружила случаи сокрытия ошибок моделями claude",
   "разработчики ethereum предупредили о рисках перехода на постквантовые кошельки",
   "страховщики оценят квантовые риски при продлении полисов криптобизнесу",
   "metaplanet перевела на coinbase биткоины на 381 млн",
@@ -578,6 +582,7 @@
   "leveraged funds increased their net bearish xrp exposure to nearly 46 million tokens",
   "разработчик биткоина отстаивает компромисс waystone несмотря на предупреждение анб",
   "цена легализации как российский крипторынок входит в 2027 год",
-  "nyt spacex больше года использовала claude для обучения чатбота grok"
+  "nyt spacex больше года использовала claude для обучения чатбота grok",
+  "китайский конкурент nvidia представил видеокарты с 96 гб и 192 гб памяти"
  ]
 }
