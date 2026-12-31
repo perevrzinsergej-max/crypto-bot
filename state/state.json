@@ -102,7 +102,8 @@
   "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/": 1798667481.6384454,
   "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report": 1798669896.4181132,
   "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/": 1798672585.6605604,
-  "https://cointelegraph-ru.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances": 1798675111.2332513
+  "https://cointelegraph-ru.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances": 1798675111.2332513,
+  "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/": 1798681883.255481
  },
  "day_items": [
   {
@@ -134,12 +135,17 @@
    "title": "Агентства США назвали криптографические алгоритмы, которым угрожают достижения ИИ",
    "summary": "Пять агентств призвали ускорить переход от уязвимой криптографии после математических открытий, сделанных лабораториями ИИ.",
    "link": "https://cointelegraph-ru.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Zcash и NEAR составили 97% от объёма торгов 11 новыми ETF на альткоины в США в декабре",
+   "summary": "По оценкам CryptoSlate, в течение 20 торговых сессий с 1 по 29 декабря средний дневной оборот шести фондов составлял менее 100 000 долларов США. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "rushing to quantumsafe wallets isnt worth the risk ethereum dev says",
   "the quantum selloff and whats next for crypto liquid funds",
   "kalshi agrees to pay 150000 to settle michigan contempt motion as sports betting lawsuit continues",
   "crypto insurers could scrutinize postquantum plans at next renewals",
@@ -539,6 +545,7 @@
   "satoshi nakamoto may own another 1 billion in bitcoin and 50 btc reveal why counting it is so difficult",
   "трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов сми",
   "ethereum etf outflows fell 85 in december but blackrock accounted for the entire improvement",
-  "агентства сша назвали криптографические алгоритмы которым угрожают достижения ии"
+  "агентства сша назвали криптографические алгоритмы которым угрожают достижения ии",
+  "zcash and near captured 97 of december trading among 11 new us altcoin etfs"
  ]
 }
