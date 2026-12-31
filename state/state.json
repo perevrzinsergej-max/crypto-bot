@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798407708.792414,
   "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/": 1798409704.8185997,
   "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413848.0691767,
   "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157,
@@ -99,7 +98,8 @@
   "https://cointelegraph-ru.com/features/kakim-byl-2026-god-dlya-kripty-i-chto-nas-zhdet-v-2027-m": 1798740554.1976154,
   "https://incrypted.com/summary-2026-incrypted/": 1798743308.5219188,
   "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": 1798745829.9107082,
-  "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/": 1798751113.6422021
+  "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/": 1798751113.6422021,
+  "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/": 1798753531.6249
  },
  "day_items": [
   {
@@ -107,12 +107,17 @@
    "title": "Coinbase может указать затраты на покупку биткойнов в вашей налоговой форме, не сообщая о них в IRS.",
    "summary": "Coinbase сообщает, что клиенты из США могут добавить недостающие расходы к 31 декабря для своей собственной копии. Биржа по-прежнему сообщает о выручке от продажи. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Виталик Бутерин подробно рассказал о плане перевода кошельков Ethereum на квантовобезопасные ключи за одну транзакцию",
+   "summary": "Переключатель навсегда отключает старый ключ кошелька, но только на одной цепочке. В текущем тексте EIP-8141 говорится, что ключ по-прежнему контролирует тот же адрес в других цепочках.",
+   "link": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "уход биткоина с бирж поставил рекорд года",
   "у спрятавшего ферму на своем участке майнера отобрали asic и деньги",
   "в грузии снижают налог для избранных криптокомпаний",
   "bitcoin mining could make a comeback as ai economics shift schwab strategist",
@@ -512,6 +517,7 @@
   "каким был 2026 год для крипты и что нас ждет в 2027м",
   "итоги 2026 года в материалах incrypted",
   "новогодние обещания криптоиндустрии что лидеры отрасли хотят увидеть в 2027 году",
-  "coinbase can put bitcoin purchase costs on your tax form without reporting them to the irs"
+  "coinbase can put bitcoin purchase costs on your tax form without reporting them to the irs",
+  "vitalik buterin details plan to move ethereum wallets to quantumsafe keys in one transaction"
  ]
 }
