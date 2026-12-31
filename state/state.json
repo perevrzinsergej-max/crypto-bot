@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/": 1798399302.045729,
   "https://www.newsbtc.com/news/ripple/xrp-deposits-binance-tracking-gap/": 1798401526.7071235,
   "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/": 1798403409.7345898,
   "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/": 1798405495.7808795,
@@ -101,7 +100,8 @@
   "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026": 1798734699.5721312,
   "https://cointelegraph-ru.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk": 1798738069.271269,
   "https://cointelegraph-ru.com/features/kakim-byl-2026-god-dlya-kripty-i-chto-nas-zhdet-v-2027-m": 1798740554.1976154,
-  "https://incrypted.com/summary-2026-incrypted/": 1798743308.5219188
+  "https://incrypted.com/summary-2026-incrypted/": 1798743308.5219188,
+  "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": 1798745829.9107082
  },
  "day_items": [
   {
@@ -247,12 +247,17 @@
    "title": "Итоги 2026 года в материалах Incrypted",
    "summary": "Все, что было важным и актуальным в 2026 году, собрали на одной странице.",
    "link": "https://incrypted.com/summary-2026-incrypted/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Новогодние обещания криптоиндустрии: что лидеры отрасли хотят увидеть в 2027 году",
+   "summary": "От превращения стейблкоинов в часть повседневной жизни до подготовки блокчейнов к квантовым вычислениям — руководители криптоиндустрии делятся приоритетами на предстоящий год.",
+   "link": "https://cointelegraph-ru.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "us justice department hit by aipowered hackers exploiting microsoft flaw",
   "robinhood seeks occ national trust bank charter to provide crypto custody",
   "уход биткоина с бирж поставил рекорд года",
   "у спрятавшего ферму на своем участке майнера отобрали asic и деньги",
@@ -652,6 +657,7 @@
   "how ai and quantum fears crashed bitcoin in 2026",
   "исследователь ethereum призвал вывести средства из протоколов конфиденциальности предупредив об угрозе для 500 млн",
   "каким был 2026 год для крипты и что нас ждет в 2027м",
-  "итоги 2026 года в материалах incrypted"
+  "итоги 2026 года в материалах incrypted",
+  "новогодние обещания криптоиндустрии что лидеры отрасли хотят увидеть в 2027 году"
  ]
 }
