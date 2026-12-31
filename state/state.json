@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413848.0691767,
   "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157,
   "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798426092.423349,
   "https://cointelegraph-ru.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 1798429780.6717327,
@@ -100,7 +99,8 @@
   "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/": 1798751113.6422021,
   "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/": 1798753531.6249,
   "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/": 1798756131.0501785,
-  "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/": 1798758454.812558
+  "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/": 1798758454.812558,
+  "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/": 1798760649.213869
  },
  "day_items": [
   {
@@ -126,12 +126,17 @@
    "title": "Биржам в Иране теперь грозит обязательное лицензирование Центрального банка",
    "summary": "После нескольких месяцев регуляторного вмешательства Иран продвигается вперед в области обязательного лицензирования криптовалютных бирж, работающих в пределах его границ.",
    "link": "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Кодекс OpenAI отправил изменения частного кода на свои серверы, несмотря на то, что пользователи отключили аналитику",
+   "summary": "Два тестировщика сообщили, что изменения, не связанные с их запросами, покинули их компьютеры. Тибо Соттио сообщил, что OpenAI отключила эту функцию. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "bitcoin mining could make a comeback as ai economics shift schwab strategist",
   "sec clarifies certain lending pools fall outside securities registration requirements",
   "cftc plan for leveraged crypto trading wins coinbase support",
   "sec staff says certain defi lending activities dont require registration",
@@ -531,6 +536,7 @@
   "coinbase can put bitcoin purchase costs on your tax form without reporting them to the irs",
   "vitalik buterin details plan to move ethereum wallets to quantumsafe keys in one transaction",
   "adam back wants bitcoin to protect small holdings as if they could become fortunes",
-  "exchanges in iran now face mandatory central bank licensing"
+  "exchanges in iran now face mandatory central bank licensing",
+  "openais codex sent private code changes to its servers despite users disabling analytics"
  ]
 }
