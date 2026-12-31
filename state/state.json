@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/": 1798375547.1688716,
   "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/": 1798378795.2756462,
   "https://incrypted.com/medvezhyy-rynok-bytkoyna-stal-samym-dolhym-v-ystoryy-aktyva/": 1798381014.144373,
   "https://incrypted.com/nobelevskyy-laureat-raskrytykoval-honku-yy-kompanyy-rady-prybyly/": 1798383563.3677967,
@@ -103,7 +102,8 @@
   "https://forklog.com/news/ai/smi-ukazali-na-zavisimost-kitaya-ot-zarubezhnyh-tehnologij-v-proizvodstve-chipov": 1798709806.5655894,
   "https://forklog.com/news/bitkoin-koshelek-bither-prekratit-rabotu-posle-bolee-chem-desyati-let-razrabotki": 1798713098.8878956,
   "https://incrypted.com/three-questions-2027/": 1798716510.1594036,
-  "https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash": 1798719009.3953254
+  "https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash": 1798719009.3953254,
+  "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd": 1798722180.7689528
  },
  "day_items": [
   {
@@ -201,12 +201,17 @@
    "title": "Джастин Дрейк в третий раз за месяц призвал вывести средства из Tornado Cash",
    "summary": "Исследователь Ethereum Foundation Джастин Дрейк вновь призвал пользователей Tornado Cash, RAILGUN и Privacy Pools вывести средства из-за угрозы взлома. Он назвал использующие BN254 пулы «бомбами замедленного действия», которые злоумышленники могут опустошить «в ближайшие дни или недели».",
    "link": "https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash"
+  },
+  {
+   "source": "ForkLog",
+   "title": "В Камбодже задержали северокорейца по делу о криптооперациях на $1,2 млрд",
+   "summary": "В Камбодже поместили под предварительное заключение 25-летнего гражданина КНДР Тонг Кан Река, обвиняемого в организации онлайн-мошенничества и отмывании денег. По данным суда, за год и семь месяцев он провел 1154 криптовалютные транзакции на общую сумму около $1,21 млрд. По версии следствия, схема была нацелена на инвесторов из США и Канады.",
+   "link": "https://forklog.com/v-kambodzhe-zaderzhali-severokorejtsa-po-delu-o-kriptooperatsiyah-na-1-2-mlrd"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "anthropic openai и meta раскрыли схему вербовки иностранцев в армию рф для войны против украины с помощью ии",
   "в турции арестовали девять человек по делу о рынках предсказаний",
   "пентагон запросил 50 млрд на вычислительные мощности для ии",
   "certik призвала защитить биткоины от квантовых атак",
@@ -606,6 +611,7 @@
   "сми указали на зависимость китая от зарубежных технологий в производстве чипов",
   "биткоинкошелек bither прекратит работу после более чем десяти лет разработки",
   "три вопроса к будущемукакой будет криптоиндустрияв 2027 году",
-  "джастин дрейк в третий раз за месяц призвал вывести средства из tornado cash"
+  "джастин дрейк в третий раз за месяц призвал вывести средства из tornado cash",
+  "в камбодже задержали северокорейца по делу о криптооперациях на 12 млрд"
  ]
 }
