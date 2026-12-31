@@ -103,7 +103,8 @@
   "https://cointelegraph-ru.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report": 1798669896.4181132,
   "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/": 1798672585.6605604,
   "https://cointelegraph-ru.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances": 1798675111.2332513,
-  "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/": 1798681883.255481
+  "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/": 1798681883.255481,
+  "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": 1798684939.9122367
  },
  "day_items": [
   {
@@ -141,12 +142,17 @@
    "title": "Zcash и NEAR составили 97% от объёма торгов 11 новыми ETF на альткоины в США в декабре",
    "summary": "По оценкам CryptoSlate, в течение 20 торговых сессий с 1 по 29 декабря средний дневной оборот шести фондов составлял менее 100 000 долларов США. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
    "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Биткоин ненадолго превысил $51 тыс. после ликвидации шортов по BTC на $350 млн",
+   "summary": "Ранний рост биткоина в четверг произошел на фоне событий в сфере квантовой безопасности и жесткой риторики в протоколе заседания ФРС.",
+   "link": "https://cointelegraph-ru.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
   }
  ],
  "day": "2026-12-31",
  "last_digest": "2026-12-30",
  "posted_titles": [
-  "the quantum selloff and whats next for crypto liquid funds",
   "kalshi agrees to pay 150000 to settle michigan contempt motion as sports betting lawsuit continues",
   "crypto insurers could scrutinize postquantum plans at next renewals",
   "from 80 drawdown to potential 10 analyst maps xrps multiyear roadmap",
@@ -546,6 +552,7 @@
   "трамп подписал закон о запрете ставок на войну и смерть на регулируемых рынках прогнозов сми",
   "ethereum etf outflows fell 85 in december but blackrock accounted for the entire improvement",
   "агентства сша назвали криптографические алгоритмы которым угрожают достижения ии",
-  "zcash and near captured 97 of december trading among 11 new us altcoin etfs"
+  "zcash and near captured 97 of december trading among 11 new us altcoin etfs",
+  "биткоин ненадолго превысил 51 тыс после ликвидации шортов по btc на 350 млн"
  ]
 }
