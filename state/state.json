@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/persony-goda-po-versii-incrypted/": 1798471701.2631762,
   "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo": 1798474788.2109916,
   "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc": 1798478185.829249,
   "https://cointelegraph-ru.com/markets/coinbase-2026-market-outlook": 1798481196.9294035,
@@ -99,7 +98,8 @@
   "https://cointelegraph-ru.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798805180.9804509,
   "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/": 1798808499.8328495,
   "https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/": 1798812113.4751394,
-  "https://cointelegraph-ru.com/news/bitcoin-etfs-2026-first-year-net-sales": 1798815404.8159916
+  "https://cointelegraph-ru.com/news/bitcoin-etfs-2026-first-year-net-sales": 1798815404.8159916,
+  "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/": 1798818110.7928758
  },
  "day_items": [
   {
@@ -203,12 +203,17 @@
    "title": "Американские биткоин-ETF впервые за год зафиксировали чистый отток — инвесторы вывели $7,3 млрд",
    "summary": "Американские спотовые биткоин-ETF привлекли $155,9 млн в последнюю торговую неделю 2026 года, завершив год, в котором цена биткоина упала более чем на 43%.",
    "link": "https://cointelegraph-ru.com/news/bitcoin-etfs-2026-first-year-net-sales"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Трамп подписывает запрет на ставки на смерть, но рынок прогнозов все еще может предлагать ставки на уход лидеров с постов",
+   "summary": "CFTC заявляет, что ставка на уход Николаса Мадуро с поста может привести к убийству, даже если в вопросе никогда не упоминается насилие. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "более 7 млрд оттока из биткоинetf и обвал на 50 в 2026 году главные выводы bloomberg",
   "в ес предупредили о росте числа автономных ииатак",
   "ес запретил транзакции с криптоплатформами кыргызстана и kucoin в рамках 22го пакета санкций",
   "суд одобрил продажу платформы characterai за 25 млн",
@@ -608,6 +613,7 @@
   "relay приостанавливает работу в начале 2027 года изза предполагаемого эксплойта на 11 млн",
   "anthropic engineering chief apologizes says company was too slow to tell users",
   "власти сша нашли применение конфискованным у ирана 475 млн usdt",
-  "американские биткоинetf впервые за год зафиксировали чистый отток  инвесторы вывели 73 млрд"
+  "американские биткоинetf впервые за год зафиксировали чистый отток  инвесторы вывели 73 млрд",
+  "trump signs death bets ban but a prediction market can still offer bets on leaders leaving office"
  ]
 }
