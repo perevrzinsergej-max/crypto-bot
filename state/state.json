@@ -100,7 +100,8 @@
   "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/": 1798836531.1315575,
   "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/": 1798838849.655478,
   "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/": 1798840999.1997342,
-  "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/": 1798843479.3276997
+  "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/": 1798843479.3276997,
+  "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798845355.6519427
  },
  "day_items": [
   {
@@ -120,12 +121,17 @@
    "title": "В декабре потери в криптоиндустрии наконец замедлились, но кошмар с безопасностью не закончился",
    "summary": "От Resolv и Drift до Ledger и Coldcard — 2026 год стал суровым напоминанием о том, что проблемы с безопасностью в криптоиндустрии могут принимать самые разные формы.",
    "link": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/"
+  },
+  {
+   "source": "The Block",
+   "title": "Знаменитый закон Южной Кореи о криптовалютах застрял в подвешенном состоянии из-за двух основных камней преткновения",
+   "summary": "Один аналитик рассказала The Block, что она «осторожно пессимистична» в отношении будущего законопроекта, считая маловероятным, что он вступит в силу в 2027 году.",
+   "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "kucoin обжалует санкции евросоюза",
   "jpmorgan says bitcoin positioning turns extremely bearish amid quantum fears",
   "назван размер биткоинрезервов tether",
   "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest",
@@ -525,6 +531,7 @@
   "why an old ethereum deposit file could cost a new validator its entire stake",
   "xrp ledger gets busier but the market is not showing the same enthusiasm",
   "bitcoin crashes below 48k wiping out 150m in longs as usiran tensions escalate",
-  "decembers crypto losses finally slowed but the industrys security nightmare didnt"
+  "decembers crypto losses finally slowed but the industrys security nightmare didnt",
+  "south koreas landmark crypto bill stuck in limbo over two major sticking points"
  ]
 }
