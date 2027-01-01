@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/": 1798492317.4987469,
   "https://bits.media/bitmine-prodolzhila-pokupat-efir/": 1798494627.8334343,
   "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798497029.5722852,
   "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/": 1798500260.797183,
@@ -100,164 +99,20 @@
   "https://cointelegraph-ru.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798828415.1315944,
   "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/": 1798831681.767957,
   "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798834108.9453042,
-  "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/": 1798836531.1315575
+  "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/": 1798836531.1315575,
+  "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/": 1798838849.655478
  },
  "day_items": [
   {
-   "source": "CryptoSlate",
-   "title": "Coinbase может указать затраты на покупку биткойнов в вашей налоговой форме, не сообщая о них в IRS.",
-   "summary": "Coinbase сообщает, что клиенты из США могут добавить недостающие расходы к 31 декабря для своей собственной копии. Биржа по-прежнему сообщает о выручке от продажи. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
-  },
-  {
    "source": "CryptoPotato",
-   "title": "Виталик Бутерин подробно рассказал о плане перевода кошельков Ethereum на квантовобезопасные ключи за одну транзакцию",
-   "summary": "Переключатель навсегда отключает старый ключ кошелька, но только на одной цепочке. В текущем тексте EIP-8141 говорится, что ключ по-прежнему контролирует тот же адрес в других цепочках.",
-   "link": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Адам Бэк хочет, чтобы Биткойн защищал небольшие активы, как если бы они могли стать состояниями",
-   "summary": "Бэк говорит, что дополнительная защита может дать владельцам время для переключения, если алгоритм ослабнет, а их ключи будут вне досягаемости. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Биржам в Иране теперь грозит обязательное лицензирование Центрального банка",
-   "summary": "После нескольких месяцев регуляторного вмешательства Иран продвигается вперед в области обязательного лицензирования криптовалютных бирж, работающих в пределах его границ.",
-   "link": "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Кодекс OpenAI отправил изменения частного кода на свои серверы, несмотря на то, что пользователи отключили аналитику",
-   "summary": "Два тестировщика сообщили, что изменения, не связанные с их запросами, покинули их компьютеры. Тибо Соттио сообщил, что OpenAI отключила эту функцию. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/"
-  },
-  {
-   "source": "The Block",
-   "title": "Финансирование Crypto VC упало на 40% в 2026 году, с меньшим количеством, но более крупными сделками",
-   "summary": "По данным панели данных Block Pro, на рынки прогнозов в 2026 году пришлось 27% венчурного финансирования криптовалюты.",
-   "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Биткойн движется почти идеально против сигнала ликвидности, который трейдеры используют для прогнозирования ралли",
-   "summary": "В декабре мой недельный график достиг отметки -0,93. Отдельное исследование показало, что рост M2 имел столь же слабую связь с доходностью биткойнов два и три месяца спустя. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Нью-Йорк ослабляет ограничения на листинг стейблкоинов, действующие с 2023 года",
-   "summary": "Биржи с утвержденной политикой должны проверить каждую подходящую монету и направить регулирующим органам письменное уведомление не менее чем за 10 рабочих дней до ее листинга. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Отключение цен WLD, безумие Telegram Binance Life и бездействующие токены Arbitrum: последние тревожные сигналы Crypto",
-   "summary": "В то время как ралли Worldcoin не хватало сетевой поддержки, упоминания о Binance Life резко возросли, а бездействующие запасы Arbitrum изменились, поскольку Zcash продолжал расти.",
-   "link": "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/"
-  },
-  {
-   "source": "ForkLog",
-   "title": "Сломанное лего: кому теперь нужен DeFi?",
-   "summary": "Как деньги пришли в блокчейн, минуя децентрализованные финансы.",
-   "link": "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Инвесторы XRP ETF сталкиваются с издержками, которые не может компенсировать даже удвоение цены.",
-   "summary": "Тот, кто начал 2026 год с 1000 акций XRP ETF Grayscale, к концу сентября имел примерно на 40 XRP меньше, поддерживающих эти акции, даже если он не продал ни одной.",
-   "link": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Анализ цен на Ethereum: ETH сталкивается с решающим испытанием между $1,55 и $1,7 тыс.",
-   "summary": "Восстановление Ethereum в конце 2026 года провалилось на уровне $1,64 тыс., а актив опустился ниже $1,6 тыс. Этому способствовало несколько факторов, в том числе пересмотренное предложение Виталика Бутерина о квантово-безопасном счете, но он потерпел неудачу задолго до ключевого сопротивления в 1,7 тысячи долларов. Фон остается смешанным. Спотовые ETH ETF прибавили 22 миллиона долларов 30 декабря, но все еще почти падают",
-   "link": "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Лучшие прогнозы цен Ripple (XRP) на 2027 год",
-   "summary": "На горизонте еще один красный год, или же XRP наконец-то покажет рост, которого ожидают многие аналитики.",
-   "link": "https://cryptopotato.com/top-ripple-xrp-price-predictions-for-2027/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Relay приостанавливает работу в начале 2027 года из-за предполагаемого эксплойта на $11 млн",
-   "summary": "Relay заявил, что средства пользователей не подвергались риску и что работает над исправлением после выявления источника инцидента.",
-   "link": "https://cointelegraph-ru.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Руководитель Anthropic Engineering приносит свои извинения и говорит, что компания «слишком медленно» сообщала об этом пользователям",
-   "summary": "Против компании в Калифорнии были поданы два коллективных иска по поводу теста на предотвращение мошенничества «Umber Finch».",
-   "link": "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Власти США нашли применение конфискованным у Ирана 475 млн USDT",
-   "summary": "Накануне Нового года, 31 декабря, Центральное командование США (CENTCOM) объявило, что конфисковало криптовалюту почти на $475 млн, принадлежавшую властям Ирана. Эти средства CENTCOM собирается раздать семьям погибших от терактов в Афганистане и Ираке, а также заслуженным американским военным, прошедшим через кампании на Ближнем Востоке.",
-   "link": "https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Американские биткоин-ETF впервые за год зафиксировали чистый отток — инвесторы вывели $7,3 млрд",
-   "summary": "Американские спотовые биткоин-ETF привлекли $155,9 млн в последнюю торговую неделю 2026 года, завершив год, в котором цена биткоина упала более чем на 43%.",
-   "link": "https://cointelegraph-ru.com/news/bitcoin-etfs-2026-first-year-net-sales"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Трамп подписывает запрет на ставки на смерть, но рынок прогнозов все еще может предлагать ставки на уход лидеров с постов",
-   "summary": "CFTC заявляет, что ставка на уход Николаса Мадуро с поста может привести к убийству, даже если в вопросе никогда не упоминается насилие. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
-   "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/"
-  },
-  {
-   "source": "Bits.media",
-   "title": "Доплата за хранение стейблкоинов перестает действовать в США",
-   "summary": "В январе американцы перестанут получать вознаграждение за хранение, использование или удержание стейблкоинов. 18 января окончательно вступает в силу закон GENIUS. С этого дня эмитенты и криптоплощадки должны будут придумывать специальные программы, если хотят продолжать выдавать клиентам любые бонусы за стейблкоины.",
-   "link": "https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Strategy платит 243 миллиона долларов, чтобы сделать ожидание восстановления Биткойна дешевле",
-   "summary": "Компания Strategy потратила 242,6 миллиона долларов за рождественскую неделю, не добавив ни одного биткойна в свою казну, решив выкупить часть собственных привилегированных акций и исключив из своих расходов почти 30 миллионов долларов потенциальных ежегодных выплат дивидендов по текущему курсу. Компания завершила неделю декабря.",
-   "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Жестокий 2026 год для Биткойна: год тяжелых потерь, бегства капитала и давления на майнинг",
-   "summary": "Годовой спад на 43%, рекордные потери и слабый институциональный спрос сделали 2026 год болезненным для Биткойна, но сеть продолжала развиваться.",
-   "link": "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/"
-  },
-  {
-   "source": "Cointelegraph RU",
-   "title": "Где в 2026 году ошиблись самые громкие прогнозы криптоиндустрии",
-   "summary": "Рост процентных ставок, политические неудачи и новые угрозы безопасности разрушили некоторые из самых оптимистичных прогнозов отрасли.",
-   "link": "https://cointelegraph-ru.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026"
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Эфириум (ETH) до 900 долларов или 18 000 долларов? Аналитики разделяют совершенно разные цели ETH на 2027 год",
-   "summary": "Сможет ли ETH наконец изменить свою тенденцию или в 2027 году его стоимость составит $900?",
-   "link": "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/"
-  },
-  {
-   "source": "The Block",
-   "title": "Как изменились криптовалютные венчурные фонды в 2026 году и как торгуются ликвидные фонды на медвежьем рынке",
-   "summary": "Взгляд назад на криптовалютный венчурный капитал, ликвидные фонды и многое другое в 25 выпусках информационного бюллетеня The Funding.",
-   "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126"
-  },
-  {
-   "source": "CryptoSlate",
-   "title": "Почему старый файл депозита Ethereum может стоить новому валидатору всего его стейка",
-   "summary": "Предлагаемое правило предусматривает пропуск ожидающих зачисления депозитов для новых валидаторов, использующих учетные данные 0x00, даже если Ethereum уже подтвердил перевод. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
-   "link": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/"
+   "title": "XRP Ledger становится более загруженным, но рынок не проявляет прежнего энтузиазма",
+   "summary": "В конце декабря транзакции XRP подскочили более чем на 6%, однако спотовый объем практически не изменился.",
+   "link": "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/"
   }
  ],
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "eu threatens court action against poland and romania over unfinished crypto rules",
   "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях",
   "bitcoin price soars above 46000 as strategy mstr and strive asst jump 10",
   "kucoin обжалует санкции евросоюза",
@@ -657,6 +512,7 @@
   "где в 2026 году ошиблись самые громкие прогнозы криптоиндустрии",
   "ethereum eth to 900 or 18000 analysts share wildly different 2027 eth targets",
   "how crypto vc changed in 2026 and how liquid funds traded in a bear market",
-  "why an old ethereum deposit file could cost a new validator its entire stake"
+  "why an old ethereum deposit file could cost a new validator its entire stake",
+  "xrp ledger gets busier but the market is not showing the same enthusiasm"
  ]
 }
