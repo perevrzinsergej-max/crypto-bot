@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/strive-dovela-bitkoin-rezerv-do-44-444-btc": 1798478185.829249,
   "https://cointelegraph-ru.com/markets/coinbase-2026-market-outlook": 1798481196.9294035,
   "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/": 1798484336.9712248,
   "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798487177.7821543,
@@ -100,7 +99,8 @@
   "https://cointelegraph-ru.com/news/bitcoin-etfs-2026-first-year-net-sales": 1798815404.8159916,
   "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/": 1798818110.7928758,
   "https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/": 1798820952.5715764,
-  "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/": 1798823669.186456
+  "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/": 1798823669.186456,
+  "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/": 1798825742.088078
  },
  "day_items": [
   {
@@ -222,12 +222,17 @@
    "title": "Strategy платит 243 миллиона долларов, чтобы сделать ожидание восстановления Биткойна дешевле",
    "summary": "Компания Strategy потратила 242,6 миллиона долларов за рождественскую неделю, не добавив ни одного биткойна в свою казну, решив выкупить часть собственных привилегированных акций и исключив из своих расходов почти 30 миллионов долларов потенциальных ежегодных выплат дивидендов по текущему курсу. Компания завершила неделю декабря.",
    "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Жестокий 2026 год для Биткойна: год тяжелых потерь, бегства капитала и давления на майнинг",
+   "summary": "Годовой спад на 43%, рекордные потери и слабый институциональный спрос сделали 2026 год болезненным для Биткойна, но сеть продолжала развиваться.",
+   "link": "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "суд одобрил продажу платформы characterai за 25 млн",
   "демократы сша представили билль о правах в сфере ии",
   "ceo strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
   "фбр хакеры получили доступ к закрытым квантовым исследованиям",
@@ -627,6 +632,7 @@
   "американские биткоинetf впервые за год зафиксировали чистый отток  инвесторы вывели 73 млрд",
   "trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
   "доплата за хранение стейблкоинов перестает действовать в сша",
-  "strategy pays 243 million to make waiting for bitcoins recovery cheaper"
+  "strategy pays 243 million to make waiting for bitcoins recovery cheaper",
+  "bitcoins brutal 2026 a year of heavy losses capital flight and mining pressure"
  ]
 }
