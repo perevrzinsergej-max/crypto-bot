@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/stala-izvestna-data-vstupleniya-v-silu-ugolovnogo-nakazaniya-za-mayning/": 1798484336.9712248,
   "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798487177.7821543,
   "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/": 1798489784.8049018,
   "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/": 1798492317.4987469,
@@ -100,7 +99,8 @@
   "https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/": 1798820952.5715764,
   "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/": 1798823669.186456,
   "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/": 1798825742.088078,
-  "https://cointelegraph-ru.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798828415.1315944
+  "https://cointelegraph-ru.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798828415.1315944,
+  "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/": 1798831681.767957
  },
  "day_items": [
   {
@@ -234,6 +234,12 @@
    "title": "Где в 2026 году ошиблись самые громкие прогнозы криптоиндустрии",
    "summary": "Рост процентных ставок, политические неудачи и новые угрозы безопасности разрушили некоторые из самых оптимистичных прогнозов отрасли.",
    "link": "https://cointelegraph-ru.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Эфириум (ETH) до 900 долларов или 18 000 долларов? Аналитики разделяют совершенно разные цели ETH на 2027 год",
+   "summary": "Сможет ли ETH наконец изменить свою тенденцию или в 2027 году его стоимость составит $900?",
+   "link": "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/"
   }
  ],
  "day": "2027-01-01",
@@ -638,6 +644,7 @@
   "доплата за хранение стейблкоинов перестает действовать в сша",
   "strategy pays 243 million to make waiting for bitcoins recovery cheaper",
   "bitcoins brutal 2026 a year of heavy losses capital flight and mining pressure",
-  "где в 2026 году ошиблись самые громкие прогнозы криптоиндустрии"
+  "где в 2026 году ошиблись самые громкие прогнозы криптоиндустрии",
+  "ethereum eth to 900 or 18000 analysts share wildly different 2027 eth targets"
  ]
 }
