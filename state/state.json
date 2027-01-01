@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/features/kto-vyigral-i-kto-proigral": 1798465113.8260474,
   "https://incrypted.com/polzovateli-velo-stolknulis-s-poterej-tokenov-v-rezultate-nesankcionirovannyh-tranzakcij/": 1798468321.92132,
   "https://incrypted.com/persony-goda-po-versii-incrypted/": 1798471701.2631762,
   "https://forklog.com/v-velo-finance-zayavili-o-komprometatsii-733-koshelkov-s-tokenami-velo": 1798474788.2109916,
@@ -99,7 +98,8 @@
   "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/": 1798796182.6670966,
   "https://cryptopotato.com/top-ripple-xrp-price-predictions-for-2027/": 1798799492.3753755,
   "https://cointelegraph-ru.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798805180.9804509,
-  "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/": 1798808499.8328495
+  "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/": 1798808499.8328495,
+  "https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/": 1798812113.4751394
  },
  "day_items": [
   {
@@ -191,12 +191,17 @@
    "title": "Руководитель Anthropic Engineering приносит свои извинения и говорит, что компания «слишком медленно» сообщала об этом пользователям",
    "summary": "Против компании в Калифорнии были поданы два коллективных иска по поводу теста на предотвращение мошенничества «Umber Finch».",
    "link": "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Власти США нашли применение конфискованным у Ирана 475 млн USDT",
+   "summary": "Накануне Нового года, 31 декабря, Центральное командование США (CENTCOM) объявило, что конфисковало криптовалюту почти на $475 млн, принадлежавшую властям Ирана. Эти средства CENTCOM собирается раздать семьям погибших от терактов в Афганистане и Ираке, а также заслуженным американским военным, прошедшим через кампании на Ближнем Востоке.",
+   "link": "https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "ошибка в приговоре на 5 лет и смартфон за решеткой детали расследования в отношении до квона",
   "derstar  участвуем в тестнете опционной биржи с прицелом на дроп",
   "более 7 млрд оттока из биткоинetf и обвал на 50 в 2026 году главные выводы bloomberg",
   "в ес предупредили о росте числа автономных ииатак",
@@ -596,6 +601,7 @@
   "ethereum price analysis eth faces a crucial test between 155k and 17k",
   "top ripple xrp price predictions for 2027",
   "relay приостанавливает работу в начале 2027 года изза предполагаемого эксплойта на 11 млн",
-  "anthropic engineering chief apologizes says company was too slow to tell users"
+  "anthropic engineering chief apologizes says company was too slow to tell users",
+  "власти сша нашли применение конфискованным у ирана 475 млн usdt"
  ]
 }
