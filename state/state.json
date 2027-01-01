@@ -99,7 +99,8 @@
   "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/": 1798770864.4142587,
   "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/": 1798781962.9204738,
   "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi": 1798790118.0298355,
-  "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/": 1798793017.0540512
+  "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/": 1798793017.0540512,
+  "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/": 1798796182.6670966
  },
  "day_items": [
   {
@@ -167,12 +168,17 @@
    "title": "Инвесторы XRP ETF сталкиваются с издержками, которые не может компенсировать даже удвоение цены.",
    "summary": "Тот, кто начал 2026 год с 1000 акций XRP ETF Grayscale, к концу сентября имел примерно на 40 XRP меньше, поддерживающих эти акции, даже если он не продал ни одной.",
    "link": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Анализ цен на Ethereum: ETH сталкивается с решающим испытанием между $1,55 и $1,7 тыс.",
+   "summary": "Восстановление Ethereum в конце 2026 года провалилось на уровне $1,64 тыс., а актив опустился ниже $1,6 тыс. Этому способствовало несколько факторов, в том числе пересмотренное предложение Виталика Бутерина о квантово-безопасном счете, но он потерпел неудачу задолго до ключевого сопротивления в 1,7 тысячи долларов. Фон остается смешанным. Спотовые ETH ETF прибавили 22 миллиона долларов 30 декабря, но все еще почти падают",
+   "link": "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "sec уточнила статус defiкредитования по законам о ценных бумагах",
   "аналитики оценили перспективы биткоина перед халвингом 2028 года",
   "джастин дрейк призвал пользователей tornado cash срочно вывести средства",
   "zcash внедрила устойчивые к квантовым атакам прозрачные адреса в рамках обновления nu8",
@@ -572,6 +578,7 @@
   "new york eases stablecoin listing restrictions that have been in place since 2023",
   "wlds price disconnect binance lifes telegram frenzy and arbitrums dormant tokens cryptos latest red flags",
   "сломанное лего кому теперь нужен defi",
-  "xrp etf investors face a cost that even a doubling in price cannot erase"
+  "xrp etf investors face a cost that even a doubling in price cannot erase",
+  "ethereum price analysis eth faces a crucial test between 155k and 17k"
  ]
 }
