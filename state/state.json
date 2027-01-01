@@ -101,7 +101,8 @@
   "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/": 1798756131.0501785,
   "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/": 1798758454.812558,
   "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/": 1798760649.213869,
-  "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": 1798762669.2774682
+  "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": 1798762669.2774682,
+  "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/": 1798767762.8014805
  },
  "day_items": [
   {
@@ -139,12 +140,17 @@
    "title": "Финансирование Crypto VC упало на 40% в 2026 году, с меньшим количеством, но более крупными сделками",
    "summary": "По данным панели данных Block Pro, на рынки прогнозов в 2026 году пришлось 27% венчурного финансирования криптовалюты.",
    "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Биткойн движется почти идеально против сигнала ликвидности, который трейдеры используют для прогнозирования ралли",
+   "summary": "В декабре мой недельный график достиг отметки -0,93. Отдельное исследование показало, что рост M2 имел столь же слабую связь с доходностью биткойнов два и три месяца спустя. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "cftc plan for leveraged crypto trading wins coinbase support",
   "sec staff says certain defi lending activities dont require registration",
   "btc holders are reducing their quantum exposure ai research claims impractical way to break bitcoins cryptography and more",
   "zcash nu8 upgrade goes live private payments still face quantum risk",
@@ -544,6 +550,7 @@
   "adam back wants bitcoin to protect small holdings as if they could become fortunes",
   "exchanges in iran now face mandatory central bank licensing",
   "openais codex sent private code changes to its servers despite users disabling analytics",
-  "crypto vc funding fell 40 in 2026 with fewer but larger deals"
+  "crypto vc funding fell 40 in 2026 with fewer but larger deals",
+  "bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies"
  ]
 }
