@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses": 1798487177.7821543,
   "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/": 1798489784.8049018,
   "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/": 1798492317.4987469,
   "https://bits.media/bitmine-prodolzhila-pokupat-efir/": 1798494627.8334343,
@@ -100,7 +99,8 @@
   "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/": 1798823669.186456,
   "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/": 1798825742.088078,
   "https://cointelegraph-ru.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798828415.1315944,
-  "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/": 1798831681.767957
+  "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/": 1798831681.767957,
+  "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798834108.9453042
  },
  "day_items": [
   {
@@ -240,12 +240,17 @@
    "title": "Эфириум (ETH) до 900 долларов или 18 000 долларов? Аналитики разделяют совершенно разные цели ETH на 2027 год",
    "summary": "Сможет ли ETH наконец изменить свою тенденцию или в 2027 году его стоимость составит $900?",
    "link": "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/"
+  },
+  {
+   "source": "The Block",
+   "title": "Как изменились криптовалютные венчурные фонды в 2026 году и как торгуются ликвидные фонды на медвежьем рынке",
+   "summary": "Взгляд назад на криптовалютный венчурный капитал, ликвидные фонды и многое другое в 25 выпусках информационного бюллетеня The Funding.",
+   "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "фбр хакеры получили доступ к закрытым квантовым исследованиям",
   "ethereum получил лучшую оценку в анализе рисков от sp",
   "eu threatens court action against poland and romania over unfinished crypto rules",
   "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях",
@@ -645,6 +650,7 @@
   "strategy pays 243 million to make waiting for bitcoins recovery cheaper",
   "bitcoins brutal 2026 a year of heavy losses capital flight and mining pressure",
   "где в 2026 году ошиблись самые громкие прогнозы криптоиндустрии",
-  "ethereum eth to 900 or 18000 analysts share wildly different 2027 eth targets"
+  "ethereum eth to 900 or 18000 analysts share wildly different 2027 eth targets",
+  "how crypto vc changed in 2026 and how liquid funds traded in a bear market"
  ]
 }
