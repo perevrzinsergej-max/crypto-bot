@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest": 1798423092.830157,
   "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798426092.423349,
   "https://cointelegraph-ru.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam": 1798429780.6717327,
   "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high": 1798433880.885961,
@@ -102,7 +101,8 @@
   "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/": 1798758454.812558,
   "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/": 1798760649.213869,
   "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": 1798762669.2774682,
-  "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/": 1798767762.8014805
+  "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/": 1798767762.8014805,
+  "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/": 1798770864.4142587
  },
  "day_items": [
   {
@@ -146,12 +146,17 @@
    "title": "Биткойн движется почти идеально против сигнала ликвидности, который трейдеры используют для прогнозирования ралли",
    "summary": "В декабре мой недельный график достиг отметки -0,93. Отдельное исследование показало, что рост M2 имел столь же слабую связь с доходностью биткойнов два и три месяца спустя. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Нью-Йорк ослабляет ограничения на листинг стейблкоинов, действующие с 2023 года",
+   "summary": "Биржи с утвержденной политикой должны проверить каждую подходящую монету и направить регулирующим органам письменное уведомление не менее чем за 10 рабочих дней до ее листинга. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "sec staff says certain defi lending activities dont require registration",
   "btc holders are reducing their quantum exposure ai research claims impractical way to break bitcoins cryptography and more",
   "zcash nu8 upgrade goes live private payments still face quantum risk",
   "ученый сумел атаковать блокчейн биткоина при помощи chatgpt  без квантового компьютера",
@@ -551,6 +556,7 @@
   "exchanges in iran now face mandatory central bank licensing",
   "openais codex sent private code changes to its servers despite users disabling analytics",
   "crypto vc funding fell 40 in 2026 with fewer but larger deals",
-  "bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies"
+  "bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+  "new york eases stablecoin listing restrictions that have been in place since 2023"
  ]
 }
