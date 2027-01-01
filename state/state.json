@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/yuzhnaya-koreya-vnedrit-ocenku-kvantovoj-bezopasnosti-pri-listinge-kriptoaktivov/": 1798457324.1011608,
   "https://incrypted.com/bytkoyn-ostanovylsya-nyzhe-51-000-ethereum-operezhaet-rynok-treyder-otsenyl-stsenaryy-v-kontse-hoda/": 1798460252.4118838,
   "https://cointelegraph-ru.com/features/kto-vyigral-i-kto-proigral": 1798465113.8260474,
   "https://incrypted.com/polzovateli-velo-stolknulis-s-poterej-tokenov-v-rezultate-nesankcionirovannyh-tranzakcij/": 1798468321.92132,
@@ -99,7 +98,8 @@
   "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi": 1798790118.0298355,
   "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/": 1798793017.0540512,
   "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/": 1798796182.6670966,
-  "https://cryptopotato.com/top-ripple-xrp-price-predictions-for-2027/": 1798799492.3753755
+  "https://cryptopotato.com/top-ripple-xrp-price-predictions-for-2027/": 1798799492.3753755,
+  "https://cointelegraph-ru.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": 1798805180.9804509
  },
  "day_items": [
   {
@@ -179,6 +179,12 @@
    "title": "Лучшие прогнозы цен Ripple (XRP) на 2027 год",
    "summary": "На горизонте еще один красный год, или же XRP наконец-то покажет рост, которого ожидают многие аналитики.",
    "link": "https://cryptopotato.com/top-ripple-xrp-price-predictions-for-2027/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Relay приостанавливает работу в начале 2027 года из-за предполагаемого эксплойта на $11 млн",
+   "summary": "Relay заявил, что средства пользователей не подвергались риску и что работает над исправлением после выявления источника инцидента.",
+   "link": "https://cointelegraph-ru.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"
   }
  ],
  "day": "2027-01-01",
@@ -583,6 +589,7 @@
   "сломанное лего кому теперь нужен defi",
   "xrp etf investors face a cost that even a doubling in price cannot erase",
   "ethereum price analysis eth faces a crucial test between 155k and 17k",
-  "top ripple xrp price predictions for 2027"
+  "top ripple xrp price predictions for 2027",
+  "relay приостанавливает работу в начале 2027 года изза предполагаемого эксплойта на 11 млн"
  ]
 }
