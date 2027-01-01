@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/na-github-rasprostranyayut-poddelnye-ii-instrumenty-dlya-bitget-wallet/": 1798489784.8049018,
   "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/": 1798492317.4987469,
   "https://bits.media/bitmine-prodolzhila-pokupat-efir/": 1798494627.8334343,
   "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798497029.5722852,
@@ -100,7 +99,8 @@
   "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/": 1798825742.088078,
   "https://cointelegraph-ru.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": 1798828415.1315944,
   "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/": 1798831681.767957,
-  "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798834108.9453042
+  "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798834108.9453042,
+  "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/": 1798836531.1315575
  },
  "day_items": [
   {
@@ -246,12 +246,17 @@
    "title": "Как изменились криптовалютные венчурные фонды в 2026 году и как торгуются ликвидные фонды на медвежьем рынке",
    "summary": "Взгляд назад на криптовалютный венчурный капитал, ликвидные фонды и многое другое в 25 выпусках информационного бюллетеня The Funding.",
    "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Почему старый файл депозита Ethereum может стоить новому валидатору всего его стейка",
+   "summary": "Предлагаемое правило предусматривает пропуск ожидающих зачисления депозитов для новых валидаторов, использующих учетные данные 0x00, даже если Ethereum уже подтвердил перевод. Прочитайте полную статью на CryptoSlate. Узнайте о важных новостях в сфере криптовалют и о том, за чем следить дальше. Получайте The Catalyst на свою почту",
+   "link": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "ethereum получил лучшую оценку в анализе рисков от sp",
   "eu threatens court action against poland and romania over unfinished crypto rules",
   "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях",
   "bitcoin price soars above 46000 as strategy mstr and strive asst jump 10",
@@ -651,6 +656,7 @@
   "bitcoins brutal 2026 a year of heavy losses capital flight and mining pressure",
   "где в 2026 году ошиблись самые громкие прогнозы криптоиндустрии",
   "ethereum eth to 900 or 18000 analysts share wildly different 2027 eth targets",
-  "how crypto vc changed in 2026 and how liquid funds traded in a bear market"
+  "how crypto vc changed in 2026 and how liquid funds traded in a bear market",
+  "why an old ethereum deposit file could cost a new validator its entire stake"
  ]
 }
