@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/learn/santa-ralli-stoit-li-pokupat-bitkoiny-na-novogodnih-kanikulah": 1798441667.4494538,
   "https://forklog.com/mt-gox-perevela-bitkoiny-na-1-66-mlrd-posle-polugoda-bezdejstviya": 1798446756.2996104,
   "https://incrypted.com/slozhnost-majninga-bitkoina-vpervye-v-istorii-zavershit-god-snizheniem/": 1798450863.0163262,
   "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/": 1798453937.9554007,
@@ -99,7 +98,8 @@
   "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": 1798762669.2774682,
   "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/": 1798767762.8014805,
   "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/": 1798770864.4142587,
-  "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/": 1798781962.9204738
+  "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/": 1798781962.9204738,
+  "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi": 1798790118.0298355
  },
  "day_items": [
   {
@@ -155,6 +155,12 @@
    "title": "Отключение цен WLD, безумие Telegram Binance Life и бездействующие токены Arbitrum: последние тревожные сигналы Crypto",
    "summary": "В то время как ралли Worldcoin не хватало сетевой поддержки, упоминания о Binance Life резко возросли, а бездействующие запасы Arbitrum изменились, поскольку Zcash продолжал расти.",
    "link": "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Сломанное лего: кому теперь нужен DeFi?",
+   "summary": "Как деньги пришли в блокчейн, минуя децентрализованные финансы.",
+   "link": "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi"
   }
  ],
  "day": "2027-01-01",
@@ -559,6 +565,7 @@
   "crypto vc funding fell 40 in 2026 with fewer but larger deals",
   "bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
   "new york eases stablecoin listing restrictions that have been in place since 2023",
-  "wlds price disconnect binance lifes telegram frenzy and arbitrums dormant tokens cryptos latest red flags"
+  "wlds price disconnect binance lifes telegram frenzy and arbitrums dormant tokens cryptos latest red flags",
+  "сломанное лего кому теперь нужен defi"
  ]
 }
