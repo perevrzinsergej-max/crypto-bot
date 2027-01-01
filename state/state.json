@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/mt-gox-perevela-bitkoiny-na-1-66-mlrd-posle-polugoda-bezdejstviya": 1798446756.2996104,
   "https://incrypted.com/slozhnost-majninga-bitkoina-vpervye-v-istorii-zavershit-god-snizheniem/": 1798450863.0163262,
   "https://incrypted.com/senator-ssha-zapodozril-glavu-openai-i-drugih-milliarderov-v-podgotovke-k-koncu-sveta/": 1798453937.9554007,
   "https://incrypted.com/yuzhnaya-koreya-vnedrit-ocenku-kvantovoj-bezopasnosti-pri-listinge-kriptoaktivov/": 1798457324.1011608,
@@ -99,7 +98,8 @@
   "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/": 1798767762.8014805,
   "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/": 1798770864.4142587,
   "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/": 1798781962.9204738,
-  "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi": 1798790118.0298355
+  "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi": 1798790118.0298355,
+  "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/": 1798793017.0540512
  },
  "day_items": [
   {
@@ -161,12 +161,17 @@
    "title": "Сломанное лего: кому теперь нужен DeFi?",
    "summary": "Как деньги пришли в блокчейн, минуя децентрализованные финансы.",
    "link": "https://forklog.com/exclusive/slomannoe-lego-komu-teper-nuzhen-defi"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Инвесторы XRP ETF сталкиваются с издержками, которые не может компенсировать даже удвоение цены.",
+   "summary": "Тот, кто начал 2026 год с 1000 акций XRP ETF Grayscale, к концу сентября имел примерно на 40 XRP меньше, поддерживающих эти акции, даже если он не продал ни одной.",
+   "link": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "ученый сумел атаковать блокчейн биткоина при помощи chatgpt  без квантового компьютера",
   "sec уточнила статус defiкредитования по законам о ценных бумагах",
   "аналитики оценили перспективы биткоина перед халвингом 2028 года",
   "джастин дрейк призвал пользователей tornado cash срочно вывести средства",
@@ -566,6 +571,7 @@
   "bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
   "new york eases stablecoin listing restrictions that have been in place since 2023",
   "wlds price disconnect binance lifes telegram frenzy and arbitrums dormant tokens cryptos latest red flags",
-  "сломанное лего кому теперь нужен defi"
+  "сломанное лего кому теперь нужен defi",
+  "xrp etf investors face a cost that even a doubling in price cannot erase"
  ]
 }
