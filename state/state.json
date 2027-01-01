@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://bits.media/bitmine-prodolzhila-pokupat-efir/": 1798494627.8334343,
   "https://cointelegraph-ru.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": 1798497029.5722852,
   "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/": 1798500260.797183,
   "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/": 1798502555.5324981,
@@ -100,7 +99,8 @@
   "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/": 1798831681.767957,
   "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": 1798834108.9453042,
   "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/": 1798836531.1315575,
-  "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/": 1798838849.655478
+  "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/": 1798838849.655478,
+  "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/": 1798840999.1997342
  },
  "day_items": [
   {
@@ -108,12 +108,17 @@
    "title": "XRP Ledger становится более загруженным, но рынок не проявляет прежнего энтузиазма",
    "summary": "В конце декабря транзакции XRP подскочили более чем на 6%, однако спотовый объем практически не изменился.",
    "link": "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Биткойн упал ниже $48 тысяч, потеряв $150 миллионов в длинных позициях по мере роста напряженности между США и Ираном",
+   "summary": "Новый год начинается не очень хорошо.",
+   "link": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "мужчина потерял 05 млн пенсионных накоплений на криптоинвестициях",
   "bitcoin price soars above 46000 as strategy mstr and strive asst jump 10",
   "kucoin обжалует санкции евросоюза",
   "jpmorgan says bitcoin positioning turns extremely bearish amid quantum fears",
@@ -513,6 +518,7 @@
   "ethereum eth to 900 or 18000 analysts share wildly different 2027 eth targets",
   "how crypto vc changed in 2026 and how liquid funds traded in a bear market",
   "why an old ethereum deposit file could cost a new validator its entire stake",
-  "xrp ledger gets busier but the market is not showing the same enthusiasm"
+  "xrp ledger gets busier but the market is not showing the same enthusiasm",
+  "bitcoin crashes below 48k wiping out 150m in longs as usiran tensions escalate"
  ]
 }
