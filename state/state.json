@@ -99,7 +99,8 @@
   "https://bits.media/vlasti-ssha-nashli-primenenie-konfiskovannym-u-irana-475-mln-usdt/": 1798812113.4751394,
   "https://cointelegraph-ru.com/news/bitcoin-etfs-2026-first-year-net-sales": 1798815404.8159916,
   "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/": 1798818110.7928758,
-  "https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/": 1798820952.5715764
+  "https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/": 1798820952.5715764,
+  "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/": 1798823669.186456
  },
  "day_items": [
   {
@@ -215,12 +216,17 @@
    "title": "Доплата за хранение стейблкоинов перестает действовать в США",
    "summary": "В январе американцы перестанут получать вознаграждение за хранение, использование или удержание стейблкоинов. 18 января окончательно вступает в силу закон GENIUS. С этого дня эмитенты и криптоплощадки должны будут придумывать специальные программы, если хотят продолжать выдавать клиентам любые бонусы за стейблкоины.",
    "link": "https://bits.media/doplata-za-khranenie-steyblkoinov-perestaet-deystvovat-v-ssha/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Strategy платит 243 миллиона долларов, чтобы сделать ожидание восстановления Биткойна дешевле",
+   "summary": "Компания Strategy потратила 242,6 миллиона долларов за рождественскую неделю, не добавив ни одного биткойна в свою казну, решив выкупить часть собственных привилегированных акций и исключив из своих расходов почти 30 миллионов долларов потенциальных ежегодных выплат дивидендов по текущему курсу. Компания завершила неделю декабря.",
+   "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/"
   }
  ],
  "day": "2027-01-01",
  "last_digest": "2026-12-31",
  "posted_titles": [
-  "ес запретил транзакции с криптоплатформами кыргызстана и kucoin в рамках 22го пакета санкций",
   "суд одобрил продажу платформы characterai за 25 млн",
   "демократы сша представили билль о правах в сфере ии",
   "ceo strategy допустил переход биткоина на постквантовую криптографию в начале 2027 года",
@@ -620,6 +626,7 @@
   "власти сша нашли применение конфискованным у ирана 475 млн usdt",
   "американские биткоинetf впервые за год зафиксировали чистый отток  инвесторы вывели 73 млрд",
   "trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
-  "доплата за хранение стейблкоинов перестает действовать в сша"
+  "доплата за хранение стейблкоинов перестает действовать в сша",
+  "strategy pays 243 million to make waiting for bitcoins recovery cheaper"
  ]
 }
