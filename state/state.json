@@ -100,7 +100,8 @@
   "https://cointelegraph-ru.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control": 1798878325.5139909,
   "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says": 1798880975.9269228,
   "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/": 1798883233.2503533,
-  "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/": 1798885600.5383706
+  "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/": 1798885600.5383706,
+  "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/": 1798887605.6185167
  },
  "day_items": [
   {
@@ -174,12 +175,17 @@
    "title": "BingX подвела итоги 2026 года: биржа расширила торговлю акциями и интегрировала ИИ",
    "summary": "BingX расширила перечень инструментов до более чем 750 бессрочных фьючерсов TradFi и 7000 американских акций и ETF. Количество запросов к BingX AI Skills Hub превысило 5 млрд. Европейское подразделение BingX получило авторизацию по регламенту MiCA. В 2027 году компания планирует расширять мультиактивную торговлю и интеграцию ИИ.",
    "link": "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Покупка биткойнов каждый месяц в 2026 году все равно привела к убытку в 3782 доллара при 12 000 долларов.",
+   "summary": "Распределение 12 000 долларов США на 12 ежемесячных покупок биткойнов в 2026 году привело к тому, что 28 декабря инвестор получил на 1503 доллара больше прибыли, чем тот, кто вложил всю сумму в день Нового года, хотя постоянный покупатель все равно потерял 3782 доллара.",
+   "link": "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "coinbase joins okx in offering retail perpetual futures in australia",
   "no longer just a crypto company coinbase ceo brian armstrong declares agentic finance as new strategy focus",
   "ethereums january upgrade could leave steth balances temporarily out of sync with staking rewards",
   "bitcoin developers publish revised waystone quantum upgrade proposal following community pushback",
@@ -579,6 +585,7 @@
   "китай предлагает закон об ии обязывающий компании сохранять контроль над системами",
   "december crypto hack losses fall 25 to 206m peckshield says",
   "артур хейс распродал всю криптовалюту",
-  "bingx подвела итоги 2026 года биржа расширила торговлю акциями и интегрировала ии"
+  "bingx подвела итоги 2026 года биржа расширила торговлю акциями и интегрировала ии",
+  "buying bitcoin every month in 2026 still left a 3782 loss on 12000"
  ]
 }
