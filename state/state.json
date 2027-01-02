@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami": 1798553281.7216427,
   "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/": 1798556270.0308685,
   "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr": 1798559042.7016468,
   "https://incrypted.com/kazhdyj-vosmoj-britanec-gotov-doverit-investicii-ii-agentu-opros/": 1798561893.8649685,
@@ -101,7 +100,8 @@
   "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/": 1798887605.6185167,
   "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/": 1798889435.759744,
   "https://incrypted.com/franklin-crypto-sprohnozyrovala-14-hlavnykh-trendov-kryptoyndustryy-na-2027-hod/": 1798891996.5013864,
-  "https://cryptopotato.com/did-cz-really-swear-off-crypto-or-was-his-new-years-eve-post-a-joke/": 1798897920.077901
+  "https://cryptopotato.com/did-cz-really-swear-off-crypto-or-was-his-new-years-eve-post-a-joke/": 1798897920.077901,
+  "https://cointelegraph-ru.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction": 1798900066.1390934
  },
  "day_items": [
   {
@@ -199,12 +199,17 @@
    "title": "Действительно ли CZ отказался от криптовалюты или его новогодняя публикация была шуткой?",
    "summary": "Некоторые люди преследовали Чанпэн Чжао, но время решает все.",
    "link": "https://cryptopotato.com/did-cz-really-swear-off-crypto-or-was-his-new-years-eve-post-a-joke/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Судья в Вашингтоне признал Kalshi виновной в неуважении к суду и оштрафовал за нарушение запрета на ставки",
+   "summary": "Генеральный прокурор штата Вашингтон заявил, что это решение показывает: Kalshi должна серьезно относиться к законам Вашингтона.",
+   "link": "https://cointelegraph-ru.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "what happens to bitcoin if strategy dumps all its btc 3 ais weigh in",
   "jpmorgan says quantum fears turn bitcoin traders extremely bearish justin drake warns of a more serious cryptographic attack and more",
   "аналитик допустил затяжную консолидацию биткоина у 40 000",
   "mercado bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
@@ -604,6 +609,7 @@
   "buying bitcoin every month in 2026 still left a 3782 loss on 12000",
   "bitcoin fell nearly 4 as israel announced a joint operation with the us in iran",
   "franklin crypto спрогнозировала 14 главных трендов криптоиндустрии на 2027 год",
-  "did cz really swear off crypto or was his new years eve post a joke"
+  "did cz really swear off crypto or was his new years eve post a joke",
+  "судья в вашингтоне признал kalshi виновной в неуважении к суду и оштрафовал за нарушение запрета на ставки"
  ]
 }
