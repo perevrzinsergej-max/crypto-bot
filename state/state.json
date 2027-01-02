@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln": 1798527899.7121994,
   "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563,
   "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/": 1798536055.651435,
   "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii": 1798539498.1917212,
@@ -99,7 +98,8 @@
   "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798845355.6519427,
   "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina": 1798857511.6814597,
   "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/": 1798860243.0515795,
-  "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti": 1798863376.542366
+  "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti": 1798863376.542366,
+  "https://incrypted.com/protokol-relay-podverhsya-atake-na-12-mln/": 1798875457.1032267
  },
  "day_items": [
   {
@@ -143,6 +143,12 @@
    "title": "Фейковое обновление Chrome, кража доступов к Claude Code и другие события кибербезопасности",
    "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
    "link": "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Протокол Relay подвергся атаке на $12 млн",
+   "summary": "ZachXBT сообщил о вероятном взломе Relay Protocol с убытками около $10,9 млн. Команда Relay оценила общие потери примерно в $12 млн. Binance Wallet приостановил маршрут через Relay и добавил затронутые контракты в черныи список. Компания заявила, что средства пользователей Binance Wallet не пострадали.",
+   "link": "https://incrypted.com/protokol-relay-podverhsya-atake-na-12-mln/"
   }
  ],
  "day": "2027-01-02",
@@ -547,6 +553,7 @@
   "south koreas landmark crypto bill stuck in limbo over two major sticking points",
   "удары сша и израиля по ирану обнулили отскок биткоина",
   "майнер эпохи сатоши накамото переместил биткоины на 714 млн и оказался связан с крейгом райтом",
-  "фейковое обновление chrome кража доступов к claude code и другие события кибербезопасности"
+  "фейковое обновление chrome кража доступов к claude code и другие события кибербезопасности",
+  "протокол relay подвергся атаке на 12 млн"
  ]
 }
