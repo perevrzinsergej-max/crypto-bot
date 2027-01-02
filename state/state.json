@@ -1,7 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/metaplanet-anonsirovala-kreditnuyu-kartu-s-keshbekom-v-bitkoinah": 1798565288.125242,
-  "https://cointelegraph-ru.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": 1798567848.2274532,
   "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004": 1798570917.7886345,
   "https://cointelegraph-ru.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": 1798574233.5848513,
   "https://bits.media/kazakhstanskiy-goskriptorezerv-vpervye-popolnili-za-schet-mayninga/": 1798576687.947332,
@@ -102,7 +100,8 @@
   "https://forklog.com/v-interfejse-bitcoin-core-32-2-vernuli-format-psbt-v0": 1798902114.1786423,
   "https://incrypted.com/ton-planyruet-zapustyt-postkvantovyy-konsensus-v-meynnete-do-kontsa-marta-2027-hoda/": 1798904486.5586762,
   "https://bits.media/iz-krosscheyn-protokola-relay-vyveli-okolo-11-mln-v-kriptovalyute/": 1798906550.6382864,
-  "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027": 1798909235.8026943
+  "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027": 1798909235.8026943,
+  "https://cointelegraph-ru.com/magazine/ai-crypto-2027-what-works-beyond-hype": 1798913604.004264
  },
  "day_items": [
   {
@@ -230,12 +229,17 @@
    "title": "Пост-квантовая криптовалюта 101: что должен знать каждый держатель в преддверии 2027 года",
    "summary": "Биржи мигрируют кошельки, Ethereum планирует обновление, ориентированное на квантовые технологии, а разработчики биткойнов должны внести предложения сообщества к концу января. Вот что на самом деле находится под угрозой, что делается и что держатели могут сделать сейчас.",
    "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "ИИ встречается с криптовалютами в 2027 году: что за пределами хайпа формирует спрос?",
+   "summary": "Торговля и платежи в стейблкоинах становятся практическими вариантами использования ИИ и криптовалют, но более широкое внедрение будет зависеть от спроса, безопасности и подотчётности.",
+   "link": "https://cointelegraph-ru.com/magazine/ai-crypto-2027-what-works-beyond-hype"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "ethereum вырос до 1500 на фоне оптимизма инвесторов по поводу квантовой безопасности  santiment",
   "в zodl объяснили как обновление ironwood заложило основу для перехода zcash на постквантовую криптографию",
   "крупнейший корпоративный держатель sol отчитался об убытке в 548 млн",
   "wsj ошибки в распознавании лиц через ии привели к аресту 16 невиновных жителей сша",
@@ -635,6 +639,7 @@
   "в интерфейсе bitcoin core 322 вернули формат psbt v0",
   "ton планирует запустить постквантовый консенсус в мейннете до конца марта 2027 года",
   "из кроссчейнпротокола relay вывели около 12 млн в криптовалюте",
-  "postquantum crypto 101 what every holder should know heading into 2027"
+  "postquantum crypto 101 what every holder should know heading into 2027",
+  "ии встречается с криптовалютами в 2027 году что за пределами хайпа формирует спрос"
  ]
 }
