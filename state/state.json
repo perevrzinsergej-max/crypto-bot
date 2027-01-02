@@ -101,7 +101,8 @@
   "https://incrypted.com/ton-planyruet-zapustyt-postkvantovyy-konsensus-v-meynnete-do-kontsa-marta-2027-hoda/": 1798904486.5586762,
   "https://bits.media/iz-krosscheyn-protokola-relay-vyveli-okolo-11-mln-v-kriptovalyute/": 1798906550.6382864,
   "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027": 1798909235.8026943,
-  "https://cointelegraph-ru.com/magazine/ai-crypto-2027-what-works-beyond-hype": 1798913604.004264
+  "https://cointelegraph-ru.com/magazine/ai-crypto-2027-what-works-beyond-hype": 1798913604.004264,
+  "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype": 1798916282.9090285
  },
  "day_items": [
   {
@@ -235,6 +236,12 @@
    "title": "ИИ встречается с криптовалютами в 2027 году: что за пределами хайпа формирует спрос?",
    "summary": "Торговля и платежи в стейблкоинах становятся практическими вариантами использования ИИ и криптовалют, но более широкое внедрение будет зависеть от спроса, безопасности и подотчётности.",
    "link": "https://cointelegraph-ru.com/magazine/ai-crypto-2027-what-works-beyond-hype"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "ИИ встретится с криптовалютой в 2027 году: где же спрос, помимо ажиотажа?",
+   "summary": "Торговля и платежи в стейблкоинах становятся практическим применением ИИ и криптовалюты, но более широкое внедрение будет зависеть от спроса, безопасности и подотчетности.",
+   "link": "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype"
   }
  ],
  "day": "2027-01-02",
@@ -639,6 +646,7 @@
   "ton планирует запустить постквантовый консенсус в мейннете до конца марта 2027 года",
   "из кроссчейнпротокола relay вывели около 12 млн в криптовалюте",
   "postquantum crypto 101 what every holder should know heading into 2027",
-  "ии встречается с криптовалютами в 2027 году что за пределами хайпа формирует спрос"
+  "ии встречается с криптовалютами в 2027 году что за пределами хайпа формирует спрос",
+  "ai meets crypto in 2027 beyond the hype where is the demand"
  ]
 }
