@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cointelegraph-ru.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": 1798509503.4053602,
   "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/": 1798516683.265019,
   "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798523183.262261,
   "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln": 1798527899.7121994,
@@ -99,7 +98,8 @@
   "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/": 1798838849.655478,
   "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/": 1798840999.1997342,
   "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/": 1798843479.3276997,
-  "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798845355.6519427
+  "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798845355.6519427,
+  "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina": 1798857511.6814597
  },
  "day_items": [
   {
@@ -125,6 +125,12 @@
    "title": "Знаменитый закон Южной Кореи о криптовалютах застрял в подвешенном состоянии из-за двух основных камней преткновения",
    "summary": "Один аналитик рассказала The Block, что она «осторожно пессимистична» в отношении будущего законопроекта, считая маловероятным, что он вступит в силу в 2027 году.",
    "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Удары США и Израиля по Ирану обнулили отскок биткоина",
+   "summary": "В первый день 2027 года биткоин подешевел более чем на 4%. США и Израиль нанесли новые удары по Ирану, и наметившийся утром отскок крипторынка к вечеру сменился распродажей. Биржи ликвидировали позиции больше чем на $300 млн. Разбираемся, как восстановление боевых действий может повлиять на крипторынок.",
+   "link": "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina"
   }
  ],
  "day": "2027-01-02",
@@ -529,6 +535,7 @@
   "xrp ledger gets busier but the market is not showing the same enthusiasm",
   "bitcoin crashes below 48k wiping out 150m in longs as usiran tensions escalate",
   "decembers crypto losses finally slowed but the industrys security nightmare didnt",
-  "south koreas landmark crypto bill stuck in limbo over two major sticking points"
+  "south koreas landmark crypto bill stuck in limbo over two major sticking points",
+  "удары сша и израиля по ирану обнулили отскок биткоина"
  ]
 }
