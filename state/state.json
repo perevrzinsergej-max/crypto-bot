@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/": 1798542959.1944902,
   "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/": 1798546112.4586601,
   "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659,
   "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami": 1798553281.7216427,
@@ -101,7 +100,8 @@
   "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says": 1798880975.9269228,
   "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/": 1798883233.2503533,
   "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/": 1798885600.5383706,
-  "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/": 1798887605.6185167
+  "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/": 1798887605.6185167,
+  "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/": 1798889435.759744
  },
  "day_items": [
   {
@@ -181,12 +181,17 @@
    "title": "Покупка биткойнов каждый месяц в 2026 году все равно привела к убытку в 3782 доллара при 12 000 долларов.",
    "summary": "Распределение 12 000 долларов США на 12 ежемесячных покупок биткойнов в 2026 году привело к тому, что 28 декабря инвестор получил на 1503 доллара больше прибыли, чем тот, кто вложил всю сумму в день Нового года, хотя постоянный покупатель все равно потерял 3782 доллара.",
    "link": "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/"
+  },
+  {
+   "source": "CryptoSlate",
+   "title": "Биткойн упал почти на 4%, поскольку Израиль объявил о совместной операции с США в Иране",
+   "summary": "Неисполненные контракты превысили свой стартовый уровень в BTC, в то время как их стоимость в USDT осталась ниже него. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
+   "link": "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "no longer just a crypto company coinbase ceo brian armstrong declares agentic finance as new strategy focus",
   "ethereums january upgrade could leave steth balances temporarily out of sync with staking rewards",
   "bitcoin developers publish revised waystone quantum upgrade proposal following community pushback",
   "what happens to bitcoin if strategy dumps all its btc 3 ais weigh in",
@@ -586,6 +591,7 @@
   "december crypto hack losses fall 25 to 206m peckshield says",
   "артур хейс распродал всю криптовалюту",
   "bingx подвела итоги 2026 года биржа расширила торговлю акциями и интегрировала ии",
-  "buying bitcoin every month in 2026 still left a 3782 loss on 12000"
+  "buying bitcoin every month in 2026 still left a 3782 loss on 12000",
+  "bitcoin fell nearly 4 as israel announced a joint operation with the us in iran"
  ]
 }
