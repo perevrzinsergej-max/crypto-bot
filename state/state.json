@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii": 1798539498.1917212,
   "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/": 1798542959.1944902,
   "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/": 1798546112.4586601,
   "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659,
@@ -100,7 +99,8 @@
   "https://incrypted.com/protokol-relay-podverhsya-atake-na-12-mln/": 1798875457.1032267,
   "https://cointelegraph-ru.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control": 1798878325.5139909,
   "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says": 1798880975.9269228,
-  "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/": 1798883233.2503533
+  "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/": 1798883233.2503533,
+  "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/": 1798885600.5383706
  },
  "day_items": [
   {
@@ -168,12 +168,17 @@
    "title": "Артур Хейс распродал всю криптовалюту",
    "summary": "Сооснователь биржи BitMEX и инвестфонда Maelstrom Артур Хейс (Arthur Hayes) полностью распродал свой криптовалютный портфель и вложил средства в краткосрочные казначейские облигации США. Такой шаг он объяснил эскалацией конфликта между США и Ираном.",
    "link": "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "BingX подвела итоги 2026 года: биржа расширила торговлю акциями и интегрировала ИИ",
+   "summary": "BingX расширила перечень инструментов до более чем 750 бессрочных фьючерсов TradFi и 7000 американских акций и ETF. Количество запросов к BingX AI Skills Hub превысило 5 млрд. Европейское подразделение BingX получило авторизацию по регламенту MiCA. В 2027 году компания планирует расширять мультиактивную торговлю и интеграцию ИИ.",
+   "link": "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "zcash activates an optin quantum defense for its 8 billion public pool",
   "coinbase joins okx in offering retail perpetual futures in australia",
   "no longer just a crypto company coinbase ceo brian armstrong declares agentic finance as new strategy focus",
   "ethereums january upgrade could leave steth balances temporarily out of sync with staking rewards",
@@ -573,6 +578,7 @@
   "протокол relay подвергся атаке на 12 млн",
   "китай предлагает закон об ии обязывающий компании сохранять контроль над системами",
   "december crypto hack losses fall 25 to 206m peckshield says",
-  "артур хейс распродал всю криптовалюту"
+  "артур хейс распродал всю криптовалюту",
+  "bingx подвела итоги 2026 года биржа расширила торговлю акциями и интегрировала ии"
  ]
 }
