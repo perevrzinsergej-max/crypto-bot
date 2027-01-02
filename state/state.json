@@ -99,7 +99,8 @@
   "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/": 1798840999.1997342,
   "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/": 1798843479.3276997,
   "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798845355.6519427,
-  "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina": 1798857511.6814597
+  "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina": 1798857511.6814597,
+  "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/": 1798860243.0515795
  },
  "day_items": [
   {
@@ -131,12 +132,17 @@
    "title": "Удары США и Израиля по Ирану обнулили отскок биткоина",
    "summary": "В первый день 2027 года биткоин подешевел более чем на 4%. США и Израиль нанесли новые удары по Ирану, и наметившийся утром отскок крипторынка к вечеру сменился распродажей. Биржи ликвидировали позиции больше чем на $300 млн. Разбираемся, как восстановление боевых действий может повлиять на крипторынок.",
    "link": "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Майнер эпохи Сатоши Накамото переместил биткоины на $714 млн и оказался связан с Крейгом Райтом",
+   "summary": "Биткоин-майнер переместил биткоины на $714 млн после почти 17 лет бездействия. Тысячи монет были добыты во времена активности создателя первой криптовалюты эпохи Сатоши Накамото и оказались связаны с анонимным сообщением, которое в 2020 году опровергало претензии бизнесмена Крейга Райта (Craig Wright) на владение этими BTC.",
+   "link": "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "назван размер биткоинрезервов tether",
   "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest",
   "solanas inflation overhaul could cut staking issuance rewards by 22 over three years",
   "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor",
@@ -536,6 +542,7 @@
   "bitcoin crashes below 48k wiping out 150m in longs as usiran tensions escalate",
   "decembers crypto losses finally slowed but the industrys security nightmare didnt",
   "south koreas landmark crypto bill stuck in limbo over two major sticking points",
-  "удары сша и израиля по ирану обнулили отскок биткоина"
+  "удары сша и израиля по ирану обнулили отскок биткоина",
+  "майнер эпохи сатоши накамото переместил биткоины на 714 млн и оказался связан с крейгом райтом"
  ]
 }
