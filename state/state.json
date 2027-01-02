@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659,
   "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami": 1798553281.7216427,
   "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/": 1798556270.0308685,
   "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr": 1798559042.7016468,
@@ -101,7 +100,8 @@
   "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/": 1798885600.5383706,
   "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/": 1798887605.6185167,
   "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/": 1798889435.759744,
-  "https://incrypted.com/franklin-crypto-sprohnozyrovala-14-hlavnykh-trendov-kryptoyndustryy-na-2027-hod/": 1798891996.5013864
+  "https://incrypted.com/franklin-crypto-sprohnozyrovala-14-hlavnykh-trendov-kryptoyndustryy-na-2027-hod/": 1798891996.5013864,
+  "https://cryptopotato.com/did-cz-really-swear-off-crypto-or-was-his-new-years-eve-post-a-joke/": 1798897920.077901
  },
  "day_items": [
   {
@@ -193,6 +193,12 @@
    "title": "Franklin Crypto спрогнозировала 14 главных трендов криптоиндустрии на 2027 год",
    "summary": "Franklin Crypto назвала главные тренды криптоиндустрии на 2027 год. ИИ может помочь установить личность Сатоши Накамото, а агенты — создать токен с FDV $10 млрд. Franklin Crypto опубликовала 14 прогнозов относительно развития криптоиндустрии в 2027 году.",
    "link": "https://incrypted.com/franklin-crypto-sprohnozyrovala-14-hlavnykh-trendov-kryptoyndustryy-na-2027-hod/"
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Действительно ли CZ отказался от криптовалюты или его новогодняя публикация была шуткой?",
+   "summary": "Некоторые люди преследовали Чанпэн Чжао, но время решает все.",
+   "link": "https://cryptopotato.com/did-cz-really-swear-off-crypto-or-was-his-new-years-eve-post-a-joke/"
   }
  ],
  "day": "2027-01-02",
@@ -597,6 +603,7 @@
   "bingx подвела итоги 2026 года биржа расширила торговлю акциями и интегрировала ии",
   "buying bitcoin every month in 2026 still left a 3782 loss on 12000",
   "bitcoin fell nearly 4 as israel announced a joint operation with the us in iran",
-  "franklin crypto спрогнозировала 14 главных трендов криптоиндустрии на 2027 год"
+  "franklin crypto спрогнозировала 14 главных трендов криптоиндустрии на 2027 год",
+  "did cz really swear off crypto or was his new years eve post a joke"
  ]
 }
