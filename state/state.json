@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://forklog.com/news/izrail-zapustil-poligon-dlya-kvantovyh-tehnologij-v-finansah-i-vydelil-75-mln-na-vychislitelnyj-tsentr": 1798559042.7016468,
   "https://incrypted.com/kazhdyj-vosmoj-britanec-gotov-doverit-investicii-ii-agentu-opros/": 1798561893.8649685,
   "https://forklog.com/metaplanet-anonsirovala-kreditnuyu-kartu-s-keshbekom-v-bitkoinah": 1798565288.125242,
   "https://cointelegraph-ru.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": 1798567848.2274532,
@@ -102,7 +101,8 @@
   "https://cryptopotato.com/did-cz-really-swear-off-crypto-or-was-his-new-years-eve-post-a-joke/": 1798897920.077901,
   "https://cointelegraph-ru.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction": 1798900066.1390934,
   "https://forklog.com/v-interfejse-bitcoin-core-32-2-vernuli-format-psbt-v0": 1798902114.1786423,
-  "https://incrypted.com/ton-planyruet-zapustyt-postkvantovyy-konsensus-v-meynnete-do-kontsa-marta-2027-hoda/": 1798904486.5586762
+  "https://incrypted.com/ton-planyruet-zapustyt-postkvantovyy-konsensus-v-meynnete-do-kontsa-marta-2027-hoda/": 1798904486.5586762,
+  "https://bits.media/iz-krosscheyn-protokola-relay-vyveli-okolo-11-mln-v-kriptovalyute/": 1798906550.6382864
  },
  "day_items": [
   {
@@ -218,12 +218,17 @@
    "title": "TON планирует запустить постквантовый консенсус в мейннете до конца марта 2027 года",
    "summary": "Gram Foundation официально оформил отношения с Telegram для расширения использования токена Gram в экосистеме мессенджера. TON Core планирует запустить постквантовый консенсус в Testnet 28 февраля, а в мейннете — 31 марта 2027 года. Gram Foundation, Telegram и TON Core углубили сотрудничество для развития экосистемы TON и расширения использования токена Gram в мессенджере.",
    "link": "https://incrypted.com/ton-planyruet-zapustyt-postkvantovyy-konsensus-v-meynnete-do-kontsa-marta-2027-hoda/"
+  },
+  {
+   "source": "Bits.media",
+   "title": "Из кроссчейн-протокола Relay вывели около $12 млн в криптовалюте",
+   "summary": "Кроссчейн-протокол Relay приостановил работу всех сервисов на поддерживаемых блокчейнах из-за предполагаемой атаки, ущерб от которой оценивается примерно в $12 млн — в основном это средства поставщиков ликвидности, средства пользователей, по заверениям команды, не пострадали.",
+   "link": "https://bits.media/iz-krosscheyn-protokola-relay-vyveli-okolo-11-mln-v-kriptovalyute/"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "mercado bitcoin возобновила вывод криптовалют через полтора месяца после взлома",
   "block джека дорси признала нарушения amlправил в cash app",
   "ethereum вырос до 1500 на фоне оптимизма инвесторов по поводу квантовой безопасности  santiment",
   "в zodl объяснили как обновление ironwood заложило основу для перехода zcash на постквантовую криптографию",
@@ -623,6 +628,7 @@
   "did cz really swear off crypto or was his new years eve post a joke",
   "судья в вашингтоне признал kalshi виновной в неуважении к суду и оштрафовал за нарушение запрета на ставки",
   "в интерфейсе bitcoin core 322 вернули формат psbt v0",
-  "ton планирует запустить постквантовый консенсус в мейннете до конца марта 2027 года"
+  "ton планирует запустить постквантовый консенсус в мейннете до конца марта 2027 года",
+  "из кроссчейнпротокола relay вывели около 12 млн в криптовалюте"
  ]
 }
