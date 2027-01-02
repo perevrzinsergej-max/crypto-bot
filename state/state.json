@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/analitiki-vyyavili-priznaki-insajderskoj-torgovli-na-polymarket-pered-udarom-ssha-po-kube/": 1798546112.4586601,
   "https://forklog.com/artemis-zakryla-kriptovalyutnoe-napravlenie-posle-sdelki-s-token-terminal": 1798549587.3503659,
   "https://forklog.com/v-kalifornii-zapretyat-igrushki-s-ii-kompanonami": 1798553281.7216427,
   "https://bits.media/rossiyanka-prodala-dom-radi-kriptoinvestitsiy-i-poteryala-50-mln-rubley/": 1798556270.0308685,
@@ -101,7 +100,8 @@
   "https://bits.media/artur-kheys-rasprodal-vsyu-kriptovalyutu/": 1798883233.2503533,
   "https://incrypted.com/bingx-podvela-itogi-2026-goda-birzha-rasshirila-torgovlyu-akciyami-i-integrirovala-ii/": 1798885600.5383706,
   "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/": 1798887605.6185167,
-  "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/": 1798889435.759744
+  "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/": 1798889435.759744,
+  "https://incrypted.com/franklin-crypto-sprohnozyrovala-14-hlavnykh-trendov-kryptoyndustryy-na-2027-hod/": 1798891996.5013864
  },
  "day_items": [
   {
@@ -187,12 +187,17 @@
    "title": "Биткойн упал почти на 4%, поскольку Израиль объявил о совместной операции с США в Иране",
    "summary": "Неисполненные контракты превысили свой стартовый уровень в BTC, в то время как их стоимость в USDT осталась ниже него. Прочитайте полную историю на CryptoSlate. Узнайте, какие истории о криптовалютах имеют значение и что посмотреть дальше. Получите Catalyst на свой почтовый ящик",
    "link": "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/"
+  },
+  {
+   "source": "Incrypted",
+   "title": "Franklin Crypto спрогнозировала 14 главных трендов криптоиндустрии на 2027 год",
+   "summary": "Franklin Crypto назвала главные тренды криптоиндустрии на 2027 год. ИИ может помочь установить личность Сатоши Накамото, а агенты — создать токен с FDV $10 млрд. Franklin Crypto опубликовала 14 прогнозов относительно развития криптоиндустрии в 2027 году.",
+   "link": "https://incrypted.com/franklin-crypto-sprohnozyrovala-14-hlavnykh-trendov-kryptoyndustryy-na-2027-hod/"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "ethereums january upgrade could leave steth balances temporarily out of sync with staking rewards",
   "bitcoin developers publish revised waystone quantum upgrade proposal following community pushback",
   "what happens to bitcoin if strategy dumps all its btc 3 ais weigh in",
   "jpmorgan says quantum fears turn bitcoin traders extremely bearish justin drake warns of a more serious cryptographic attack and more",
@@ -592,6 +597,7 @@
   "артур хейс распродал всю криптовалюту",
   "bingx подвела итоги 2026 года биржа расширила торговлю акциями и интегрировала ии",
   "buying bitcoin every month in 2026 still left a 3782 loss on 12000",
-  "bitcoin fell nearly 4 as israel announced a joint operation with the us in iran"
+  "bitcoin fell nearly 4 as israel announced a joint operation with the us in iran",
+  "franklin crypto спрогнозировала 14 главных трендов криптоиндустрии на 2027 год"
  ]
 }
