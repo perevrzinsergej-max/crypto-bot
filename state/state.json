@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/": 1798516683.265019,
   "https://cointelegraph-ru.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": 1798523183.262261,
   "https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln": 1798527899.7121994,
   "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563,
@@ -100,7 +99,8 @@
   "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/": 1798843479.3276997,
   "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": 1798845355.6519427,
   "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina": 1798857511.6814597,
-  "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/": 1798860243.0515795
+  "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/": 1798860243.0515795,
+  "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti": 1798863376.542366
  },
  "day_items": [
   {
@@ -138,12 +138,17 @@
    "title": "Майнер эпохи Сатоши Накамото переместил биткоины на $714 млн и оказался связан с Крейгом Райтом",
    "summary": "Биткоин-майнер переместил биткоины на $714 млн после почти 17 лет бездействия. Тысячи монет были добыты во времена активности создателя первой криптовалюты эпохи Сатоши Накамото и оказались связаны с анонимным сообщением, которое в 2020 году опровергало претензии бизнесмена Крейга Райта (Craig Wright) на владение этими BTC.",
    "link": "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/"
+  },
+  {
+   "source": "ForkLog",
+   "title": "Фейковое обновление Chrome, кража доступов к Claude Code и другие события кибербезопасности",
+   "summary": "Мы собрали наиболее важные новости из мира кибербезопасности за неделю.",
+   "link": "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "north korean hackers record 8b haul ai ipos could hit crypto hodlers digest",
   "solanas inflation overhaul could cut staking issuance rewards by 22 over three years",
   "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor",
   "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures",
@@ -543,6 +548,7 @@
   "decembers crypto losses finally slowed but the industrys security nightmare didnt",
   "south koreas landmark crypto bill stuck in limbo over two major sticking points",
   "удары сша и израиля по ирану обнулили отскок биткоина",
-  "майнер эпохи сатоши накамото переместил биткоины на 714 млн и оказался связан с крейгом райтом"
+  "майнер эпохи сатоши накамото переместил биткоины на 714 млн и оказался связан с крейгом райтом",
+  "фейковое обновление chrome кража доступов к claude code и другие события кибербезопасности"
  ]
 }
