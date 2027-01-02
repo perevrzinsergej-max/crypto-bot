@@ -1,6 +1,5 @@
 {
  "posted": {
-  "https://incrypted.com/glassnode-otskok-bytkoyna-do-50-000-proyzoshel-bez-vosstanovlenyya-oncheyn-aktyvnosty/": 1798532138.4558563,
   "https://incrypted.com/scex-stala-pershoyu-litsenzovanoyu-birzheyu-kryptoaktyviv-u-vetnami/": 1798536055.651435,
   "https://forklog.com/detsentralizovannaya-birzha-turbos-finance-v-seti-sui-obyavila-o-zakrytii": 1798539498.1917212,
   "https://incrypted.com/mesyachnyy-dokhod-kryptoprylozhenyy-uderzhyvalsya-na-urovne-108-mlrd-nesmotrya-na-medvezhyy-rynok-reytynh-2026-hoda/": 1798542959.1944902,
@@ -99,7 +98,8 @@
   "https://cointelegraph-ru.com/learn/udary-ssha-i-izrailya-po-iranu-obnulili-novogodnij-otskok-bitkoina": 1798857511.6814597,
   "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/": 1798860243.0515795,
   "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti": 1798863376.542366,
-  "https://incrypted.com/protokol-relay-podverhsya-atake-na-12-mln/": 1798875457.1032267
+  "https://incrypted.com/protokol-relay-podverhsya-atake-na-12-mln/": 1798875457.1032267,
+  "https://cointelegraph-ru.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control": 1798878325.5139909
  },
  "day_items": [
   {
@@ -149,12 +149,17 @@
    "title": "Протокол Relay подвергся атаке на $12 млн",
    "summary": "ZachXBT сообщил о вероятном взломе Relay Protocol с убытками около $10,9 млн. Команда Relay оценила общие потери примерно в $12 млн. Binance Wallet приостановил маршрут через Relay и добавил затронутые контракты в черныи список. Компания заявила, что средства пользователей Binance Wallet не пострадали.",
    "link": "https://incrypted.com/protokol-relay-podverhsya-atake-na-12-mln/"
+  },
+  {
+   "source": "Cointelegraph RU",
+   "title": "Китай предлагает закон об ИИ, обязывающий компании сохранять контроль над системами",
+   "summary": "Предлагаемая система сочетает обязанности по обеспечению безопасности с поддержкой развития ИИ.",
+   "link": "https://cointelegraph-ru.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "ledger customer data exposed again this time through bitcoin wallet makers reviews vendor",
   "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures",
   "upholds new xrp yield product could leave users waiting days to recover their tokens",
   "zcash activates an optin quantum defense for its 8 billion public pool",
@@ -554,6 +559,7 @@
   "удары сша и израиля по ирану обнулили отскок биткоина",
   "майнер эпохи сатоши накамото переместил биткоины на 714 млн и оказался связан с крейгом райтом",
   "фейковое обновление chrome кража доступов к claude code и другие события кибербезопасности",
-  "протокол relay подвергся атаке на 12 млн"
+  "протокол relay подвергся атаке на 12 млн",
+  "китай предлагает закон об ии обязывающий компании сохранять контроль над системами"
  ]
 }
