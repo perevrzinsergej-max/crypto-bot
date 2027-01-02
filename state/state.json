@@ -99,7 +99,8 @@
   "https://bits.media/mayner-epokhi-satoshi-nakamoto-peremestil-bitkoiny-na-714-mln-i-okazalsya-svyazan-s-kreygom-raytom/": 1798860243.0515795,
   "https://forklog.com/news/fejkovoe-obnovlenie-chrome-krazha-dostupov-k-claude-code-i-drugie-sobytiya-kiberbezopasnosti": 1798863376.542366,
   "https://incrypted.com/protokol-relay-podverhsya-atake-na-12-mln/": 1798875457.1032267,
-  "https://cointelegraph-ru.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control": 1798878325.5139909
+  "https://cointelegraph-ru.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control": 1798878325.5139909,
+  "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says": 1798880975.9269228
  },
  "day_items": [
   {
@@ -155,12 +156,17 @@
    "title": "Китай предлагает закон об ИИ, обязывающий компании сохранять контроль над системами",
    "summary": "Предлагаемая система сочетает обязанности по обеспечению безопасности с поддержкой развития ИИ.",
    "link": "https://cointelegraph-ru.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Декабрьские убытки от взлома криптовалют упали на 25% до $206 млн, говорит PeckShield",
+   "summary": "Охранная фирма заявила, что рождественский взлом Coinbase стал крупнейшим случаем в декабре и составил около 80 миллионов долларов, хотя компания оценила убытки выше.",
+   "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says"
   }
  ],
  "day": "2027-01-02",
  "last_digest": "2027-01-01",
  "posted_titles": [
-  "jack dorseys block to pay nearly 1 billion over cash apps moneylaundering failures",
   "upholds new xrp yield product could leave users waiting days to recover their tokens",
   "zcash activates an optin quantum defense for its 8 billion public pool",
   "coinbase joins okx in offering retail perpetual futures in australia",
@@ -560,6 +566,7 @@
   "майнер эпохи сатоши накамото переместил биткоины на 714 млн и оказался связан с крейгом райтом",
   "фейковое обновление chrome кража доступов к claude code и другие события кибербезопасности",
   "протокол relay подвергся атаке на 12 млн",
-  "китай предлагает закон об ии обязывающий компании сохранять контроль над системами"
+  "китай предлагает закон об ии обязывающий компании сохранять контроль над системами",
+  "december crypto hack losses fall 25 to 206m peckshield says"
  ]
 }
